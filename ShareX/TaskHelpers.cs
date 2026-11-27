@@ -2817,10 +2817,12 @@ namespace ShareX
 
         public static async Task DownloadDevBuild()
         {
-            GitHubUpdateChecker updateChecker = new GitHubUpdateChecker("ShareX", "DevBuilds")
+            // SonaShare: dev builds are SonaShare pre-releases, never upstream ShareX dev builds.
+            GitHubUpdateChecker updateChecker = new GitHubUpdateChecker(Links.GitHubOwner, Links.GitHubRepo)
             {
                 IsDev = true,
-                IsPortable = StartupOptions.Portable
+                IsPortable = true,
+                IncludePreRelease = true
             };
 
             await updateChecker.CheckUpdateAsync();
@@ -2835,18 +2837,11 @@ namespace ShareX
             }
         }
 
-        public static async Task DownloadAppVeyorBuild()
+        public static Task DownloadAppVeyorBuild()
         {
-            AppVeyorUpdateChecker updateChecker = new AppVeyorUpdateChecker()
-            {
-                IsDev = true,
-                IsPortable = StartupOptions.Portable,
-                Branch = "develop"
-            };
-
-            await updateChecker.CheckUpdateAsync();
-
-            await UpdateMessageWindow.StartAsync(updateChecker);
+            // SonaShare: upstream AppVeyor builds are not offered. Open the SonaShare releases page instead.
+            URLHelpers.OpenURL(Links.Releases);
+            return Task.CompletedTask;
         }
 
         public static Image GenerateQRCode(string text, int size)
