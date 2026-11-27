@@ -108,6 +108,32 @@ namespace SonaShare.UploadersLib
             };
         }
 
+        /// <summary>
+        /// Built-in uploader for the SonaShare server (a fork of Zipline). Paste the token from the
+        /// server (avatar menu, Copy token) into the authorization header, or import the .sxcu config
+        /// the server generates for your account.
+        /// </summary>
+        public static CustomUploaderItem CreateSonaSharePreset()
+        {
+            return new CustomUploaderItem()
+            {
+                Version = Helpers.GetApplicationVersion(),
+                Name = "SonaShare",
+                DestinationType = CustomUploaderDestinationType.ImageUploader | CustomUploaderDestinationType.TextUploader |
+                    CustomUploaderDestinationType.FileUploader,
+                RequestMethod = HttpMethod.POST,
+                RequestURL = Links.SonaShareServer + "/api/upload",
+                Headers = new Dictionary<string, string>()
+                {
+                    { "authorization", "" }
+                },
+                Body = CustomUploaderBody.MultipartFormData,
+                FileFormName = "file",
+                URL = "{json:files[0].url}",
+                ErrorMessage = "{json:error}"
+            };
+        }
+
         public override string ToString()
         {
             if (!string.IsNullOrEmpty(Name))

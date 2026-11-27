@@ -490,7 +490,7 @@ namespace SonaShare.UploadersLib
 
         #region Custom uploaders
 
-        public List<CustomUploaderItem> CustomUploadersList { get; set; } = new List<CustomUploaderItem>();
+        public List<CustomUploaderItem> CustomUploadersList { get; set; } = new List<CustomUploaderItem>() { CustomUploaderItem.CreateSonaSharePreset() };
         public int CustomImageUploaderSelected { get; set; } = 0;
         public int CustomTextUploaderSelected { get; set; } = 0;
         public int CustomFileUploaderSelected { get; set; } = 0;
