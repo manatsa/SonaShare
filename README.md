@@ -1,179 +1,65 @@
-<p align="center"><a href="https://getsharex.com"><img src="https://getsharex.com/img/ShareX_Banner.png" alt="ShareX Banner"/></a></p>
-<h3 align="center">Screen capture, file sharing and productivity tool</h3>
-<br>
-<div align="center">
-  <a href="https://github.com/ShareX/ShareX/actions/workflows/build.yml"><img src="https://img.shields.io/github/actions/workflow/status/ShareX/ShareX/build.yml?branch=develop&label=Build&cacheSeconds=3600" alt="GitHub Workflow Status"/></a>
-  <a href="./LICENSE.txt"><img src="https://img.shields.io/github/license/ShareX/ShareX?label=License&color=brightgreen&cacheSeconds=3600" alt="License"/></a>
-  <a href="https://github.com/ShareX/ShareX/releases/latest"><img src="https://img.shields.io/github/v/release/ShareX/ShareX?label=Release&color=brightgreen&cacheSeconds=3600" alt="Release"/></a>
-  <a href="https://getsharex.com/downloads"><img src="https://img.shields.io/github/downloads/ShareX/ShareX/total?label=Downloads&cacheSeconds=3600" alt="Downloads"/></a>
-  <a href="https://discord.gg/ShareX"><img src="https://img.shields.io/discord/194170124859736065?label=Discord&cacheSeconds=3600" alt="Discord"/></a>
-  <a href="https://twitter.com/intent/follow?screen_name=ShareX"><img src="https://img.shields.io/twitter/follow/ShareX?cacheSeconds=3600" alt="Twitter"/></a>
-</div>
-<br>
-<p align="center"><a href="https://getsharex.com"><img src="https://getsharex.com/img/ShareX_Screenshot.png" alt="ShareX Screenshot"/></a></p>
-<p align="center">For further information please check our <a href="https://getsharex.com">website</a></p>
+<p align="center"><img src="Branding/sonashare-logo.png" alt="SonaShare" width="420"/></p>
+<h3 align="center">Screen capture, file sharing and productivity tool for the Sona family</h3>
 
-# ShareX - Free Screen Capture, Screenshot, File Sharing and Productivity Tool
+> **SonaShare is based on ShareX (GPL-3.0), https://github.com/ShareX/ShareX**
+>
+> SonaShare is a renamed fork of ShareX, made by Acad Arch Solutions. All credit for
+> the original application goes to the ShareX Team and its contributors. SonaShare is
+> distributed under the same licence, the GNU General Public License v3.0
+> (see [LICENSE.txt](LICENSE.txt)). The upstream copyright notices are kept in every
+> source file.
 
-ShareX is a free and open source screenshot tool, screen recorder, file sharing tool and productivity application for Windows. It is designed for users who need fast screen capture, powerful screenshot editing, automated sharing, custom upload destinations and practical utilities in one lightweight desktop app.
+## What is different from ShareX
 
-With ShareX, you can capture any area of your screen, record video or GIFs, annotate screenshots, upload files, copy shareable links, extract text with OCR, scan QR codes, pick colors and run custom workflows from hotkeys. ShareX is built for speed and control: capture a screenshot, edit it, save it, copy it, upload it or pass it through your own task chain with minimal manual work.
+* **Name and identity.** The product, executable (`SonaShare.exe`), assemblies, namespaces
+  (`SonaShare.*`), settings folder, app id (mutex and installer id), shell integration and
+  icons are SonaShare. SonaShare can be installed next to ShareX without sharing settings.
+* **SonaShare server preset.** A "SonaShare" custom uploader ships by default. It uploads to
+  the SonaShare server (`http://77.216.136.40:5000`), a fork of
+  [Zipline](https://github.com/diced/zipline). Paste your server token into the
+  `Authorization` header, or import the `.sxcu` config from the server (Settings, Generate
+  uploaders, ShareX).
+* **Updates (see below).** SonaShare never installs or advertises upstream ShareX releases.
+* **Upstream channels removed.** The Donate, X, Discord, Reddit, Steam and Microsoft Store
+  links of upstream were removed from the menus and About dialog. The About dialog has a
+  "Based on ShareX (GPL-3.0)" section with the credits and licence.
 
-## Why ShareX?
+## Updates
 
-ShareX combines screen capture, screen recording, image editing, file uploading and automation features that are often split across multiple applications. It is completely free, open source, lightweight, privacy focused and has no advertisements. No account is required to use ShareX.
+The update check points at the **SonaShare GitHub releases**
+(`https://api.github.com/repos/manatsa/SonaShare/releases`), never at upstream ShareX.
 
-ShareX is especially useful for developers, designers, support teams, content creators, technical writers, QA testers and power users who frequently create screenshots, record short clips, share files or document workflows. It can be used as a simple screenshot app, but it also supports advanced workflows for users who want precise control over capture methods, after-capture tasks, upload destinations and hotkeys.
+SonaShare ships as a zip (`SonaShare-<version>-win-x64.zip`), not as an installer. When a newer
+SonaShare release exists, SonaShare tells you and opens the release download in your browser.
+It does not download or run anything by itself. You can turn the automatic check off in
+Application settings. "Check for updates" in the main menu and the About dialog opens
+https://github.com/manatsa/SonaShare/releases.
 
-## Screenshot and Screen Recording Features
+## Settings location
 
-ShareX supports many ways to capture your screen:
+* Personal folder (settings, history, screenshots): `Documents\SonaShare`
+* Personal path override: `%LOCALAPPDATA%\SonaShare\PersonalPath.cfg`
 
-* Fullscreen capture
-* Active window capture
-* Active monitor capture
-* Region capture
-* Scrolling screenshot capture
-* Last region capture
-* Custom region capture
-* Screen recording
-* GIF screen recording
-* Auto capture
+## Building
 
-After capturing a screenshot or recording, ShareX can automatically copy the result to the clipboard, save it to a file, open it in the image editor or photo editor, upload it, print it, show it in Windows Explorer, run an action, scan a QR code or recognize text with OCR. These after-capture tasks make ShareX a flexible screenshot workflow tool instead of only a basic snipping utility.
+SonaShare targets .NET 11 (`net11.0-windows`). It builds on Windows, and it cross-compiles on
+macOS or Linux with the .NET 11 SDK:
 
-## Region Capture and Annotation
+```sh
+dotnet publish SonaShare/SonaShare.csproj -c Release -p:Platform=x64 -r win-x64 \
+  --self-contained true -p:EnableWindowsTargeting=true -o out/SonaShare
+```
 
-ShareX region capture includes tools for selecting exactly what you want to capture and marking it before saving, copying or uploading. You can draw rectangles, ellipses, lines, arrows, freehand lines, text, speech balloons and step numbers, insert images, emojis and cursors, clone parts of the screenshot, and add highlights, blur effects, pixelation, magnification and spotlight effects.
+The GitHub Actions workflow `.github/workflows/build.yml` builds on `windows-latest` and uploads
+`SonaShare-<version>-win-x64.zip`. Tags `v*` publish a GitHub release.
 
-These annotation tools help create clear screenshots for bug reports, documentation, tutorials, support replies, pull requests and release notes. Sensitive information can be hidden with blur, pixelate or smart eraser tools before a screenshot is shared.
+The rename from ShareX was scripted: see [`Scripts/rebrand.py`](Scripts/rebrand.py).
 
-## Built-in Image Editor
+## Licence and attribution
 
-The ShareX image editor lets you crop, annotate, redact, highlight and prepare screenshots after capture. It includes common editing tools such as shapes, arrows, text, freehand drawing, image, emoji and cursor insertion, clone, smart eraser, blur, pixelate, magnify, spotlight, crop, cut out, background editing and image effects.
-
-Because the editor is part of the capture workflow, you can take a screenshot, mark the important area, hide private details and then copy, save or upload the edited image without switching between separate apps.
-
-## Photo Editor
-
-For edits that go beyond annotation, the ShareX [photo editor](https://getsharex.com/docs/photo-editor) is a layer-based editor with selection tools, retouching brushes, adjustment layers, masks, filters, layer styles and editable project files. Edited images can be sent straight back to ShareX to run after-capture tasks, upload or pin to screen.
-
-## File Sharing and Upload Automation
-
-ShareX can upload images, text, files, folders, clipboard content and URLs to many different destinations. After uploading, it can automatically copy the URL to the clipboard, open the URL, shorten the URL, show a QR code or run other configured tasks.
-
-Advanced users can create custom uploaders for services that are not built in. ShareX also provides guides for destinations such as Amazon S3, Google Cloud Storage and Cloudflare R2, making it suitable for both personal screenshot sharing and team workflows where files need to be uploaded to controlled storage.
-
-## Productivity Tools
-
-ShareX includes many utilities that support everyday desktop work:
-
-### Screen & color
-
-* [Color picker](https://getsharex.com/docs/color-picker)
-* [Mouse highlighter](https://getsharex.com/docs/mouse-highlighter)
-* [Pin to screen](https://getsharex.com/docs/pin-to-screen)
-* [Ruler](https://getsharex.com/docs/ruler)
-* [Screen color picker](https://getsharex.com/docs/screen-color-picker)
-
-### Images
-
-* [Background remover](https://getsharex.com/docs/background-remover)
-* [Icon converter](https://getsharex.com/docs/icon-converter)
-* [Image beautifier](https://getsharex.com/docs/image-beautifier)
-* [Image combiner](https://getsharex.com/docs/image-combiner)
-* [Image comparer](https://getsharex.com/docs/image-comparer)
-* [Image converter](https://getsharex.com/docs/image-converter)
-* [Image editor](https://getsharex.com/docs/image-editor)
-* [Image effects](https://getsharex.com/docs/image-effects)
-* [Image resizer](https://getsharex.com/docs/image-resizer)
-* [Image splitter](https://getsharex.com/docs/image-splitter)
-* [Image thumbnailer](https://getsharex.com/docs/image-thumbnailer)
-* [Image viewer](https://getsharex.com/docs/image-viewer)
-* [Image watermark](https://getsharex.com/docs/image-watermark)
-* [Photo editor](https://getsharex.com/docs/photo-editor)
-
-### Video
-
-* [Animated GIF maker](https://getsharex.com/docs/animated-gif-maker)
-* [Animated GIF trimmer](https://getsharex.com/docs/animated-gif-trimmer)
-* [Video converter](https://getsharex.com/docs/video-converter)
-* [Video player](https://getsharex.com/docs/video-player)
-* [Video thumbnailer](https://getsharex.com/docs/video-thumbnailer)
-* [Video trimmer](https://getsharex.com/docs/video-trimmer)
-
-### Data & text
-
-* [Analyze image](https://getsharex.com/docs/analyze-image)
-* [Hash checker](https://getsharex.com/docs/hash-checker)
-* [Index folder](https://getsharex.com/docs/index-folder)
-* [Metadata](https://getsharex.com/docs/metadata)
-* [OCR](https://getsharex.com/docs/ocr)
-* [QR code](https://getsharex.com/docs/qr-code)
-* [Remote storage browser](https://getsharex.com/docs/remote-storage-browser)
-
-### System
-
-* [Borderless window](https://getsharex.com/docs/borderless-window)
-* [Clipboard viewer](https://getsharex.com/docs/clipboard-viewer)
-* [Inspect window](https://getsharex.com/docs/inspect-window)
-* [Monitor test](https://getsharex.com/docs/monitor-test)
-* [Network monitor](https://getsharex.com/docs/network-monitor)
-
-These tools make ShareX useful beyond screenshots. It can help inspect images, prepare assets, extract information, verify files and speed up repetitive tasks.
-
-## Custom Workflows and Hotkeys
-
-ShareX is built around configurable workflows. You can assign hotkeys to capture methods, choose what happens after capture, decide what happens after upload and create actions that run external tools or scripts. This makes it possible to build a workflow such as capture region, annotate image, save locally, upload to a destination, shorten the URL and copy the final link to the clipboard.
-
-The workflow system is one of the main reasons ShareX is popular with power users. Simple tasks can stay simple, while advanced users can automate detailed screenshot, screen recording and file sharing processes.
-
-## Download ShareX
-
-ShareX is available from the official website, GitHub releases, Microsoft Store and Steam. You can install the regular setup version, use a portable version or try development builds if you want the newest changes before a stable release.
-
-For the safest download options, use the official links below.
-
-## Links
-* Official website: https://getsharex.com
-* Downloads: https://getsharex.com/downloads
-* GitHub: https://github.com/ShareX/ShareX
-* Changelog: https://getsharex.com/changelog
-* Screenshots: https://getsharex.com/screenshots
-* Privacy policy: https://getsharex.com/privacy-policy
-* Donate: https://getsharex.com/donate
-* X: https://x.com/ShareX
-* Discord: https://discord.gg/ShareX
-* Reddit: https://www.reddit.com/r/sharex
-* Steam page: https://store.steampowered.com/app/400040/ShareX/
-* Microsoft Store page: https://apps.microsoft.com/detail/9nblggh4z1sp
-* ShareX related projects on GitHub: https://github.com/topics/sharex
-
-## Documents
-* Image effects: https://getsharex.com/image-effects
-* Actions: https://getsharex.com/actions
-* Dev builds: https://getsharex.com/docs/dev-builds
-* Keybinds: https://getsharex.com/docs/keybinds
-* Region capture: https://getsharex.com/docs/region-capture
-* Image editor: https://getsharex.com/docs/image-editor
-* Photo editor: https://getsharex.com/docs/photo-editor
-* Background remover: https://getsharex.com/docs/background-remover
-* Pin to screen: https://getsharex.com/docs/pin-to-screen
-* Scrolling screenshot: https://getsharex.com/docs/scrolling-screenshot
-* Command line arguments: https://getsharex.com/docs/command-line-arguments
-* OCR: https://getsharex.com/docs/ocr
-* Custom uploader: https://getsharex.com/docs/custom-uploader
-* Amazon S3 guide: https://getsharex.com/docs/amazon-s3
-* Google Cloud Storage guide: https://getsharex.com/docs/google-cloud-storage
-* Cloudflare R2 guide: https://getsharex.com/docs/cloudflare-r2
-* Brand assets: https://getsharex.com/brand-assets
-
-## Star History
-
-<a href="https://www.star-history.com/?repos=sharex%2Fsharex&type=date&legend=top-left">
- <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=sharex/sharex&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=sharex/sharex&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=sharex/sharex&type=date&legend=top-left" />
- </picture>
-</a>
+* SonaShare: GPL-3.0, see [LICENSE.txt](LICENSE.txt). The source is public at
+  https://github.com/manatsa/SonaShare as the GPL requires.
+* Based on ShareX, Copyright (c) 2007-2026 ShareX Team, https://github.com/ShareX/ShareX
+* SonaShare modifications: Copyright (c) 2026 Acad Arch Solutions.
+* Third-party libraries keep their own names and licences, see [Licenses](Licenses).
+* Feature documentation for the tools inherited from ShareX lives at https://getsharex.com/docs.

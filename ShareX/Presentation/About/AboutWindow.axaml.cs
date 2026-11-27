@@ -148,23 +148,20 @@ public partial class AboutWindow : Window
     {
         return
         [
-            new AboutSection(Strings.AboutWindow_Team,
-            [
-                Link("Jaex", Links.Jaex),
-                Link("McoreD", Links.McoreD)
-            ]),
             new AboutSection(Strings.AboutWindow_Links,
             [
-                Link(Strings.AboutWindow_Website, Links.Website),
                 Link(Strings.AboutWindow_ProjectPage, Links.GitHub),
-                Link(Strings.AboutWindow_Changelog, Links.Changelog),
-                Link(Strings.AboutWindow_PrivacyPolicy, Links.PrivacyPolicy),
-                Link(Strings.AboutWindow_Donate, Links.Donate),
-                Link("X", Links.X),
-                Link("Discord", Links.Discord),
-                Link("Reddit", Links.Reddit),
-                Link("Steam", Links.Steam),
-                Link("Microsoft Store", Links.MicrosoftStore)
+                Link("Check for updates", Links.Releases),
+                Link("SonaShare server", Links.SonaShareServer),
+                Link(Strings.AboutWindow_PrivacyPolicy, Links.PrivacyPolicy)
+            ]),
+            // Attribution required by good practice for a GPL-3.0 fork. Do not remove.
+            new AboutSection("Based on ShareX (GPL-3.0)",
+            [
+                Link("ShareX", Links.Upstream),
+                Link("License (GPL-3.0)", Links.UpstreamLicense),
+                Link("ShareX Team: Jaex", Links.Jaex),
+                Link("ShareX Team: McoreD", Links.McoreD)
             ])
         ];
     }

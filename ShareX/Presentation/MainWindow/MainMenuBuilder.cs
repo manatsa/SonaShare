@@ -74,9 +74,7 @@ internal sealed class MainMenuBuilder
             new(Strings.MainMenuBuilder_ImageHistory, AppIcons.ImageHistory, () => Run(MainFormCommand.ImageHistory)),
             new(Strings.MainMenuBuilder_Stats, AppIcons.BarChart, () => Run(MainFormCommand.Stats)),
             new(Strings.MainMenuBuilder_Debug, AppIcons.Bug, BuildDebugMenu),
-            new(Strings.MainMenuBuilder_Donate, AppIcons.Heart, () => Run(MainFormCommand.Donate)),
-            new(Strings.MainMenuBuilder_FollowShareX, AppIcons.Follow, () => Run(MainFormCommand.X)),
-            new(Strings.MainMenuBuilder_Discord, AppIcons.Discord, () => Run(MainFormCommand.Discord)),
+            new("Check for updates", AppIcons.Download, () => Run(MainFormCommand.Donate)),
             new(Strings.MainMenuBuilder_About, AppIcons.Info, () => Run(MainFormCommand.About))
         };
     }

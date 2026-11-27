@@ -159,6 +159,11 @@ namespace ShareX.HelpersLib
 
                     if (asset == null)
                     {
+                        asset = FindAsset(release, "win-x64.zip");
+                    }
+
+                    if (asset == null)
+                    {
                         asset = FindAsset(release, "portable-x64.zip");
                     }
 

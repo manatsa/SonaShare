@@ -194,17 +194,8 @@ public static class MainWindowIntegration
                 UploadManager.ShareURL(Links.Website);
                 break;
             case MainFormCommand.Donate:
-#if STEAM
-                URLHelpers.OpenURL(Links.Website);
-#else
-                URLHelpers.OpenURL(Links.Donate);
-#endif
-                break;
-            case MainFormCommand.X:
-                URLHelpers.OpenURL(Links.XFollow);
-                break;
-            case MainFormCommand.Discord:
-                URLHelpers.OpenURL(Links.Discord);
+                // SonaShare: opens the SonaShare GitHub releases page ("Check for updates").
+                URLHelpers.OpenURL(Links.Releases);
                 break;
             case MainFormCommand.About:
                 AboutWindowIntegration.Show();

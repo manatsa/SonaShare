@@ -15,12 +15,12 @@
 #define MyAppFileName MyAppName + ".exe"
 #define MyAppFilePath MyAppReleaseDirectory + "\" + MyAppFileName
 #define MyAppVersion GetStringFileInfo(MyAppFilePath, "ProductVersion")
-#define MyAppPublisher "ShareX Team"
-#define MyAppURL "https://getsharex.com"
-#define MyAppId "82E6AC09-0FEF-4390-AD9F-0DD3F5561EFC"
+#define MyAppPublisher "Acad Arch Solutions"
+#define MyAppURL "https://github.com/manatsa/SonaShare"
+#define MyAppId "72CDA689-5D78-4B77-AC34-9C3A40FA6469"
 
 [Setup]
-AppCopyright=Copyright (c) 2007-2026 ShareX Team
+AppCopyright=Copyright (c) 2007-2026 ShareX Team; Copyright (c) 2026 Acad Arch Solutions
 AppId={#MyAppId}
 AppMutex={#MyAppId}
 AppName={#MyAppName}

@@ -33,9 +33,11 @@ namespace ShareX
 
         public override GitHubUpdateChecker CreateUpdateChecker()
         {
-            return new GitHubUpdateChecker("ShareX", "ShareX")
+            // SonaShare checks its own GitHub releases, never upstream ShareX releases.
+            // SonaShare ships as a zip, so updates always open the release download in the browser.
+            return new GitHubUpdateChecker(Links.GitHubOwner, Links.GitHubRepo)
             {
-                IsPortable = StartupOptions.Portable,
+                IsPortable = true,
                 IncludePreRelease = UpdateChannel == UpdateChannel.PreRelease,
                 IgnoreRevision = true
             };

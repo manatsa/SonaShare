@@ -1,8 +1,8 @@
 <Project>
   <PropertyGroup>
-    <Company>ShareX Team</Company>
+    <Company>Acad Arch Solutions</Company>
     <Product>ShareX</Product>
-    <Copyright>Copyright (c) 2007-2026 ShareX Team</Copyright>
+    <Copyright>Copyright (c) 2007-2026 ShareX Team; Copyright (c) 2026 Acad Arch Solutions</Copyright>
     <Version>22.5.0</Version>
     <EmbeddedResourceUseDependentUponConvention>true</EmbeddedResourceUseDependentUponConvention>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>

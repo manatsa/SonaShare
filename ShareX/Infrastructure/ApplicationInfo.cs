@@ -34,7 +34,7 @@ namespace ShareX;
 internal static class ApplicationInfo
 {
     internal const string Name = "ShareX";
-    internal const string MutexName = "82E6AC09-0FEF-4390-AD9F-0DD3F5561EFC";
+    internal const string MutexName = "72CDA689-5D78-4B77-AC34-9C3A40FA6469";
     internal static readonly string PipeName = $"{Environment.MachineName}-{Environment.UserName}-{Name}";
 
     internal const ShareXBuild Build =
@@ -50,7 +50,7 @@ internal static class ApplicationInfo
         ShareXBuild.Unknown;
 #endif
 
-    internal const bool Dev = true;
+    internal const bool Dev = false;
 
     internal static string VersionText
     {

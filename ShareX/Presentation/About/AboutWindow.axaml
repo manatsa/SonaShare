@@ -89,6 +89,15 @@
                         </StackPanel>
                     </StackPanel>
 
+                    <TextBlock Grid.Row="3"
+                               VerticalAlignment="Bottom"
+                               FontSize="12"
+                               FontWeight="Normal"
+                               TextAlignment="Center"
+                               TextWrapping="Wrap"
+                               Text="SonaShare is based on ShareX (GPL-3.0), https://github.com/ShareX/ShareX"
+                               Foreground="{DynamicResource ShareX.Brush.Text.Secondary}"/>
+
                     <TextBlock x:Name="CopyrightText"
                                Grid.Row="4"
                                FontSize="12"

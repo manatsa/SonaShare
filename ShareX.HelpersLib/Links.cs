@@ -27,27 +27,33 @@ namespace ShareX.HelpersLib
 {
     public static class Links
     {
-        public const string Website = "https://getsharex.com";
-        public const string Callback = Website + "/callback/";
-        public const string Changelog = Website + "/changelog";
-        public const string Donate = Website + "/donate";
-        public const string PrivacyPolicy = Website + "/privacy-policy";
-        public const string ImageEffects = Website + "/image-effects";
-        public const string Actions = Website + "/actions";
-        private const string Docs = Website + "/docs";
+        // SonaShare project links
+        public const string GitHubOwner = "manatsa";
+        public const string GitHubRepo = "SonaShare";
+        public const string GitHub = "https://github.com/" + GitHubOwner + "/" + GitHubRepo;
+        public const string Website = GitHub;
+        public const string Releases = GitHub + "/releases";
+        public const string Changelog = Releases;
+        public const string GitHubIssues = GitHub + "/issues?q=is%3Aissue";
+        public const string PrivacyPolicy = GitHub + "#privacy";
+        public const string SonaShareServer = "http://77.216.136.40:5000";
+
+        // Upstream project (SonaShare is based on ShareX, GPL-3.0). Kept for attribution.
+        public const string Upstream = "https://github.com/ShareX/ShareX";
+        public const string UpstreamWebsite = "https://getsharex.com";
+        public const string UpstreamLicense = Upstream + "/blob/develop/LICENSE.txt";
+        public const string Jaex = "https://github.com/Jaex";
+        public const string McoreD = "https://github.com/McoreD";
+
+        // OAuth callback registered by upstream for its bundled API keys.
+        public const string Callback = UpstreamWebsite + "/callback/";
+
+        // Feature documentation is maintained upstream.
+        public const string ImageEffects = UpstreamWebsite + "/image-effects";
+        public const string Actions = UpstreamWebsite + "/actions";
+        private const string Docs = UpstreamWebsite + "/docs";
         public const string DocsCustomUploader = Docs + "/custom-uploader";
         public const string DocsKeybinds = Docs + "/keybinds";
         public const string DocsScrollingScreenshot = Docs + "/scrolling-screenshot";
-
-        public const string GitHub = "https://github.com/ShareX/ShareX";
-        public const string GitHubIssues = GitHub + "/issues?q=is%3Aissue";
-        public const string Jaex = "https://github.com/Jaex";
-        public const string McoreD = "https://github.com/McoreD";
-        public const string Discord = "https://discord.gg/ShareX";
-        public const string X = "https://x.com/ShareX";
-        public const string XFollow = "https://x.com/intent/follow?screen_name=ShareX";
-        public const string Reddit = "https://www.reddit.com/r/sharex";
-        public const string Steam = "https://store.steampowered.com/app/400040/ShareX/";
-        public const string MicrosoftStore = "https://apps.microsoft.com/detail/9nblggh4z1sp";
     }
 }
