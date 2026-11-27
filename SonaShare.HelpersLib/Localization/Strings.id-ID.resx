@@ -365,7 +365,7 @@
     <value>Warna standar</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Pemilih warna</value>
+    <value>SonaShare - Pemilih warna</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Kuning %</value>
@@ -431,7 +431,7 @@
     <value>Instal</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Unduh pembaruan ShareX dan berkas lain yang diperlukan.</value>
+    <value>Unduh pembaruan SonaShare dan berkas lain yang diperlukan.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Unduh</value>
@@ -443,12 +443,12 @@
     <value>Tanda tangan digital tidak valid</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows tidak dapat memverifikasi tanda tangan digital yang valid untuk penginstal yang diunduh. File mungkin telah diubah atau mungkin bukan penginstal ShareX resmi.
+    <value>Windows tidak dapat memverifikasi tanda tangan digital yang valid untuk penginstal yang diunduh. File mungkin telah diubah atau mungkin bukan penginstal SonaShare resmi.
 
 Apakah Anda tetap ingin menjalankannya?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Pengunduh berkas</value>
+    <value>SonaShare - Pengunduh berkas</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Ukuran absolut</value>
@@ -505,7 +505,7 @@ Apakah Anda tetap ingin menjalankannya?</value>
     <value>Kirim laporan kesalahan</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Kesalahan</value>
+    <value>SonaShare - Kesalahan</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Terjadi kesalahan yang tidak terduga.</value>
@@ -670,7 +670,7 @@ Apakah Anda tetap ingin menjalankannya?</value>
     <value>Unggah seret dan jatuhkan</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Keluar ShareX</value>
+    <value>Keluar SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Unggah file</value>
@@ -898,7 +898,7 @@ Apakah Anda tetap ingin menjalankannya?</value>
     <value>Buka gambar</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Penampil gambar</value>
+    <value>SonaShare - Penampil gambar</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Persegi besar</value>
@@ -922,7 +922,7 @@ Apakah Anda tetap ingin menjalankannya?</value>
     <value>Masukan</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Batal</value>
@@ -949,7 +949,7 @@ Apakah Anda tetap ingin menjalankannya?</value>
     <value>Keluaran</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Deteksi secara otomatis</value>
@@ -1042,7 +1042,7 @@ Apakah Anda tetap ingin menjalankannya?</value>
     <value>Pratinjau...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Opsi cetak</value>
+    <value>SonaShare - Opsi cetak</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 Hari</value>
@@ -1390,7 +1390,7 @@ Apakah Anda tetap ingin menjalankannya?</value>
     <value>Pembaruan tersedia</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Pembaruan ShareX tersedia</value>
+    <value>Pembaruan SonaShare tersedia</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Lihat catatan perubahan</value>

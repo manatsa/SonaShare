@@ -200,7 +200,7 @@ public partial class DownloaderWindow : Window
         ActionButton.Content = Localization.Strings.DownloaderForm_StartDownload_Cancel;
         DownloadProgress.Value = 0;
 
-        string folderPath = Path.Combine(Path.GetTempPath(), "ShareX");
+        string folderPath = Path.Combine(Path.GetTempPath(), "SonaShare");
         FileHelpers.CreateDirectory(folderPath);
         DownloadLocation = Path.Combine(folderPath, FileName);
 
@@ -273,7 +273,7 @@ public partial class DownloaderWindow : Window
                 RunInstaller();
             })
             {
-                // Keep the process alive during ShareX shutdown so the delayed
+                // Keep the process alive during SonaShare shutdown so the delayed
                 // installer launch is not abandoned before Process.Start().
                 IsBackground = false
             };

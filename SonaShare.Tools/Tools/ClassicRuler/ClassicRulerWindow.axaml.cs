@@ -41,7 +41,7 @@ using DrawingRectangle = System.Drawing.Rectangle;
 namespace SonaShare.Tools;
 
 /// <summary>
-/// Ruler that works like the ShareX 21 one: it freezes the screen and measures a freely drawn rectangle.
+/// Ruler that works like the SonaShare 21 one: it freezes the screen and measures a freely drawn rectangle.
 /// </summary>
 public partial class ClassicRulerWindow : Window
 {

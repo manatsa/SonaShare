@@ -122,7 +122,7 @@
     <value>עיון לאיתור ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>ערכים נמוכים משפרים את האיכות ומגדילים את הקובץ. 0 הוא ללא אובדן; ברירת המחדל של ShareX היא 28.</value>
+    <value>ערכים נמוכים משפרים את האיכות ומגדילים את הקובץ. 0 הוא ללא אובדן; ברירת המחדל של SonaShare היא 28.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>ביטול</value>
@@ -395,7 +395,7 @@
     <value>קצב סיביות יעד (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - אפשרויות הקלטת מסך</value>
+    <value>SonaShare - אפשרויות הקלטת מסך</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>כוונון</value>
@@ -482,7 +482,7 @@
     <value>התחלה</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - הקלטת מסך</value>
+    <value>SonaShare - הקלטת מסך</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>התעלמות אוטומטית מהקצה התחתון</value>
@@ -560,7 +560,7 @@
     <value>פעמים</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - לכידה בגלילה</value>
+    <value>SonaShare - לכידה בגלילה</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>העלאה / שמירה</value>

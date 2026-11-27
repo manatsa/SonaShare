@@ -1300,7 +1300,7 @@
     <value>قلب عمودي</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" لا يدعم الطبقات. هل تريد حفظ نسخة مسطحة بهذا التنسيق، أم الحفظ كمشروع ShareX Photo Editor للاحتفاظ بالطبقات؟</value>
+    <value>"{0}" لا يدعم الطبقات. هل تريد حفظ نسخة مسطحة بهذا التنسيق، أم الحفظ كمشروع SonaShare Photo Editor للاحتفاظ بالطبقات؟</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>تحويل حر</value>
@@ -1909,7 +1909,7 @@
     <value>إرسال إلى الخلف</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>إرسال إلى ShareX (مهام ما بعد الالتقاط)</value>
+    <value>إرسال إلى SonaShare (مهام ما بعد الالتقاط)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>تعيين حجم الخط</value>
@@ -1927,7 +1927,7 @@
     <value>شكل {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>مشاركة عبر ShareX</value>
+    <value>مشاركة عبر SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>إظهار</value>
@@ -2047,7 +2047,7 @@
     <value>إلغاء ربط الطبقات</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>رفع باستخدام ShareX</value>
+    <value>رفع باستخدام SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>عمودي</value>
@@ -2830,10 +2830,10 @@
     <value>الملف غير موجود.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>تعذر فتح "{0}" لأنه ليس مشروع ShareX Photo Editor صالحاً أو أن الملف تالف.</value>
+    <value>تعذر فتح "{0}" لأنه ليس مشروع SonaShare Photo Editor صالحاً أو أن الملف تالف.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>مشروع ShareX Photo Editor</value>
+    <value>مشروع SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>يتطلب تصدير TIFF نظام Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   المستند: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - محرر الصور - ShareX</value>
+    <value>{0} - محرر الصور - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>عدم الحفظ</value>
@@ -3385,7 +3385,7 @@
     <value>العرض: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - محرر الصور</value>
+    <value>SonaShare - محرر الصور</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>التقسيمات الفرعية:</value>

@@ -1306,7 +1306,7 @@ Gli appunti non contengono un’immagine.</value>
     <value>Dimensioni: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor immagini</value>
+    <value>SonaShare - Editor immagini</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Sfondo:</value>

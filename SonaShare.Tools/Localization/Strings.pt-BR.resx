@@ -125,7 +125,7 @@
     <value>Salvar</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - Opções de análise de imagem</value>
+    <value>SonaShare - Opções de análise de imagem</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Testar conexão</value>
@@ -212,7 +212,7 @@
     <value>Selecionar região...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - Analisar imagem</value>
+    <value>SonaShare - Analisar imagem</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>Falha ao criar GIF: {0}</value>
@@ -335,7 +335,7 @@
     <value>Linha do tempo do GIF e seleção de corte</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Aparador de GIFs animados</value>
+    <value>SonaShare - Aparador de GIFs animados</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Este GIF contém um bloco gráfico de texto simples que o aparador sem perdas não pode copiar com segurança.</value>
@@ -396,7 +396,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecione uma imagem para visualizá-la aqui.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - Removedor de fundo</value>
+    <value>SonaShare - Removedor de fundo</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Não foi possível alternar a janela selecionada. {0}</value>
@@ -423,7 +423,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecionar janela</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - Janela sem bordas</value>
+    <value>SonaShare - Janela sem bordas</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Alterne novamente para restaurar a borda e o tamanho originais da janela.</value>
@@ -450,7 +450,7 @@ Caminho do arquivo: {0}</value>
     <value>Largura: {0} px | Altura: {1} px | Área: {2} px | Perímetro: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - Régua</value>
+    <value>SonaShare - Régua</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Conteúdo da área de transferência</value>
@@ -501,7 +501,7 @@ Caminho do arquivo: {0}</value>
     <value>Atualizar</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - Visualizador da área de transferência</value>
+    <value>SonaShare - Visualizador da área de transferência</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>Índice de {0}</value>
@@ -588,7 +588,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecionar pasta para indexar</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - Indexador de diretórios</value>
+    <value>SonaShare - Indexador de diretórios</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Exibir tamanhos</value>
@@ -711,7 +711,7 @@ Caminho do arquivo: {0}</value>
     <value>Segundo arquivo</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - Verificador de hash</value>
+    <value>SonaShare - Verificador de hash</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Parar</value>
@@ -801,7 +801,7 @@ Caminho do arquivo: {0}</value>
     <value>Salvar ícone como</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - Conversor de ícones</value>
+    <value>SonaShare - Conversor de ícones</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Tamanhos</value>
@@ -879,7 +879,7 @@ Caminho do arquivo: {0}</value>
     <value>Orientação</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - Combinador de imagens</value>
+    <value>SonaShare - Combinador de imagens</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Espaçamento</value>
@@ -930,7 +930,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecione Imagem 1 e Imagem 2 para exibir a visualização da comparação.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - Comparador de imagens</value>
+    <value>SonaShare - Comparador de imagens</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Controle deslizante</value>
@@ -1056,7 +1056,7 @@ Caminho do arquivo: {0}</value>
     <value>Linhas</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - Divisor de imagens</value>
+    <value>SonaShare - Divisor de imagens</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Dividir imagem</value>
@@ -1113,7 +1113,7 @@ Caminho do arquivo: {0}</value>
     <value>Saída</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Gerador de miniaturas</value>
+    <value>SonaShare - Gerador de miniaturas</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Tamanho da miniatura</value>
@@ -1170,7 +1170,7 @@ Caminho do arquivo: {0}</value>
     <value>{0:n0} pasta</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Gerado pelo ShareX Directory Indexer em {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. A versão mais recente pode ser baixada em: {1}</value>
+    <value>Gerado pelo SonaShare Directory Indexer em {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. A versão mais recente pode ser baixada em: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Clique em um controle para inspecioná-lo  |  Esc para cancelar</value>
@@ -1251,7 +1251,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecionar janela</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - Inspecionar janela</value>
+    <value>SonaShare - Inspecionar janela</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Informações da janela</value>
@@ -1355,10 +1355,10 @@ Caminho do arquivo: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - Metadados</value>
+    <value>SonaShare - Metadados</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - Metadados - {0}</value>
+    <value>SonaShare - Metadados - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -1439,7 +1439,7 @@ Caminho do arquivo: {0}</value>
     <value>Vermelho</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - Teste do monitor</value>
+    <value>SonaShare - Teste do monitor</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Velocidade</value>
@@ -1451,7 +1451,7 @@ Caminho do arquivo: {0}</value>
     <value>Use uma cor transparente para desativar o realce persistente.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Ativar automaticamente quando o ShareX for iniciado</value>
+    <value>Ativar automaticamente quando o SonaShare for iniciado</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Destaque do círculo</value>
@@ -1616,7 +1616,7 @@ Caminho do arquivo: {0}</value>
     <value>Intervalo</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Monitor de rede</value>
+    <value>SonaShare - Monitor de rede</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Iniciar</value>
@@ -1703,7 +1703,7 @@ Caminho do arquivo: {0}</value>
     <value>Separar parágrafos</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - Reconhecimento óptico de caracteres</value>
+    <value>SonaShare - Reconhecimento óptico de caracteres</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>Linha única</value>
@@ -1805,7 +1805,7 @@ Caminho do arquivo: {0}</value>
     <value>Distância da borda da tela</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - Opções de Fixar na tela</value>
+    <value>SonaShare - Opções de Fixar na tela</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Tamanho e opacidade</value>
@@ -1841,7 +1841,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecionar região...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - Fixar na tela</value>
+    <value>SonaShare - Fixar na tela</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Fechar</value>
@@ -1928,7 +1928,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecione uma imagem que contenha um código QR</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - Código QR</value>
+    <value>SonaShare - Código QR</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Enviar</value>
@@ -2048,7 +2048,7 @@ Caminho do arquivo: {0}</value>
     <value>Tolerância: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - Medir</value>
+    <value>SonaShare - Medir</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Escolha um vídeo para começar.</value>
@@ -2141,7 +2141,7 @@ Caminho do arquivo: {0}</value>
     <value>Resultado</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - Conversor de vídeo</value>
+    <value>SonaShare - Conversor de vídeo</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Arquivo menor</value>
@@ -2186,7 +2186,7 @@ Caminho do arquivo: {0}</value>
     <value>Posição de reprodução</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Reprodutor de vídeo</value>
+    <value>SonaShare - Reprodutor de vídeo</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Ativar som</value>
@@ -2270,7 +2270,7 @@ Caminho do arquivo: {0}</value>
     <value>Selecionar vídeo</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Gerador de miniaturas de vídeo</value>
+    <value>SonaShare - Gerador de miniaturas de vídeo</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Exibir marcas de tempo</value>
@@ -2372,7 +2372,7 @@ Caminho do arquivo: {0}</value>
     <value>Linha do tempo do vídeo e seleção de corte</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Cortador de vídeo</value>
+    <value>SonaShare - Cortador de vídeo</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Modo de corte:</value>

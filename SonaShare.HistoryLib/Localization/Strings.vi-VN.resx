@@ -325,10 +325,10 @@
     <value>Cài đặt</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - Lịch sử</value>
+    <value>SonaShare - Lịch sử</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - Lịch sử ảnh</value>
+    <value>SonaShare - Lịch sử ảnh</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>URL rút gọn</value>
@@ -576,7 +576,7 @@
     <value>Thời điểm trong ngày</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Thống kê</value>
+    <value>SonaShare - Thống kê</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Hôm nay</value>

@@ -18,7 +18,7 @@
         WindowStartupLocation="CenterScreen">
 
     <Window.Resources>
-        <!-- A small picture of a ShareX window: sidebar, a few text lines and an accent button. -->
+        <!-- A small picture of a SonaShare window: sidebar, a few text lines and an accent button. -->
         <ControlTemplate x:Key="MiniWindowTemplate" TargetType="ContentControl">
             <Border Classes="frame" Width="186" Height="84" CornerRadius="6" BorderThickness="1" ClipToBounds="True">
                 <Grid ColumnDefinitions="28,*">

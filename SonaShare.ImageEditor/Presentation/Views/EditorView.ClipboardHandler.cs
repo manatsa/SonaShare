@@ -267,7 +267,7 @@ namespace SonaShare.ImageEditor.Presentation.Views
         {
             if (_workspaceDisposed || DataContext is not MainViewModel vm) return;
 
-            // Embedded hosts (region capture) open right after ShareX copied the previous capture to the clipboard,
+            // Embedded hosts (region capture) open right after SonaShare copied the previous capture to the clipboard,
             // and decoding it would delay the first mouse moves. Ctrl+V does not check CanPaste either.
             if (_isWorkspaceHostMode)
             {

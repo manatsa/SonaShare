@@ -28,7 +28,7 @@ using Avalonia.Media;
 
 namespace SonaShare.Icons;
 
-/// <summary>A ShareX icon: an SVG drawing on a square grid, scaled to whatever size it is shown at.</summary>
+/// <summary>A SonaShare icon: an SVG drawing on a square grid, scaled to whatever size it is shown at.</summary>
 public sealed class VectorIcon
 {
     private readonly SvgIconDrawing? _drawing;

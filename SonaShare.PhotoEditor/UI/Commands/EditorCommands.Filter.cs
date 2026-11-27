@@ -146,7 +146,7 @@ public static partial class EditorCommands
         return RunLibraryEffectAsync(w, effect.GetType());
     }
 
-    /// <summary>Runs an effect from the shared ShareX image effects library with a generated parameter dialog.</summary>
+    /// <summary>Runs an effect from the shared SonaShare image effects library with a generated parameter dialog.</summary>
     private static async Task RunLibraryEffectAsync(PhotoEditorWindow w, Type effectType, Dictionary<string, object?>? preset = null)
     {
         var (raster, smart) = FilterTarget(w);

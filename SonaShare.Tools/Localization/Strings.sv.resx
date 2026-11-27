@@ -125,7 +125,7 @@
     <value>Spara</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX – Alternativ för bildanalys</value>
+    <value>SonaShare – Alternativ för bildanalys</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Testa anslutningen</value>
@@ -212,7 +212,7 @@
     <value>Välj område...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX – Analysera bild</value>
+    <value>SonaShare – Analysera bild</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>Det gick inte att skapa GIF: {0}</value>
@@ -335,7 +335,7 @@
     <value>GIF-tidslinje och trimningsmarkering</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Trimning av animerade GIF-filer</value>
+    <value>SonaShare - Trimning av animerade GIF-filer</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Den här GIF-filen innehåller ett grafikblock med oformaterad text som verktyget för förlustfri trimning inte kan kopiera säkert.</value>
@@ -396,7 +396,7 @@ Filsökväg: {0}</value>
     <value>Välj en bild för att förhandsgranska den här.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX – Bakgrundsborttagning</value>
+    <value>SonaShare – Bakgrundsborttagning</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Det gick inte att växla det valda fönstret. {0}</value>
@@ -423,7 +423,7 @@ Filsökväg: {0}</value>
     <value>Välj fönster</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX – Kantlöst fönster</value>
+    <value>SonaShare – Kantlöst fönster</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Växla igen för att återställa den ursprungliga kanten och fönsterstorleken.</value>
@@ -450,7 +450,7 @@ Filsökväg: {0}</value>
     <value>Bredd: {0} px | Höjd: {1} px | Area: {2} px | Omkrets: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX – Linjal</value>
+    <value>SonaShare – Linjal</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Innehåll i Urklipp</value>
@@ -501,7 +501,7 @@ Filsökväg: {0}</value>
     <value>Uppdatera</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX – Urklippsvisare</value>
+    <value>SonaShare – Urklippsvisare</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>Index för {0}</value>
@@ -588,7 +588,7 @@ Filsökväg: {0}</value>
     <value>Välj mapp att indexera</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX – Katalogindexerare</value>
+    <value>SonaShare – Katalogindexerare</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Visa storlekar</value>
@@ -711,7 +711,7 @@ Filsökväg: {0}</value>
     <value>Andra filen</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX – Kontrollsummekontroll</value>
+    <value>SonaShare – Kontrollsummekontroll</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Stoppa</value>
@@ -801,7 +801,7 @@ Filsökväg: {0}</value>
     <value>Spara ikon som</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX – Ikonkonverterare</value>
+    <value>SonaShare – Ikonkonverterare</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Storlekar</value>
@@ -879,7 +879,7 @@ Filsökväg: {0}</value>
     <value>Orientering</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX – Bildkombinerare</value>
+    <value>SonaShare – Bildkombinerare</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Mellanrum</value>
@@ -930,7 +930,7 @@ Filsökväg: {0}</value>
     <value>Välj Bild 1 och Bild 2 för att visa jämförelseförhandsgranskningen.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX – Bildjämförelse</value>
+    <value>SonaShare – Bildjämförelse</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Skjutreglage</value>
@@ -1056,7 +1056,7 @@ Filsökväg: {0}</value>
     <value>Rader</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX – Bilddelare</value>
+    <value>SonaShare – Bilddelare</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Dela bild</value>
@@ -1113,7 +1113,7 @@ Filsökväg: {0}</value>
     <value>Utdata</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Bildminiatyrskapare</value>
+    <value>SonaShare – Bildminiatyrskapare</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Miniatyrstorlek</value>
@@ -1170,7 +1170,7 @@ Filsökväg: {0}</value>
     <value>{0:n0} mapp</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Genererat av ShareX Directory Indexer den {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Den senaste versionen kan hämtas från: {1}</value>
+    <value>Genererat av SonaShare Directory Indexer den {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Den senaste versionen kan hämtas från: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Klicka på en kontroll för att granska den  |  Esc för att avbryta</value>
@@ -1251,7 +1251,7 @@ Filsökväg: {0}</value>
     <value>Välj fönster</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX – Granska fönster</value>
+    <value>SonaShare – Granska fönster</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Fönsterinformation</value>
@@ -1355,10 +1355,10 @@ Filsökväg: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX – Metadata</value>
+    <value>SonaShare – Metadata</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX – Metadata – {0}</value>
+    <value>SonaShare – Metadata – {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Avbryt</value>
@@ -1439,7 +1439,7 @@ Filsökväg: {0}</value>
     <value>Röd</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX – Bildskärmstest</value>
+    <value>SonaShare – Bildskärmstest</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Hastighet</value>
@@ -1451,7 +1451,7 @@ Filsökväg: {0}</value>
     <value>Använd en genomskinlig färg för att inaktivera den ihållande markeringen.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Aktiveras automatiskt när ShareX startar</value>
+    <value>Aktiveras automatiskt när SonaShare startar</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Cirkel höjdpunkt</value>
@@ -1616,7 +1616,7 @@ Filsökväg: {0}</value>
     <value>Intervall</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Nätverksövervakare</value>
+    <value>SonaShare - Nätverksövervakare</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Starta</value>
@@ -1703,7 +1703,7 @@ Filsökväg: {0}</value>
     <value>Separera stycken</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX – Optisk teckenigenkänning</value>
+    <value>SonaShare – Optisk teckenigenkänning</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>En rad</value>
@@ -1805,7 +1805,7 @@ Filsökväg: {0}</value>
     <value>Förskjutning från skärmkanten</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX – Alternativ för Fäst på skärmen</value>
+    <value>SonaShare – Alternativ för Fäst på skärmen</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Storlek och opacitet</value>
@@ -1841,7 +1841,7 @@ Filsökväg: {0}</value>
     <value>Välj område...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX – Fäst på skärmen</value>
+    <value>SonaShare – Fäst på skärmen</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Stäng</value>
@@ -1928,7 +1928,7 @@ Filsökväg: {0}</value>
     <value>Välj en bild som innehåller en QR-kod</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX – QR-kod</value>
+    <value>SonaShare – QR-kod</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Ladda upp</value>
@@ -2048,7 +2048,7 @@ Filsökväg: {0}</value>
     <value>Tolerans: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX – Mätning</value>
+    <value>SonaShare – Mätning</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Välj en video för att börja.</value>
@@ -2141,7 +2141,7 @@ Filsökväg: {0}</value>
     <value>Resultat</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX – Videokonverterare</value>
+    <value>SonaShare – Videokonverterare</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Mindre fil</value>
@@ -2186,7 +2186,7 @@ Filsökväg: {0}</value>
     <value>Uppspelningsposition</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Videospelare</value>
+    <value>SonaShare - Videospelare</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Slå på ljudet</value>
@@ -2270,7 +2270,7 @@ Filsökväg: {0}</value>
     <value>Välj video</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Videominiatyrskapare</value>
+    <value>SonaShare – Videominiatyrskapare</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Visa tidsstämplar</value>
@@ -2372,7 +2372,7 @@ Filsökväg: {0}</value>
     <value>Videotidslinje och trimningsmarkering</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX – Videotrimning</value>
+    <value>SonaShare – Videotrimning</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Trimningsläge:</value>

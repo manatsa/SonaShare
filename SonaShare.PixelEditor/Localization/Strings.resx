@@ -820,7 +820,7 @@
     <value>Palettes</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>ShareX Pixel editor sprite</value>
+    <value>SonaShare Pixel editor sprite</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>Blend Mode</value>
@@ -1795,9 +1795,9 @@
     <value>Pixel Editor</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - Pixel editor</value>
+    <value>SonaShare - Pixel editor</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - Pixel editor</value>
+    <value>{0} - SonaShare - Pixel editor</value>
   </data>
 </root>

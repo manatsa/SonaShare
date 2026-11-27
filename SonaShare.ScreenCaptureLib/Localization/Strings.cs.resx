@@ -122,7 +122,7 @@
     <value>Vyhledat ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Nižší hodnoty zvyšují kvalitu i velikost souboru. Hodnota 0 je bezeztrátová; výchozí hodnota ShareX je 28.</value>
+    <value>Nižší hodnoty zvyšují kvalitu i velikost souboru. Hodnota 0 je bezeztrátová; výchozí hodnota SonaShare je 28.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Zrušit</value>
@@ -395,7 +395,7 @@
     <value>Cílový datový tok (kb/s)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX – Možnosti nahrávání obrazovky</value>
+    <value>SonaShare – Možnosti nahrávání obrazovky</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Ladění</value>
@@ -486,7 +486,7 @@
     <value>Spustit</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX – Nahrávání obrazovky</value>
+    <value>SonaShare – Nahrávání obrazovky</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Automaticky ignorovat dolní okraj</value>
@@ -564,7 +564,7 @@
     <value>krát</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX – Posouvající se snímek</value>
+    <value>SonaShare – Posouvající se snímek</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Nahrát / Uložit</value>

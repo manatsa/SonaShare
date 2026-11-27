@@ -215,7 +215,7 @@ internal sealed class CropAdorner
     }
 
     /// <summary>
-    /// Shows the crop position and size in image pixels, like the ShareX 21 editor.
+    /// Shows the crop position and size in image pixels, like the SonaShare 21 editor.
     /// </summary>
     private void UpdateCropInfo(Canvas overlay, double left, double top, double width, double height, double overlayLeft, double overlayTop)
     {

@@ -791,7 +791,7 @@ public static class SpriteFile
             }).ToList(),
             meta = new
             {
-                app = "ShareX Pixel Editor",
+                app = "SonaShare Pixel Editor",
                 image = Path.GetFileName(path),
                 format = "RGBA8888",
                 size = new { w = sheet.Width, h = sheet.Height },

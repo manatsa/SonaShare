@@ -206,7 +206,7 @@
     <value>不支持的请求格式：{0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX - 目标设置</value>
+    <value>SonaShare - 目标设置</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API 密钥:</value>
@@ -863,7 +863,7 @@
     <value>发送</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX - 发送电子邮件</value>
+    <value>SonaShare - 发送电子邮件</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>主题</value>
@@ -1079,7 +1079,7 @@
     <value>取消</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX - 授权</value>
+    <value>SonaShare - 授权</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>正在等待浏览器中的授权完成...</value>
@@ -1117,7 +1117,7 @@
     <value>ownCloud 主机为空。</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX - 选择</value>
+    <value>SonaShare - 选择</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>结果</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX - 响应</value>
+    <value>SonaShare - 响应</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>短网址</value>
@@ -1370,7 +1370,7 @@
     <value>输入或粘贴要上传的文本。</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX - 文本上传</value>
+    <value>SonaShare - 文本上传</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>文本上传</value>
@@ -1493,7 +1493,7 @@
     <value>确定</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX - YouTube 视频选项</value>
+    <value>SonaShare - YouTube 视频选项</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>标题</value>

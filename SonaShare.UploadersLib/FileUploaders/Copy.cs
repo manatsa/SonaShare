@@ -221,7 +221,7 @@ namespace SonaShare.UploadersLib.FileUploaders
 
             CopyLinkRequest publicLink = new CopyLinkRequest();
             publicLink.@public = true;
-            publicLink.name = "ShareX";
+            publicLink.name = "SonaShare";
             publicLink.paths = new string[] { path };
 
             string content = JsonConvert.SerializeObject(publicLink);

@@ -820,7 +820,7 @@
     <value>Palete</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>Sprite al editorului de pixeli ShareX</value>
+    <value>Sprite al editorului de pixeli SonaShare</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>Mod de amestec</value>
@@ -1795,9 +1795,9 @@
     <value>Editor de pixeli</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - Editor de pixeli</value>
+    <value>SonaShare - Editor de pixeli</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - Editor de pixeli</value>
+    <value>{0} - SonaShare - Editor de pixeli</value>
   </data>
 </root>

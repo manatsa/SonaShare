@@ -38,7 +38,7 @@ public partial class FreehandAnnotation : Annotation, IPointBasedAnnotation
     public BorderStyle BorderStyle { get; set; } = BorderStyle.Solid;
 
     /// <summary>
-    /// Draws a classic arrow head at the end of the stroke (the freehand arrow from ShareX 21).
+    /// Draws a classic arrow head at the end of the stroke (the freehand arrow from SonaShare 21).
     /// </summary>
     public bool ShowArrowHead { get; set; }
 

@@ -365,7 +365,7 @@
     <value>Стандартные цвета</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX — Выбор цвета</value>
+    <value>SonaShare — Выбор цвета</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Жёлтый %</value>
@@ -431,7 +431,7 @@
     <value>Установить</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Загрузите обновления ShareX и другие необходимые файлы.</value>
+    <value>Загрузите обновления SonaShare и другие необходимые файлы.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Скачать</value>
@@ -443,12 +443,12 @@
     <value>Недействительная цифровая подпись</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Системе Windows не удалось проверить действительную цифровую подпись скачанного установщика. Возможно, файл был изменен или не является официальным установщиком ShareX.
+    <value>Системе Windows не удалось проверить действительную цифровую подпись скачанного установщика. Возможно, файл был изменен или не является официальным установщиком SonaShare.
 
 Все равно запустить его?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX — Загрузчик файлов</value>
+    <value>SonaShare — Загрузчик файлов</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Абсолютный размер</value>
@@ -505,7 +505,7 @@
     <value>Отправить отчёт об ошибке</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX — Ошибка</value>
+    <value>SonaShare — Ошибка</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Произошла непредвиденная ошибка.</value>
@@ -670,7 +670,7 @@
     <value>Загрузка перетаскиванием</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Выйти из ShareX</value>
+    <value>Выйти из SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Загрузка файла</value>
@@ -898,7 +898,7 @@
     <value>Открыть изображение</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX — Просмотр изображений</value>
+    <value>SonaShare — Просмотр изображений</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Большой квадрат</value>
@@ -922,7 +922,7 @@
     <value>Ввод</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX — {0}</value>
+    <value>SonaShare — {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Отменить</value>
@@ -949,7 +949,7 @@
     <value>Вывод</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX — {0}</value>
+    <value>SonaShare — {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Определять автоматически</value>
@@ -1042,7 +1042,7 @@
     <value>Предварительный просмотр...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX — Параметры печати</value>
+    <value>SonaShare — Параметры печати</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 день</value>
@@ -1390,7 +1390,7 @@
     <value>Доступно обновление</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Доступно обновление ShareX</value>
+    <value>Доступно обновление SonaShare</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Просмотреть журнал изменений</value>

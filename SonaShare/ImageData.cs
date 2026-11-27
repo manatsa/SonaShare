@@ -58,7 +58,7 @@ namespace SonaShare
                     message += "\r\n\r\n" + Strings.YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare;
                 }
 
-                MessageBox.Show(message, "ShareX - " + Strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(message, "SonaShare - " + Strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
             return false;

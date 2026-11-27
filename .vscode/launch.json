@@ -2,7 +2,7 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "C#: ShareX",
+            "name": "C#: SonaShare",
             "type": "dotnet",
             "request": "launch",
             "projectPath": "${workspaceFolder}/SonaShare/SonaShare.csproj"

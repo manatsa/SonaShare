@@ -33,7 +33,7 @@ namespace SonaShare.Steam
 {
     public static class Launcher
     {
-        private static string ContentFolderPath = Helpers.GetAbsolutePath("ShareX");
+        private static string ContentFolderPath = Helpers.GetAbsolutePath("SonaShare");
         private static string ContentExecutablePath = Path.Combine(ContentFolderPath, "SonaShare.exe");
         private static string ContentSteamFilePath = Path.Combine(ContentFolderPath, "Steam");
         private static string UpdatingTempFilePath = Path.Combine(ContentFolderPath, "Updating");
@@ -101,7 +101,7 @@ namespace SonaShare.Steam
 
                 if (IsStartupRun)
                 {
-                    // Don't show ShareX main window.
+                    // Don't show SonaShare main window.
                     arguments = "-silent";
                 }
 
@@ -110,7 +110,7 @@ namespace SonaShare.Steam
                 if (IsSteamInit)
                 {
                     // Reason for this workaround is because Steam only allows writing review if user is played the game at least 5 minutes.
-                    // For this reason ShareX launcher will stay on for at least 10 seconds to let users eventually reach 5 minutes play time.
+                    // For this reason SonaShare launcher will stay on for at least 10 seconds to let users eventually reach 5 minutes play time.
                     int waitTime = 10000;
 
                     if (SteamInitStopwatch != null)
@@ -128,7 +128,7 @@ namespace SonaShare.Steam
 
         private static bool IsSonaShareRunning()
         {
-            // Check ShareX mutex.
+            // Check SonaShare mutex.
             return Helpers.IsRunning("82E6AC09-0FEF-4390-AD9F-0DD3F5561EFC");
         }
 
@@ -178,7 +178,7 @@ namespace SonaShare.Steam
                     Directory.CreateDirectory(ContentFolderPath);
                 }
 
-                // In case updating process terminate middle of it, allow launcher to repair ShareX.
+                // In case updating process terminate middle of it, allow launcher to repair SonaShare.
                 Helpers.CreateEmptyFile(UpdatingTempFilePath);
                 Helpers.CopyAll(UpdateFolderPath, ContentFolderPath);
                 File.Delete(UpdatingTempFilePath);
@@ -300,7 +300,7 @@ namespace SonaShare.Steam
             {
                 while (IsSonaShareRunning())
                 {
-                    if (!NativeMessageBox.Retry("ShareX is currently running.\r\n\r\nPlease close ShareX and press \"Retry\" button after it is closed.", "ShareX - Uninstaller"))
+                    if (!NativeMessageBox.Retry("SonaShare is currently running.\r\n\r\nPlease close SonaShare and press \"Retry\" button after it is closed.", "SonaShare - Uninstaller"))
                     {
                         return;
                     }

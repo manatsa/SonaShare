@@ -313,7 +313,7 @@ internal sealed class ThumbnailItemViewModel : INotifyPropertyChanged, IDisposab
         OnPropertyChanged(nameof(IsClickable));
     }
 
-    // Mirrors the ShareX 21 task list: transfer columns keep their last values once a task finishes.
+    // Mirrors the SonaShare 21 task list: transfer columns keep their last values once a task finishes.
     private void RefreshListColumns(TaskInfo? info)
     {
         TaskStatus status = Task.Status;

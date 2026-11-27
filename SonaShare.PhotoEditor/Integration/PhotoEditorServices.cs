@@ -25,7 +25,7 @@
 
 namespace SonaShare.PhotoEditor.Integration;
 
-/// <summary>Callbacks the host application (ShareX) provides to the Photo editor.</summary>
+/// <summary>Callbacks the host application (SonaShare) provides to the Photo editor.</summary>
 public sealed class PhotoEditorServices
 {
     /// <summary>Where preferences, shortcuts and the workspace layout are stored.</summary>
@@ -34,7 +34,7 @@ public sealed class PhotoEditorServices
     /// <summary>Uploads an image using the host's configured uploader.</summary>
     public Action<SKBitmap>? UploadImage { get; init; }
 
-    /// <summary>Copies an image to the clipboard. Defaults to the ShareX clipboard helper.</summary>
+    /// <summary>Copies an image to the clipboard. Defaults to the SonaShare clipboard helper.</summary>
     public Action<SKBitmap>? CopyImage { get; init; }
 
     public Action<SKBitmap>? PinImage { get; init; }

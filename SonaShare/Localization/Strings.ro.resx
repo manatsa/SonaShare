@@ -65,7 +65,7 @@
     <value>Se caută actualizări...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Drepturi de autor © 2007–2026 Echipa ShareX</value>
+    <value>Drepturi de autor © 2007–2026 Echipa SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Donează</value>
@@ -77,7 +77,7 @@
     <value>Versiune Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>Este disponibilă o versiune mai nouă de ShareX</value>
+    <value>Este disponibilă o versiune mai nouă de SonaShare</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>Politica de confidențialitate</value>
@@ -92,10 +92,10 @@
     <value>Echipă</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - Despre</value>
+    <value>SonaShare - Despre</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX este actualizat.</value>
+    <value>SonaShare este actualizat.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>Verificarea actualizărilor a eșuat.</value>
@@ -128,7 +128,7 @@
     <value>Separator</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Editare bară de acțiuni</value>
+    <value>SonaShare - Editare bară de acțiuni</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Închide</value>
@@ -143,7 +143,7 @@
     <value>Blochează poziția</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>Deschide la pornirea ShareX</value>
+    <value>Deschide la pornirea SonaShare</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>Menține deasupra</value>
@@ -152,7 +152,7 @@
     <value>Glisați pentru mutare; clic dreapta pentru meniu</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - Bară de acțiuni</value>
+    <value>SonaShare - Bară de acțiuni</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>După încărcare</value>
@@ -230,7 +230,7 @@
     <value>Examinați conținutul capturat și alegeți ce urmează.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - După captură</value>
+    <value>SonaShare - După captură</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>Formate clipboard</value>
@@ -272,13 +272,13 @@
     <value>Deschide legătura</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - După încărcare</value>
+    <value>SonaShare - După încărcare</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Încărcare finalizată</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>Doriți să resetați setările ShareX?</value>
+    <value>Doriți să resetați setările SonaShare?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>Pornirea a fost dezactivată de către organizația dvs.</value>
@@ -290,10 +290,10 @@
     <value>Pornirea a fost activată de către organizația dvs.</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Rulați ShareX la pornirea Windows-ului</value>
+    <value>Rulați SonaShare la pornirea Windows-ului</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>Pentru ca setările să aibă efect, ShareX trebuie redeschis din Steam.</value>
+    <value>Pentru ca setările să aibă efect, SonaShare trebuie redeschis din Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>Culoare de accent</value>
@@ -395,7 +395,7 @@
     <value>Alege calea folderului pentru capturi de ecran</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>Alege calea folderului personal ShareX</value>
+    <value>Alege calea folderului personal SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Extensie Chrome</value>
@@ -494,7 +494,7 @@
     <value>Export și import</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>Exportă copia de rezervă ShareX</value>
+    <value>Exportă copia de rezervă SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>Se exportă copia de rezervă...</value>
@@ -551,7 +551,7 @@
     <value>Import...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>Importă copia de rezervă ShareX</value>
+    <value>Importă copia de rezervă SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>Se importă copia de rezervă...</value>
@@ -563,10 +563,10 @@
     <value>Instalați versiune de dezvoltare...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>Instalați extensia ShareX Chrome...</value>
+    <value>Instalați extensia SonaShare Chrome...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>Instalați suplimentul ShareX Firefox...</value>
+    <value>Instalați suplimentul SonaShare Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>Integrare</value>
@@ -662,7 +662,7 @@
     <value>Repornește acum</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>Repornește ShareX pentru a aplica această modificare.</value>
+    <value>Repornește SonaShare pentru a aplica această modificare.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>Clic dreapta pentru a insera o variabilă.</value>
@@ -695,10 +695,10 @@
     <value>Setările au fost resetate.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>Copie de rezervă ShareX</value>
+    <value>Copie de rezervă SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>Folder personal ShareX</value>
+    <value>Folder personal SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>Afișează vizualizatorul conținutului din clipboard</value>
@@ -707,10 +707,10 @@
     <value>Afișați coloanele</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Afișați butonul "Editați în editorul de imagini ShareX" în meniul contextual al Windows Explorer</value>
+    <value>Afișați butonul "Editați în editorul de imagini SonaShare" în meniul contextual al Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Afișați butonul "Editați în editorul foto ShareX" în meniul contextual al Windows Explorer</value>
+    <value>Afișați butonul "Editați în editorul foto SonaShare" în meniul contextual al Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Solicită confirmare înainte de ștergerea fișierelor</value>
@@ -737,7 +737,7 @@
     <value>Afișarea sarcinilor recente în bară</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Afișați ShareX în meniul "Trimitere la"</value>
+    <value>Afișați SonaShare în meniul "Trimitere la"</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Arată titlul</value>
@@ -746,7 +746,7 @@
     <value>Afișare pictogramă în bară</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Afișați butonul "Încărcare cu ShareX" în meniul contextual din Windows Explorer</value>
+    <value>Afișați butonul "Încărcare cu SonaShare" în meniul contextual din Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Limita de încărcare simultană:</value>
@@ -860,16 +860,16 @@
     <value>Utilizează o configurație a serviciilor de încărcare specifică acestui computer</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>Utilizați pictograma albă ShareX</value>
+    <value>Utilizați pictograma albă SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Nume de utilizator:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>În timp ce ShareX este deschis, arată "În aplicație" pe Steam</value>
+    <value>În timp ce SonaShare este deschis, arată "În aplicație" pe Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Setări ale aplicației</value>
+    <value>SonaShare - Setări ale aplicației</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>Oprește</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Captură automată</value>
+    <value>SonaShare - Captură automată</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>Așteaptă finalizarea activităților</value>
@@ -944,7 +944,7 @@
     <value>Nicio previzualizare disponibilă</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Înainte de încărcare</value>
+    <value>SonaShare - Înainte de încărcare</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Încarcă</value>
@@ -1034,13 +1034,13 @@
     <value>Închidere</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Confirmare</value>
+    <value>SonaShare - Confirmare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>Creați un încărcător personalizat sau importați un fișier .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Serviciu de încărcare personalizat ShareX</value>
+    <value>Serviciu de încărcare personalizat SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>URL de ștergere</value>
@@ -1229,7 +1229,7 @@
     <value>Introducere text sau URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>Test de încărcare text ShareX</value>
+    <value>Test de încărcare text SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Încărcător de text</value>
@@ -1238,7 +1238,7 @@
     <value>URL miniatură</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - Setări încărcător personalizat</value>
+    <value>SonaShare - Setări încărcător personalizat</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>Serviciu de partajare URL</value>
@@ -1298,7 +1298,7 @@
     <value>Cale de pornire:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - Jurnal de depanare</value>
+    <value>SonaShare - Jurnal de depanare</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>Încarcă</value>
@@ -1346,13 +1346,13 @@
     <value>Fișier text</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - Diagnosticare afișaje</value>
+    <value>SonaShare - Diagnosticare afișaje</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>Plasați aici</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Încărcare prin glisare și fixare</value>
+    <value>SonaShare - Încărcare prin glisare și fixare</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Eroare</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg lipsește</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg inclus cu ShareX acceptă doar sisteme de operare pe 64 de biți.</value>
+    <value>FFmpeg inclus cu SonaShare acceptă doar sisteme de operare pe 64 de biți.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>Eroare FFmpeg</value>
@@ -1385,7 +1385,7 @@
     <value>Există deja un fișier cu acest nume</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Alegeți un nume nou de fișier sau selectați cum trebuie să continue ShareX.</value>
+    <value>Alegeți un nume nou de fișier sau selectați cum trebuie să continue SonaShare.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Nume nou de fișier</value>
@@ -1394,7 +1394,7 @@
     <value>Suprascrie</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - Cum trebuie salvat fișierul?</value>
+    <value>SonaShare - Cum trebuie salvat fișierul?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>Folosește numele nou</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplicația în conflict și să redeschideți ShareX.</value>
+Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplicația în conflict și să redeschideți SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>tastă rapidă</value>
@@ -1470,7 +1470,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Resetează</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Toate tastele rapide și setările lor personalizate de sarcină vor fi înlocuite cu valorile implicite ShareX.</value>
+    <value>Toate tastele rapide și setările lor personalizate de sarcină vor fi înlocuite cu valorile implicite SonaShare.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>Resetezi tastele rapide?</value>
@@ -1485,7 +1485,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Această sarcină are setări personalizate</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Setări taste rapide</value>
+    <value>SonaShare - Setări taste rapide</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>Puteți modifica oricând această opțiune din setările aplicației.</value>
@@ -1497,7 +1497,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Pictograme simple, din linii, care urmează culorile temei.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX are pictograme noi. Alegeți aspectul preferat.</value>
+    <value>SonaShare are pictograme noi. Alegeți aspectul preferat.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>Alegeți pictogramele</value>
@@ -1506,13 +1506,13 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Nu s-a putut scrie imaginea în calea:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>Editați în editorul de imagini ShareX</value>
+    <value>Editați în editorul de imagini SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>Editați în editorul foto ShareX</value>
+    <value>Editați în editorul foto SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>Încărcați cu ShareX</value>
+    <value>Încărcați cu SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Anulare</value>
@@ -1527,7 +1527,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Încercați să încărcați un fișier mare.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - Încărcare fișier mare</value>
+    <value>SonaShare - Încărcare fișier mare</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>Jurnalul de depanării poate conține informații cu caracter personal. Sunteți sigur că doriți să continuați?</value>
@@ -1632,7 +1632,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Finalizat</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>Urmărește ShareX...</value>
+    <value>Urmărește SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>Ecran complet</value>
@@ -1782,7 +1782,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Afișează jurnalul de depanare...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>Afișează ShareX</value>
+    <value>Afișează SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Statistici...</value>
@@ -1926,7 +1926,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Calea fișierului</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>Fișierele plasate aici vor fi încărcate de ShareX.</value>
+    <value>Fișierele plasate aici vor fi încărcate de SonaShare.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Dosar</value>
@@ -2019,7 +2019,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Partajează URL-ul selectat</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>Taste rapide ShareX</value>
+    <value>Taste rapide SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Scurtează URL-ul selectat</value>
@@ -2049,7 +2049,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Text</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>Textul plasat aici va fi încărcat de ShareX.</value>
+    <value>Textul plasat aici va fi încărcat de SonaShare.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>Fișier miniatură</value>
@@ -2091,7 +2091,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
     <value>Sigur doriți să încărcați {0} fișiere?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Încărcare fișiere</value>
+    <value>SonaShare - Încărcare fișiere</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Încarcă</value>
@@ -2104,7 +2104,7 @@ Vă rugăm să selectați o altă tastatură rapidă sau să ieșiți din aplica
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>Nu se poate accesa fișierul "{0}".
-Vă rugăm să rulați ShareX ca administrator pentru a schimba calea folderului personal.</value>
+Vă rugăm să rulați SonaShare ca administrator pentru a schimba calea folderului personal.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Adaugă...</value>
@@ -2173,7 +2173,7 @@ Vă rugăm să rulați ShareX ca administrator pentru a schimba calea folderului
     <value>O activitate fără acțiuni după captură apare ca separator în meniul Activități rapide.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Editor meniu activități rapide</value>
+    <value>SonaShare - Editor meniu activități rapide</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>Anulare</value>
@@ -2260,7 +2260,7 @@ Vă rugăm să rulați ShareX ca administrator pentru a schimba calea folderului
     <value>Întârzierea capturii: {0}s</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - Eroare</value>
+    <value>SonaShare - Eroare</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>Eroare la exportarea copiei de rezervă:
@@ -2271,15 +2271,15 @@ Vă rugăm să rulați ShareX ca administrator pentru a schimba calea folderului
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX nu poate fi închis cât timp înregistrarea ecranului este activă.
+    <value>SonaShare nu poate fi închis cât timp înregistrarea ecranului este activă.
 
 Vrei să anulezi înregistrarea activă a ecranului?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX este minimizat în bara de sistem.</value>
+    <value>SonaShare este minimizat în bara de sistem.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX este actualizat!</value>
+    <value>SonaShare este actualizat!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>Anulare</value>
@@ -2291,7 +2291,7 @@ Vrei să anulezi înregistrarea activă a ecranului?</value>
     <value>Scurtează</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - Scurtare URL</value>
+    <value>SonaShare - Scurtare URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@ Vrei să anulezi înregistrarea activă a ecranului?</value>
     <value>Spațios</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>Îți mulțumim că ai descărcat ShareX</value>
+    <value>Îți mulțumim că ai descărcat SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>Folosește setarea sistemului</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>Bun venit la ShareX</value>
+    <value>Bun venit la SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>Doriți să adăugați serviciul de încărcare personalizat „{0}”?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Confirmare serviciu de încărcare</value>
+    <value>SonaShare - Confirmare serviciu de încărcare</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>Fișierul nu există:
@@ -3096,10 +3096,10 @@ Vrei să anulezi înregistrarea activă a ecranului?</value>
     <value>Deplasare umbră:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - Setări sarcini</value>
+    <value>SonaShare - Setări sarcini</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - Setări pentru sarcina {0}</value>
+    <value>SonaShare - Setări pentru sarcina {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>Afișează reticulul central</value>
@@ -3336,7 +3336,7 @@ Vrei să anulezi înregistrarea activă a ecranului?</value>
     <value>URL de descărcat și încărcat</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Încărcare URL</value>
+    <value>SonaShare - Încărcare URL</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@ Puteți să le dezactivați ulterior din meniul "Sarcini după captură".</value
     <value>Vrei să reîncerci încărcarea din clipboard?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Este posibil ca software-ul antivirus sau funcția de acces controlat la foldere din Windows să blocheze ShareX.</value>
+    <value>Este posibil ca software-ul antivirus sau funcția de acces controlat la foldere din Windows să blocheze SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Administratorul de sistem a dezactivat funcția de încărcare.</value>

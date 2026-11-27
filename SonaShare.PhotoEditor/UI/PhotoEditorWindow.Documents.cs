@@ -63,7 +63,7 @@ public sealed partial class PhotoEditorWindow
         ApplyVisibility();
     }
 
-    /// <summary>The document opened by a ShareX after capture task; its flattened image is handed back to the task when it closes.</summary>
+    /// <summary>The document opened by a SonaShare after capture task; its flattened image is handed back to the task when it closes.</summary>
     public PhotoDocument? TaskDocument { get; set; }
 
     /// <summary>The flattened task document, captured when it closed.</summary>
@@ -80,7 +80,7 @@ public sealed partial class PhotoEditorWindow
     public async Task<bool> CloseViewAsync(DocumentView view)
     {
         if (IsBusy) return false;
-        // The task document continues to ShareX after capture tasks, so closing it needs no save prompt.
+        // The task document continues to SonaShare after capture tasks, so closing it needs no save prompt.
         if (view.Document.IsDirty && view.Document != TaskDocument)
         {
             ActivateView(view);

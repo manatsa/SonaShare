@@ -122,7 +122,7 @@
     <value>Вибрати ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Менші значення підвищують якість і розмір файлу. 0 — без втрат; типове значення ShareX — 28.</value>
+    <value>Менші значення підвищують якість і розмір файлу. 0 — без втрат; типове значення SonaShare — 28.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Скасувати</value>
@@ -395,7 +395,7 @@
     <value>Цільовий бітрейт (кбіт/с)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX — Параметри запису екрана</value>
+    <value>SonaShare — Параметри запису екрана</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Налаштування</value>
@@ -482,7 +482,7 @@
     <value>Почати</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX — Запис екрана</value>
+    <value>SonaShare — Запис екрана</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Автоматично ігнорувати нижній край</value>
@@ -560,7 +560,7 @@
     <value>разів</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX — Захоплення з прокручуванням</value>
+    <value>SonaShare — Захоплення з прокручуванням</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Надіслати / Зберегти</value>

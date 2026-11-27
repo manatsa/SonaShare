@@ -206,7 +206,7 @@
     <value>Formato de solicitud no compatible: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX - Configuración de destinos</value>
+    <value>SonaShare - Configuración de destinos</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>Clave de API:</value>
@@ -863,7 +863,7 @@
     <value>Enviar</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX - Enviar correo</value>
+    <value>SonaShare - Enviar correo</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Asunto</value>
@@ -1079,7 +1079,7 @@
     <value>Cancelar</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX - Autorización</value>
+    <value>SonaShare - Autorización</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Esperando a que se complete la autorización en el navegador...</value>
@@ -1117,7 +1117,7 @@ Mensaje: {2}</value>
     <value>El servidor de ownCloud está vacío.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX - Seleccionar</value>
+    <value>SonaShare - Seleccionar</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@ Mensaje: {2}</value>
     <value>Resultado</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX - Respuesta</value>
+    <value>SonaShare - Respuesta</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>URL acortada</value>
@@ -1370,7 +1370,7 @@ Texto: {2}</value>
     <value>Introduce o pega el texto que quieres cargar.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX - Carga de texto</value>
+    <value>SonaShare - Carga de texto</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Carga de texto</value>
@@ -1493,7 +1493,7 @@ Texto: {2}</value>
     <value>Aceptar</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX - Opciones de vídeo de YouTube</value>
+    <value>SonaShare - Opciones de vídeo de YouTube</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Título</value>

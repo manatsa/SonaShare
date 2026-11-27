@@ -122,7 +122,7 @@
     <value>Przeglądaj w poszukiwaniu ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Niższe wartości poprawiają jakość i zwiększają rozmiar pliku. 0 oznacza bezstratność; 28 to wartość domyślna ShareX.</value>
+    <value>Niższe wartości poprawiają jakość i zwiększają rozmiar pliku. 0 oznacza bezstratność; 28 to wartość domyślna SonaShare.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Anuluj</value>
@@ -395,7 +395,7 @@
     <value>Docelowa przepływność (kb/s)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - Opcje nagrywania ekranu</value>
+    <value>SonaShare - Opcje nagrywania ekranu</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Dostrajanie</value>
@@ -482,7 +482,7 @@
     <value>Rozpocznij</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - Nagrywanie ekranu</value>
+    <value>SonaShare - Nagrywanie ekranu</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Automatycznie ignoruj dolną krawędź</value>
@@ -560,7 +560,7 @@
     <value>razy</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Przechwytywanie przewijane</value>
+    <value>SonaShare - Przechwytywanie przewijane</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Prześlij / Zapisz</value>

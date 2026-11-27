@@ -62,7 +62,7 @@ public sealed class RegionCaptureTransparentWindow : Window
     {
         _screenBounds = screenBounds;
 
-        Title = "ShareX - Region capture (Transparent)";
+        Title = "SonaShare - Region capture (Transparent)";
         WindowDecorations = WindowDecorations.None;
         CanResize = false;
         ShowInTaskbar = false;

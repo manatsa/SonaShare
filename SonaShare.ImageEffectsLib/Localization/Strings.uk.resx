@@ -314,7 +314,7 @@
     <value>Тека ресурсів</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>Тека ресурсів має міститися всередині теки ефектів зображення ShareX.</value>
+    <value>Тека ресурсів має міститися всередині теки ефектів зображення SonaShare.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Огляд...</value>
@@ -332,7 +332,7 @@
     <value>Пакет успішно створено.</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>Ефект зображення ShareX</value>
+    <value>Ефект зображення SonaShare</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>Відкрити Ефекти Папка</value>
@@ -353,7 +353,7 @@
     <value>Виберіть теку ресурсів ефекту</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Пакування ефекту зображення</value>
+    <value>SonaShare - Пакування ефекту зображення</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Альфа пікселя = Альфа пікселя + Додавання
@@ -1014,7 +1014,7 @@
     <value>Ні</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX — Підтвердження</value>
+    <value>SonaShare — Підтвердження</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Так</value>
@@ -1095,7 +1095,7 @@
     <value>Зберегти зображення...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Ефекти зображення</value>
+    <value>SonaShare - Ефекти зображення</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} мс</value>

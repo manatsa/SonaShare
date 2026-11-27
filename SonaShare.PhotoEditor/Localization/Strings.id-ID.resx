@@ -1300,7 +1300,7 @@
     <value>Balik secara vertikal</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" tidak mendukung lapisan. Simpan salinan yang diratakan dalam format ini, atau simpan sebagai proyek ShareX Photo Editor untuk mempertahankan lapisan?</value>
+    <value>"{0}" tidak mendukung lapisan. Simpan salinan yang diratakan dalam format ini, atau simpan sebagai proyek SonaShare Photo Editor untuk mempertahankan lapisan?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Transformasi bebas</value>
@@ -1909,7 +1909,7 @@
     <value>Kirim ke belakang</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Kirim ke ShareX (tugas setelah tangkapan)</value>
+    <value>Kirim ke SonaShare (tugas setelah tangkapan)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Atur ukuran font</value>
@@ -1927,7 +1927,7 @@
     <value>Bentuk {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Bagikan dengan ShareX</value>
+    <value>Bagikan dengan SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Tampilkan</value>
@@ -2047,7 +2047,7 @@
     <value>Lepaskan tautan lapisan</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Unggah dengan ShareX</value>
+    <value>Unggah dengan SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertikal</value>
@@ -2830,10 +2830,10 @@
     <value>File tidak ada.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>Tidak dapat membuka "{0}" karena bukan proyek ShareX Photo Editor yang valid atau file rusak.</value>
+    <value>Tidak dapat membuka "{0}" karena bukan proyek SonaShare Photo Editor yang valid atau file rusak.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>Proyek ShareX Photo Editor</value>
+    <value>Proyek SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>Ekspor TIFF memerlukan Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Editor foto - ShareX</value>
+    <value>{0} - Editor foto - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Jangan simpan</value>
@@ -3385,7 +3385,7 @@
     <value>Tampilan: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor foto</value>
+    <value>SonaShare - Editor foto</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Subdivisi:</value>

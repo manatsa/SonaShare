@@ -2188,7 +2188,7 @@ namespace SonaShare.ImageEditor.Presentation.Views
             {
                 using var httpClient = new HttpClient();
                 httpClient.Timeout = TimeSpan.FromSeconds(30);
-                httpClient.DefaultRequestHeaders.Add("User-Agent", "ShareX");
+                httpClient.DefaultRequestHeaders.Add("User-Agent", "SonaShare");
 
                 var response = await httpClient.GetAsync(url);
                 response.EnsureSuccessStatusCode();

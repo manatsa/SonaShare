@@ -31,7 +31,7 @@ namespace SonaShare.ImageEditor.Core.History;
 
 /// <summary>
 /// Manages undo/redo history for the editor using the Memento pattern.
-/// Adapted from ShareX's ImageEditorHistory implementation.
+/// Adapted from SonaShare's ImageEditorHistory implementation.
 /// </summary>
 internal class EditorHistory : IDisposable
 {

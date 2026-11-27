@@ -125,7 +125,7 @@
     <value>ذخیره</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - گزینه‌های تحلیل تصویر</value>
+    <value>SonaShare - گزینه‌های تحلیل تصویر</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>آزمایش اتصال</value>
@@ -212,7 +212,7 @@
     <value>انتخاب ناحیه...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - تحلیل تصویر</value>
+    <value>SonaShare - تحلیل تصویر</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>ساخت GIF ناموفق بود: {0}</value>
@@ -335,7 +335,7 @@
     <value>خط زمانی GIF و انتخاب محدودهٔ برش</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - برش‌دهندهٔ GIF متحرک</value>
+    <value>SonaShare - برش‌دهندهٔ GIF متحرک</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>این GIF حاوی یک بلوک گرافیکی متن ساده است که برش‌دهندهٔ بدون افت کیفیت نمی‌تواند آن را با اطمینان کپی کند.</value>
@@ -396,7 +396,7 @@
     <value>برای پیش‌نمایش در اینجا یک تصویر انتخاب کنید.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - حذف پس‌زمینه</value>
+    <value>SonaShare - حذف پس‌زمینه</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>تغییر وضعیت پنجره انتخاب‌شده ممکن نیست. {0}</value>
@@ -423,7 +423,7 @@
     <value>انتخاب پنجره</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - پنجره بدون حاشیه</value>
+    <value>SonaShare - پنجره بدون حاشیه</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>برای بازیابی حاشیه و اندازه اصلی پنجره دوباره تغییر وضعیت دهید.</value>
@@ -450,7 +450,7 @@
     <value>عرض: {0} px | ارتفاع: {1} px | مساحت: {2} px | محیط: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - خط‌کش</value>
+    <value>SonaShare - خط‌کش</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>محتوای کلیپ‌بورد</value>
@@ -501,7 +501,7 @@
     <value>تازه‌سازی</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - نمایشگر حافظه موقت</value>
+    <value>SonaShare - نمایشگر حافظه موقت</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>نمایه {0}</value>
@@ -588,7 +588,7 @@
     <value>انتخاب پوشه برای نمایه‌سازی</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - نمایه‌ساز پوشه</value>
+    <value>SonaShare - نمایه‌ساز پوشه</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>نمایش اندازه‌ها</value>
@@ -711,7 +711,7 @@
     <value>فایل دوم</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - بررسی‌کننده درهم‌سازی</value>
+    <value>SonaShare - بررسی‌کننده درهم‌سازی</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>توقف</value>
@@ -801,7 +801,7 @@
     <value>ذخیره نماد با نام</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - تبدیل‌کننده نماد</value>
+    <value>SonaShare - تبدیل‌کننده نماد</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>اندازه‌ها</value>
@@ -879,7 +879,7 @@
     <value>جهت</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - ترکیب‌کننده تصویر</value>
+    <value>SonaShare - ترکیب‌کننده تصویر</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>فاصله</value>
@@ -930,7 +930,7 @@
     <value>برای نمایش پیش‌نمایش مقایسه، تصویر ۱ و تصویر ۲ را انتخاب کنید.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - مقایسه‌کننده تصویر</value>
+    <value>SonaShare - مقایسه‌کننده تصویر</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>لغزنده</value>
@@ -1056,7 +1056,7 @@
     <value>ردیف‌ها</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - تقسیم‌کننده تصویر</value>
+    <value>SonaShare - تقسیم‌کننده تصویر</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>تقسیم تصویر</value>
@@ -1113,7 +1113,7 @@
     <value>خروجی</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - سازنده تصویر بندانگشتی</value>
+    <value>SonaShare - سازنده تصویر بندانگشتی</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>اندازه تصویر بندانگشتی</value>
@@ -1170,7 +1170,7 @@
     <value>{0:n0} پوشه</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>ایجادشده توسط ShareX Directory Indexer در {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. جدیدترین نسخه را می‌توان از اینجا دریافت کرد: {1}</value>
+    <value>ایجادشده توسط SonaShare Directory Indexer در {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. جدیدترین نسخه را می‌توان از اینجا دریافت کرد: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>برای بررسی روی یک کنترل کلیک کنید  |  Esc برای لغو</value>
@@ -1251,7 +1251,7 @@
     <value>انتخاب پنجره</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - بررسی پنجره</value>
+    <value>SonaShare - بررسی پنجره</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>اطلاعات پنجره</value>
@@ -1355,10 +1355,10 @@
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - فراداده</value>
+    <value>SonaShare - فراداده</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - فراداده - {0}</value>
+    <value>SonaShare - فراداده - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>انصراف</value>
@@ -1439,7 +1439,7 @@
     <value>قرمز</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - آزمایش نمایشگر</value>
+    <value>SonaShare - آزمایش نمایشگر</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>سرعت</value>
@@ -1451,7 +1451,7 @@
     <value>از یک رنگ شفاف برای غیرفعال کردن هایلایت مداوم استفاده کنید.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>هنگامی که ShareX شروع به کار می کند، به طور خودکار فعال می شود</value>
+    <value>هنگامی که SonaShare شروع به کار می کند، به طور خودکار فعال می شود</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>برجسته دایره</value>
@@ -1616,7 +1616,7 @@
     <value>بازه</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - پایشگر شبکه</value>
+    <value>SonaShare - پایشگر شبکه</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>شروع</value>
@@ -1703,7 +1703,7 @@
     <value>جدا کردن پاراگراف‌ها</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - تشخیص نوری نویسه‌ها</value>
+    <value>SonaShare - تشخیص نوری نویسه‌ها</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>تک‌خطی</value>
@@ -1805,7 +1805,7 @@
     <value>فاصله از لبه صفحه</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - گزینه‌های سنجاق به صفحه</value>
+    <value>SonaShare - گزینه‌های سنجاق به صفحه</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>اندازه و شفافیت</value>
@@ -1841,7 +1841,7 @@
     <value>انتخاب ناحیه...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - سنجاق به صفحه</value>
+    <value>SonaShare - سنجاق به صفحه</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>بستن</value>
@@ -1928,7 +1928,7 @@
     <value>انتخاب تصویر حاوی کد QR</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - کد QR</value>
+    <value>SonaShare - کد QR</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>بارگذاری</value>
@@ -2048,7 +2048,7 @@
     <value>تلرانس: {0}٪</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - اندازه‌گیری</value>
+    <value>SonaShare - اندازه‌گیری</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>برای شروع یک ویدئو انتخاب کنید.</value>
@@ -2141,7 +2141,7 @@
     <value>نتیجه</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - تبدیل‌کننده ویدئو</value>
+    <value>SonaShare - تبدیل‌کننده ویدئو</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>فایل کوچک‌تر</value>
@@ -2186,7 +2186,7 @@
     <value>موقعیت پخش</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - پخش‌کنندهٔ ویدیو</value>
+    <value>SonaShare - پخش‌کنندهٔ ویدیو</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>فعال کردن صدا</value>
@@ -2270,7 +2270,7 @@
     <value>انتخاب ویدئو</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - سازنده تصویر بندانگشتی ویدئو</value>
+    <value>SonaShare - سازنده تصویر بندانگشتی ویدئو</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>نمایش مهرهای زمانی</value>
@@ -2372,7 +2372,7 @@
     <value>خط زمانی ویدئو و محدوده برش</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - برش‌دهنده ویدئو</value>
+    <value>SonaShare - برش‌دهنده ویدئو</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>حالت برش:</value>

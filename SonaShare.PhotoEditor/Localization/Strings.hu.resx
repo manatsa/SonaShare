@@ -1300,7 +1300,7 @@
     <value>Függőleges tükrözés</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>A(z) „{0}” nem támogatja a rétegeket. Menti egy rétegre simított másolatként ebben a formátumban, vagy ShareX Photo Editor-projektként a rétegek megtartásához?</value>
+    <value>A(z) „{0}” nem támogatja a rétegeket. Menti egy rétegre simított másolatként ebben a formátumban, vagy SonaShare Photo Editor-projektként a rétegek megtartásához?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Szabad alakítás</value>
@@ -1909,7 +1909,7 @@
     <value>Leghátra küldés</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Küldés a ShareX-nek (rögzítés utáni feladatok)</value>
+    <value>Küldés a SonaShare-nek (rögzítés utáni feladatok)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Betűméret beállítása</value>
@@ -1927,7 +1927,7 @@
     <value>{0}. alakzat</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Megosztás a ShareX-szel</value>
+    <value>Megosztás a SonaShare-szel</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Megjelenítés</value>
@@ -2047,7 +2047,7 @@
     <value>Rétegek szétválasztása</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Feltöltés with ShareX</value>
+    <value>Feltöltés with SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Függőleges</value>
@@ -2830,10 +2830,10 @@
     <value>A fájl nem létezik.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>Nem sikerült megnyitni ezt: „{0}”, mert nem érvényes ShareX Photo Editor-projekt, vagy a fájl sérült.</value>
+    <value>Nem sikerült megnyitni ezt: „{0}”, mert nem érvényes SonaShare Photo Editor-projekt, vagy a fájl sérült.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>ShareX Photo Editor-projekt</value>
+    <value>SonaShare Photo Editor-projekt</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>A TIFF-exportáláshoz Windows szükséges.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok.: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotószerkesztő - ShareX</value>
+    <value>{0} - Fotószerkesztő - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Nem menti</value>
@@ -3385,7 +3385,7 @@
     <value>Nézet: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotószerkesztő</value>
+    <value>SonaShare - Fotószerkesztő</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Felosztások:</value>

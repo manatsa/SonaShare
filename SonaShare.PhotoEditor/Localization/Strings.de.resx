@@ -1300,7 +1300,7 @@
     <value>Vertikal spiegeln</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" unterstützt keine Ebenen. Möchten Sie eine reduzierte Kopie in diesem Format speichern oder als ShareX-Fotoeditor-Projekt speichern, um die Ebenen zu behalten?</value>
+    <value>"{0}" unterstützt keine Ebenen. Möchten Sie eine reduzierte Kopie in diesem Format speichern oder als SonaShare-Fotoeditor-Projekt speichern, um die Ebenen zu behalten?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Frei transformieren</value>
@@ -1909,7 +1909,7 @@
     <value>In den Hintergrund</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>An ShareX senden (Aufgaben nach der Aufnahme)</value>
+    <value>An SonaShare senden (Aufgaben nach der Aufnahme)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Schriftgrad festlegen</value>
@@ -1927,7 +1927,7 @@
     <value>Form {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Mit ShareX teilen</value>
+    <value>Mit SonaShare teilen</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Einblenden</value>
@@ -2047,7 +2047,7 @@
     <value>Ebenenverbindung lösen</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Mit ShareX hochladen</value>
+    <value>Mit SonaShare hochladen</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertikal</value>
@@ -2830,10 +2830,10 @@
     <value>Die Datei existiert nicht.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>"{0}" konnte nicht geöffnet werden, weil es kein gültiges ShareX-Fotoeditor-Projekt ist oder die Datei beschädigt ist.</value>
+    <value>"{0}" konnte nicht geöffnet werden, weil es kein gültiges SonaShare-Fotoeditor-Projekt ist oder die Datei beschädigt ist.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>ShareX-Fotoeditor-Projekt</value>
+    <value>SonaShare-Fotoeditor-Projekt</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>Der TIFF-Export erfordert Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotoeditor - ShareX</value>
+    <value>{0} - Fotoeditor - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Nicht speichern</value>
@@ -3385,7 +3385,7 @@
     <value>Ansicht: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotoeditor</value>
+    <value>SonaShare - Fotoeditor</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Unterteilungen:</value>

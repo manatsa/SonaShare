@@ -1300,7 +1300,7 @@
     <value>लंबवत पलटें</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" लेयर का समर्थन नहीं करता। इस स्वरूप में समतल प्रति सहेजें, या लेयर रखने के लिए ShareX Photo Editor प्रोजेक्ट के रूप में सहेजें?</value>
+    <value>"{0}" लेयर का समर्थन नहीं करता। इस स्वरूप में समतल प्रति सहेजें, या लेयर रखने के लिए SonaShare Photo Editor प्रोजेक्ट के रूप में सहेजें?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>मुक्त रूपांतरण</value>
@@ -1909,7 +1909,7 @@
     <value>सबसे पीछे भेजें</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>ShareX को भेजें (कैप्चर के बाद के कार्य)</value>
+    <value>SonaShare को भेजें (कैप्चर के बाद के कार्य)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>फ़ॉन्ट आकार सेट करें</value>
@@ -1927,7 +1927,7 @@
     <value>आकृति {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>ShareX से साझा करें</value>
+    <value>SonaShare से साझा करें</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>दिखाएँ</value>
@@ -2047,7 +2047,7 @@
     <value>लेयर अनलिंक करें</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>ShareX से अपलोड करें</value>
+    <value>SonaShare से अपलोड करें</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>लंबवत</value>
@@ -2830,10 +2830,10 @@
     <value>फ़ाइल मौजूद नहीं है।</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>"{0}" नहीं खोला जा सका, क्योंकि यह मान्य ShareX Photo Editor प्रोजेक्ट नहीं है या फ़ाइल क्षतिग्रस्त है।</value>
+    <value>"{0}" नहीं खोला जा सका, क्योंकि यह मान्य SonaShare Photo Editor प्रोजेक्ट नहीं है या फ़ाइल क्षतिग्रस्त है।</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>ShareX Photo Editor प्रोजेक्ट</value>
+    <value>SonaShare Photo Editor प्रोजेक्ट</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>TIFF निर्यात के लिए Windows आवश्यक है।</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   दस्तावेज़: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - फ़ोटो एडिटर - ShareX</value>
+    <value>{0} - फ़ोटो एडिटर - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>न सहेजें</value>
@@ -3385,7 +3385,7 @@
     <value>दृश्य: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - फ़ोटो एडिटर</value>
+    <value>SonaShare - फ़ोटो एडिटर</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>उपविभाजन:</value>

@@ -65,7 +65,7 @@
     <value>Đang kiểm tra bản cập nhật...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Bản quyền © 2007–2026 Nhóm ShareX</value>
+    <value>Bản quyền © 2007–2026 Nhóm SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Quyên góp</value>
@@ -77,7 +77,7 @@
     <value>Bản dựng Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>Có phiên bản ShareX mới hơn</value>
+    <value>Có phiên bản SonaShare mới hơn</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>Chính sách riêng tư</value>
@@ -92,10 +92,10 @@
     <value>Nhóm</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - Giới thiệu</value>
+    <value>SonaShare - Giới thiệu</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX đã được cập nhật.</value>
+    <value>SonaShare đã được cập nhật.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>Kiểm tra bản cập nhật thất bại.</value>
@@ -128,7 +128,7 @@
     <value>Dấu phân cách</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Sửa thanh công cụ tác vụ</value>
+    <value>SonaShare - Sửa thanh công cụ tác vụ</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Đóng</value>
@@ -143,7 +143,7 @@
     <value>Khóa vị trí</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>Mở khi ShareX khởi động</value>
+    <value>Mở khi SonaShare khởi động</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>Luôn ở trên</value>
@@ -152,7 +152,7 @@
     <value>Kéo để di chuyển; nhấp chuột phải để mở menu</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - Thanh công cụ tác vụ</value>
+    <value>SonaShare - Thanh công cụ tác vụ</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>Sau khi tải lên</value>
@@ -230,7 +230,7 @@
     <value>Xem lại nội dung đã chụp và chọn hành động tiếp theo.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Sau khi chụp</value>
+    <value>SonaShare - Sau khi chụp</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>Định dạng bảng nhớ tạm</value>
@@ -272,13 +272,13 @@
     <value>Mở liên kết</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Sau khi tải lên</value>
+    <value>SonaShare - Sau khi tải lên</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Tải lên hoàn tất</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>Bạn có muốn đặt lại các cài đặt cho ShareX không?</value>
+    <value>Bạn có muốn đặt lại các cài đặt cho SonaShare không?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>Tự khởi động đã bị vô hiệu bởi tổ chức của bạn</value>
@@ -290,10 +290,10 @@
     <value>Tự khởi động đã được kích hoạt bởi tổ chức của bạn</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Chạy ShareX cùng Windows</value>
+    <value>Chạy SonaShare cùng Windows</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>Để thiết lập có tác dụng ShareX cần được mở lại từ Steam.</value>
+    <value>Để thiết lập có tác dụng SonaShare cần được mở lại từ Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>Màu nhấn</value>
@@ -395,7 +395,7 @@
     <value>Chọn đường dẫn thư mục ảnh chụp màn hình</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>Chọn đường dẫn thư mục cá nhân ShareX</value>
+    <value>Chọn đường dẫn thư mục cá nhân SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Tiện ích mở rộng Chrome</value>
@@ -494,7 +494,7 @@
     <value>Xuất và nhập</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>Xuất bản sao lưu ShareX</value>
+    <value>Xuất bản sao lưu SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>Đang xuất bản sao lưu...</value>
@@ -551,7 +551,7 @@
     <value>Nhập vào cài đặt...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>Nhập bản sao lưu ShareX</value>
+    <value>Nhập bản sao lưu SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>Đang nhập bản sao lưu...</value>
@@ -563,10 +563,10 @@
     <value>Cài đặt phiên bản cho lập trình viên...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>Cài đặt tiện ích mở rộng ShareX cho Chrome...</value>
+    <value>Cài đặt tiện ích mở rộng SonaShare cho Chrome...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>Cài đặt tiện ích mở rộng ShareX cho Firefox...</value>
+    <value>Cài đặt tiện ích mở rộng SonaShare cho Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>Tích hợp</value>
@@ -662,7 +662,7 @@
     <value>Khởi động lại ngay</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>Khởi động lại ShareX để áp dụng thay đổi này.</value>
+    <value>Khởi động lại SonaShare để áp dụng thay đổi này.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>Nhấp chuột phải để chèn một biến.</value>
@@ -695,10 +695,10 @@
     <value>Đã đặt lại cài đặt.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>Bản sao lưu ShareX</value>
+    <value>Bản sao lưu SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>Thư mục cá nhân ShareX</value>
+    <value>Thư mục cá nhân SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>Hiển thị trình xem nội dung bảng nhớ tạm</value>
@@ -707,10 +707,10 @@
     <value>Hiển thị các cột</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Hiện nút "Chỉnh sửa trong trình chỉnh sửa hình ảnh ShareX" trong menu ngữ cảnh của Windows Explorer</value>
+    <value>Hiện nút "Chỉnh sửa trong trình chỉnh sửa hình ảnh SonaShare" trong menu ngữ cảnh của Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Hiện nút "Chỉnh sửa trong trình chỉnh sửa ảnh ShareX" trong menu ngữ cảnh của Windows Explorer</value>
+    <value>Hiện nút "Chỉnh sửa trong trình chỉnh sửa ảnh SonaShare" trong menu ngữ cảnh của Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Yêu cầu xác nhận trước khi xóa tệp</value>
@@ -737,7 +737,7 @@
     <value>Hiện tác vụ gần đây ở menu khay hệ thống</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Hiện ShareX trong menu "Send to"</value>
+    <value>Hiện SonaShare trong menu "Send to"</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Hiển thị tiêu đề</value>
@@ -746,7 +746,7 @@
     <value>Hiện biểu tượng ở khay hệ thống</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Hiện nút "Tải lên với ShareX" trong menu ngữ cảnh của Windows Explorer</value>
+    <value>Hiện nút "Tải lên với SonaShare" trong menu ngữ cảnh của Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Giới hạn tải lên đồng thời:</value>
@@ -860,16 +860,16 @@
     <value>Sử dụng cấu hình dịch vụ tải lên riêng cho máy tính</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>Dùng biểu tượng ShareX màu trắng</value>
+    <value>Dùng biểu tượng SonaShare màu trắng</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Tên người dùng:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>Khi ShareX đang chạy, hiện "In-App" trong Steam</value>
+    <value>Khi SonaShare đang chạy, hiện "In-App" trong Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Thiết lập ứng dụng</value>
+    <value>SonaShare - Thiết lập ứng dụng</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>Dừng</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Chụp tự động</value>
+    <value>SonaShare - Chụp tự động</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>Chờ đến khi tác vụ hoàn tất</value>
@@ -944,7 +944,7 @@
     <value>Không có bản xem trước</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Trước khi tải lên</value>
+    <value>SonaShare - Trước khi tải lên</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Tải lên</value>
@@ -1034,13 +1034,13 @@
     <value>Đóng</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Xác nhận</value>
+    <value>SonaShare - Xác nhận</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>Tạo trình tải lên tùy chỉnh hoặc nhập tệp .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Trình tải lên tùy chỉnh ShareX</value>
+    <value>Trình tải lên tùy chỉnh SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>URL xóa</value>
@@ -1229,7 +1229,7 @@
     <value>Đầu vào văn bản hoặc URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>Kiểm tra tải văn bản ShareX</value>
+    <value>Kiểm tra tải văn bản SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Trình tải văn bản</value>
@@ -1238,7 +1238,7 @@
     <value>URL hình thu nhỏ</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - Cài đặt trình tải lên tùy chỉnh</value>
+    <value>SonaShare - Cài đặt trình tải lên tùy chỉnh</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>Dịch vụ chia sẻ URL</value>
@@ -1298,7 +1298,7 @@
     <value>Đường dẫn khởi động:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - Nhật ký gỡ lỗi</value>
+    <value>SonaShare - Nhật ký gỡ lỗi</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>Tải lên</value>
@@ -1346,13 +1346,13 @@
     <value>Tệp văn bản</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - Chẩn đoán màn hình</value>
+    <value>SonaShare - Chẩn đoán màn hình</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>Thả vào đây</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Tải lên bằng cách kéo và thả</value>
+    <value>SonaShare - Tải lên bằng cách kéo và thả</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Lỗi</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg bị thiếu</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg đi kèm với ShareX chỉ hỗ trợ hệ điều hành 64-bit.</value>
+    <value>FFmpeg đi kèm với SonaShare chỉ hỗ trợ hệ điều hành 64-bit.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>Lỗi FFmpeg</value>
@@ -1385,7 +1385,7 @@
     <value>Đã có tệp mang tên này</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Chọn tên tệp mới hoặc chọn cách ShareX tiếp tục.</value>
+    <value>Chọn tên tệp mới hoặc chọn cách SonaShare tiếp tục.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Tên tệp mới</value>
@@ -1394,7 +1394,7 @@
     <value>Ghi đè</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - Nên lưu tệp như thế nào?</value>
+    <value>SonaShare - Nên lưu tệp như thế nào?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>Dùng tên mới</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi và mở lại ShareX.</value>
+Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi và mở lại SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>phím tắt</value>
@@ -1470,7 +1470,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Đặt lại</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Tất cả phím tắt và cài đặt tác vụ tùy chỉnh của chúng sẽ được thay thế bằng giá trị mặc định của ShareX.</value>
+    <value>Tất cả phím tắt và cài đặt tác vụ tùy chỉnh của chúng sẽ được thay thế bằng giá trị mặc định của SonaShare.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>Đặt lại phím tắt?</value>
@@ -1485,7 +1485,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Tác vụ này có cài đặt tùy chỉnh</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Cài đặt phím tắt</value>
+    <value>SonaShare - Cài đặt phím tắt</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>Bạn có thể thay đổi tùy chọn này bất cứ lúc nào trong cài đặt ứng dụng.</value>
@@ -1497,7 +1497,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Biểu tượng nét mảnh gọn gàng, theo màu chủ đề của bạn.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX có biểu tượng mới. Hãy chọn giao diện bạn thích.</value>
+    <value>SonaShare có biểu tượng mới. Hãy chọn giao diện bạn thích.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>Chọn biểu tượng của bạn</value>
@@ -1506,13 +1506,13 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Không thể ghi hình ảnh vào đường dẫn:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>Chỉnh sửa trong trình chỉnh sửa hình ảnh ShareX</value>
+    <value>Chỉnh sửa trong trình chỉnh sửa hình ảnh SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>Chỉnh sửa trong trình chỉnh sửa ảnh ShareX</value>
+    <value>Chỉnh sửa trong trình chỉnh sửa ảnh SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>Tải lên với ShareX</value>
+    <value>Tải lên với SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Hủy</value>
@@ -1527,7 +1527,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Bạn đang cố tải lên một tệp lớn.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - Tải lên tệp lớn</value>
+    <value>SonaShare - Tải lên tệp lớn</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>Dữ liệu debug có thể chứa thông tin nhạy cảm. Bạn có chắc muốn tiếp tục không?</value>
@@ -1632,7 +1632,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Đã xong</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>Theo dõi ShareX...</value>
+    <value>Theo dõi SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>Toàn màn hình</value>
@@ -1782,7 +1782,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Hiển thị nhật ký gỡ lỗi...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>Hiển thị ShareX</value>
+    <value>Hiển thị SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Thống kê...</value>
@@ -1926,7 +1926,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Đường dẫn tệp</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>Các tệp được thả vào đây sẽ được ShareX tải lên.</value>
+    <value>Các tệp được thả vào đây sẽ được SonaShare tải lên.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Thư mục</value>
@@ -2019,7 +2019,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Chia sẻ URL đã chọn</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>Phím tắt ShareX</value>
+    <value>Phím tắt SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Rút gọn URL đã chọn</value>
@@ -2049,7 +2049,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Chữ</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>Văn bản được thả vào đây sẽ được ShareX tải lên.</value>
+    <value>Văn bản được thả vào đây sẽ được SonaShare tải lên.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>Tệp hình thu nhỏ</value>
@@ -2091,7 +2091,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
     <value>Bạn có chắc muốn tải lên {0} tệp không?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Tải tệp lên</value>
+    <value>SonaShare - Tải tệp lên</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Tải lên</value>
@@ -2104,7 +2104,7 @@ Vui lòng chọn phím tắt khác hoặc thoát ứng dụng đang gây lỗi v
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>Không thể truy cập tới tệp "{0}"
-Vui lòng chạy ShareX dưới quyền administrator để thay đổi thư mục riêng.</value>
+Vui lòng chạy SonaShare dưới quyền administrator để thay đổi thư mục riêng.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Thêm...</value>
@@ -2173,7 +2173,7 @@ Vui lòng chạy ShareX dưới quyền administrator để thay đổi thư m�
     <value>Tác vụ không có hành động sau khi chụp sẽ xuất hiện dưới dạng dấu phân cách trong menu Tác vụ nhanh.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Trình sửa menu tác vụ nhanh</value>
+    <value>SonaShare - Trình sửa menu tác vụ nhanh</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>Hủy bỏ</value>
@@ -2260,7 +2260,7 @@ Vui lòng chạy ShareX dưới quyền administrator để thay đổi thư m�
     <value>Thời gian trễ chụp ảnh màn hình: {0} giây</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - Lỗi</value>
+    <value>SonaShare - Lỗi</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>Lỗi khi xuất bản sao lưu:
@@ -2271,15 +2271,15 @@ Vui lòng chạy ShareX dưới quyền administrator để thay đổi thư m�
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>Không thể đóng ShareX khi đang quay màn hình.
+    <value>Không thể đóng SonaShare khi đang quay màn hình.
 
 Bạn có muốn hủy phiên quay màn hình đang hoạt động không?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX được thu nhỏ vào khay hệ thống.</value>
+    <value>SonaShare được thu nhỏ vào khay hệ thống.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX đã được cập nhật!</value>
+    <value>SonaShare đã được cập nhật!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>Hủy</value>
@@ -2291,7 +2291,7 @@ Bạn có muốn hủy phiên quay màn hình đang hoạt động không?</valu
     <value>Rút gọn</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - Rút gọn URL</value>
+    <value>SonaShare - Rút gọn URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@ Bạn có muốn hủy phiên quay màn hình đang hoạt động không?</valu
     <value>Rộng rãi</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>Cảm ơn bạn đã tải xuống ShareX</value>
+    <value>Cảm ơn bạn đã tải xuống SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>Dùng cài đặt hệ thống</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>Chào mừng bạn đến với ShareX</value>
+    <value>Chào mừng bạn đến với SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>Bạn có muốn thêm trình tải lên tùy chỉnh "{0}" không?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Xác nhận trình tải lên tùy chỉnh</value>
+    <value>SonaShare - Xác nhận trình tải lên tùy chỉnh</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>Tệp không tồn tại:
@@ -3096,10 +3096,10 @@ Bạn có muốn hủy phiên quay màn hình đang hoạt động không?</valu
     <value>Độ lệch bóng:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - Cài đặt tác vụ</value>
+    <value>SonaShare - Cài đặt tác vụ</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - Cài đặt tác vụ cho {0}</value>
+    <value>SonaShare - Cài đặt tác vụ cho {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>Hiển thị dấu chữ thập ở giữa</value>
@@ -3336,7 +3336,7 @@ Bạn có muốn hủy phiên quay màn hình đang hoạt động không?</valu
     <value>URL để tải xuống rồi tải lên</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Tải lên URL</value>
+    <value>SonaShare - Tải lên URL</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@ Sau đó, bạn có thể tắt nó từ menu "Sau khi chụp tác vụ".</value
     <value>Would you like to retry clipboard tải lên?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Phần mềm chống vi-rút của bạn hoặc tính năng truy cập thư mục được kiểm soát trong Windows có thể đang chặn ShareX.</value>
+    <value>Phần mềm chống vi-rút của bạn hoặc tính năng truy cập thư mục được kiểm soát trong Windows có thể đang chặn SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Quản trị viên hệ thống của bạn đã tắt tính năng tải lên.</value>

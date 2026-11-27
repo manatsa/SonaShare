@@ -325,7 +325,7 @@ namespace SonaShare.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Follow ShareX....
+        ///   Looks up a localized string similar to Follow SonaShare....
         /// </summary>
         public static string MainMenuBuilder_FollowSonaShare {
             get {
@@ -738,7 +738,7 @@ namespace SonaShare.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Show ShareX.
+        ///   Looks up a localized string similar to Show SonaShare.
         /// </summary>
         public static string MainMenuBuilder_ShowSonaShare {
             get {
@@ -1161,7 +1161,7 @@ namespace SonaShare.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Files dropped here will be uploaded by ShareX..
+        ///   Looks up a localized string similar to Files dropped here will be uploaded by SonaShare..
         /// </summary>
         public static string MainWindow_FilesDroppedUploadDescription {
             get {
@@ -1386,7 +1386,7 @@ namespace SonaShare.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to ShareX hotkeys.
+        ///   Looks up a localized string similar to SonaShare hotkeys.
         /// </summary>
         public static string MainWindow_SonaShareHotkeys {
             get {
@@ -1458,7 +1458,7 @@ namespace SonaShare.Localization {
         }
         
         /// <summary>
-        ///   Looks up a localized string similar to Text dropped here will be uploaded by ShareX..
+        ///   Looks up a localized string similar to Text dropped here will be uploaded by SonaShare..
         /// </summary>
         public static string MainWindow_TextDroppedUploadDescription {
             get {

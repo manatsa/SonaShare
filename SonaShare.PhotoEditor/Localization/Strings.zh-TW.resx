@@ -1300,7 +1300,7 @@
     <value>垂直翻轉</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>「{0}」不支援圖層。要以此格式儲存平面化的拷貝，還是另存為 ShareX Photo Editor 專案以保留圖層？</value>
+    <value>「{0}」不支援圖層。要以此格式儲存平面化的拷貝，還是另存為 SonaShare Photo Editor 專案以保留圖層？</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>任意變形</value>
@@ -1909,7 +1909,7 @@
     <value>移至最後</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>傳送至 ShareX (擷取後工作)</value>
+    <value>傳送至 SonaShare (擷取後工作)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>設定字體大小</value>
@@ -1927,7 +1927,7 @@
     <value>形狀 {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>透過 ShareX 分享</value>
+    <value>透過 SonaShare 分享</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>顯示</value>
@@ -2047,7 +2047,7 @@
     <value>取消連結圖層</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>使用 ShareX 上傳</value>
+    <value>使用 SonaShare 上傳</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>垂直</value>
@@ -2830,10 +2830,10 @@
     <value>檔案不存在。</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>無法開啟「{0}」，因為它不是有效的 ShareX Photo Editor 專案或檔案已損毀。</value>
+    <value>無法開啟「{0}」，因為它不是有效的 SonaShare Photo Editor 專案或檔案已損毀。</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>ShareX Photo Editor 專案</value>
+    <value>SonaShare Photo Editor 專案</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>TIFF 轉存需要 Windows。</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} 像素 ({2:0} ppi)   文件：{3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - 相片編輯器 - ShareX</value>
+    <value>{0} - 相片編輯器 - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>不要儲存</value>
@@ -3385,7 +3385,7 @@
     <value>檢視：{0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - 相片編輯器</value>
+    <value>SonaShare - 相片編輯器</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>細格線：</value>

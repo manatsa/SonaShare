@@ -314,7 +314,7 @@
     <value>Carpeta de recursos</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>La carpeta de recursos debe estar dentro de la carpeta de efectos de imagen de ShareX.</value>
+    <value>La carpeta de recursos debe estar dentro de la carpeta de efectos de imagen de SonaShare.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Examinar...</value>
@@ -332,7 +332,7 @@
     <value>Paquete creado correctamente.</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>Efecto de imagen de ShareX</value>
+    <value>Efecto de imagen de SonaShare</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>Abrir Efectos Carpeta</value>
@@ -353,7 +353,7 @@
     <value>Seleccionar la carpeta de recursos del efecto</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Empaquetar efecto de imagen</value>
+    <value>SonaShare - Empaquetar efecto de imagen</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Alfa del píxel = Alfa del píxel + Adición
@@ -1014,7 +1014,7 @@ El valor debe estar entre 1 y 100.</value>
     <value>No</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Confirmación</value>
+    <value>SonaShare - Confirmación</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Sí</value>
@@ -1095,7 +1095,7 @@ El valor debe estar entre 1 y 100.</value>
     <value>Guardar imagen...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Efectos de imagen</value>
+    <value>SonaShare - Efectos de imagen</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

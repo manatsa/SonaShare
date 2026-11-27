@@ -206,7 +206,7 @@
     <value>Format de solicitare neacceptat: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX — Setări destinații</value>
+    <value>SonaShare — Setări destinații</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>Cheie API:</value>
@@ -863,7 +863,7 @@
     <value>Trimite</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX — Trimite e-mail</value>
+    <value>SonaShare — Trimite e-mail</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Subiect</value>
@@ -1079,7 +1079,7 @@
     <value>Anulare</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX — Autorizare</value>
+    <value>SonaShare — Autorizare</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Se așteaptă finalizarea autorizării în browser...</value>
@@ -1117,7 +1117,7 @@ Mesaj: {2}</value>
     <value>Gazda ownCloud este goală.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX — Selectare</value>
+    <value>SonaShare — Selectare</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@ Mesaj: {2}</value>
     <value>Rezultat</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX — Răspuns</value>
+    <value>SonaShare — Răspuns</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>URL scurtat</value>
@@ -1370,7 +1370,7 @@ Text: {2}</value>
     <value>Introduceți sau lipiți textul pe care doriți să-l încărcați.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX — Încărcare text</value>
+    <value>SonaShare — Încărcare text</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Încărcare text</value>
@@ -1493,7 +1493,7 @@ Text: {2}</value>
     <value>OK</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX — Opțiuni video YouTube</value>
+    <value>SonaShare — Opțiuni video YouTube</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Titlu</value>

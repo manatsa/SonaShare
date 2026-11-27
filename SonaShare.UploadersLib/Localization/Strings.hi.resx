@@ -206,7 +206,7 @@
     <value>असमर्थित अनुरोध प्रारूप: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX - गंतव्य सेटिंग</value>
+    <value>SonaShare - गंतव्य सेटिंग</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API कुंजी:</value>
@@ -863,7 +863,7 @@
     <value>भेजें</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX - ईमेल भेजें</value>
+    <value>SonaShare - ईमेल भेजें</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>विषय</value>
@@ -1079,7 +1079,7 @@
     <value>रद्द करें</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX - प्राधिकरण</value>
+    <value>SonaShare - प्राधिकरण</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>ब्राउज़र में प्राधिकरण पूरा होने की प्रतीक्षा की जा रही है...</value>
@@ -1117,7 +1117,7 @@
     <value>ownCloud होस्ट खाली है।</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX - चयन करें</value>
+    <value>SonaShare - चयन करें</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>परिणाम</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX - प्रतिक्रिया</value>
+    <value>SonaShare - प्रतिक्रिया</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>संक्षिप्त URL</value>
@@ -1370,7 +1370,7 @@
     <value>वह पाठ दर्ज या चिपकाएँ जिसे आप अपलोड करना चाहते हैं।</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX - पाठ अपलोड</value>
+    <value>SonaShare - पाठ अपलोड</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>पाठ अपलोड</value>
@@ -1493,7 +1493,7 @@
     <value>ठीक है</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX - YouTube वीडियो विकल्प</value>
+    <value>SonaShare - YouTube वीडियो विकल्प</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>शीर्षक</value>

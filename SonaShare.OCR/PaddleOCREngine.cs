@@ -32,7 +32,7 @@ namespace SonaShare.OCR;
 // reads each one. The models are multilingual, so there is no language to choose.
 public sealed class PaddleOCREngine : IDisposable
 {
-    // Models in the order they are preferred, the biggest and most accurate first. The small models ship with ShareX;
+    // Models in the order they are preferred, the biggest and most accurate first. The small models ship with SonaShare;
     // a user who downloads the medium models into the models folder gets them instead. The tiny models are used only
     // when the small ones have been removed. Detection and recognition are picked separately, so either one can be
     // replaced on its own.

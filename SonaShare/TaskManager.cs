@@ -239,7 +239,7 @@ namespace SonaShare
                                 if (info.TaskSettings.GeneralSettings.ShowToastNotificationAfterTaskCompleted && !string.IsNullOrEmpty(error.Text) &&
                                     (!info.TaskSettings.GeneralSettings.DisableNotificationsOnFullscreen || !CaptureHelpers.IsActiveWindowFullscreen()))
                                 {
-                                    TaskHelpers.ShowNotificationTip(error.Text, "ShareX - " + title, 5000);
+                                    TaskHelpers.ShowNotificationTip(error.Text, "SonaShare - " + title, 5000);
                                 }
                             }
                         }
@@ -284,7 +284,7 @@ namespace SonaShare
                                         ActionButtons = NotificationActionButton.CloneButtons(info.TaskSettings.GeneralSettings.ToastWindowButtons),
                                         FilePath = info.FilePath,
                                         Image = task.Image,
-                                        Title = "ShareX - " + Strings.TaskManager_task_UploadCompleted_SonaShare___Task_completed,
+                                        Title = "SonaShare - " + Strings.TaskManager_task_UploadCompleted_SonaShare___Task_completed,
                                         Text = result,
                                         URL = info.Result.ToString()
                                     };

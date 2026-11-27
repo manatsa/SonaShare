@@ -65,7 +65,7 @@
     <value>Memeriksa pembaruan...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Hak Cipta © 2007–2026 Tim ShareX</value>
+    <value>Hak Cipta © 2007–2026 Tim SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Donasi</value>
@@ -77,7 +77,7 @@
     <value>Versi Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>Versi ShareX yang lebih baru tersedia</value>
+    <value>Versi SonaShare yang lebih baru tersedia</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>Kebijakan privasi</value>
@@ -92,10 +92,10 @@
     <value>Tim</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - Tentang</value>
+    <value>SonaShare - Tentang</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX sudah terbaru.</value>
+    <value>SonaShare sudah terbaru.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>Pemeriksaan pembaruan gagal.</value>
@@ -128,7 +128,7 @@
     <value>Pemisah</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Edit bilah alat tindakan</value>
+    <value>SonaShare - Edit bilah alat tindakan</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Tutup</value>
@@ -143,7 +143,7 @@
     <value>Kunci posisi</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>Buka saat ShareX dimulai</value>
+    <value>Buka saat SonaShare dimulai</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>Selalu di atas</value>
@@ -152,7 +152,7 @@
     <value>Seret untuk memindahkan; klik kanan untuk membuka menu</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - Bilah alat tindakan</value>
+    <value>SonaShare - Bilah alat tindakan</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>Setelah mengunggah</value>
@@ -230,7 +230,7 @@
     <value>Tinjau konten yang ditangkap dan pilih tindakan berikutnya.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Setelah menangkap</value>
+    <value>SonaShare - Setelah menangkap</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>Format papan klip</value>
@@ -272,13 +272,13 @@
     <value>Buka tautan</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Setelah mengunggah</value>
+    <value>SonaShare - Setelah mengunggah</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Unggahan selesai</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>Apakah Anda ingin mengatur ulang pengaturan ShareX?</value>
+    <value>Apakah Anda ingin mengatur ulang pengaturan SonaShare?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>Startup telah dinonaktifkan oleh organisasi Anda</value>
@@ -290,10 +290,10 @@
     <value>Startup telah diaktifkan oleh organisasi Anda</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Jalankan ShareX saat memulai Windows</value>
+    <value>Jalankan SonaShare saat memulai Windows</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>Agar pengaturan diterapkan, ShareX perlu dibuka kembali dari Steam.</value>
+    <value>Agar pengaturan diterapkan, SonaShare perlu dibuka kembali dari Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>Warna aksen</value>
@@ -395,7 +395,7 @@
     <value>Pilih jalur folder tangkapan layar</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>Pilih jalur folder pribadi ShareX</value>
+    <value>Pilih jalur folder pribadi SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Ekstensi Chrome</value>
@@ -494,7 +494,7 @@
     <value>Ekspor dan impor</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>Ekspor cadangan ShareX</value>
+    <value>Ekspor cadangan SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>Mengekspor cadangan...</value>
@@ -551,7 +551,7 @@
     <value>Impor pengaturan...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>Impor cadangan ShareX</value>
+    <value>Impor cadangan SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>Mengimpor cadangan...</value>
@@ -563,10 +563,10 @@
     <value>Instal build pengembangan...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>Instal ekstensi Chrome ShareX...</value>
+    <value>Instal ekstensi Chrome SonaShare...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>Instal pengaya Firefox ShareX...</value>
+    <value>Instal pengaya Firefox SonaShare...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>Integrasi</value>
@@ -662,7 +662,7 @@
     <value>Mulai ulang sekarang</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>Mulai ulang ShareX untuk menerapkan perubahan ini.</value>
+    <value>Mulai ulang SonaShare untuk menerapkan perubahan ini.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>Klik kanan untuk menyisipkan variabel.</value>
@@ -695,10 +695,10 @@
     <value>Pengaturan diatur ulang.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>Cadangan ShareX</value>
+    <value>Cadangan SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>Folder pribadi ShareX</value>
+    <value>Folder pribadi SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>Tampilkan penampil isi papan klip</value>
@@ -707,10 +707,10 @@
     <value>Tampilkan kolom</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Tampilkan "Edit di editor gambar ShareX" di menu konteks Windows Explorer</value>
+    <value>Tampilkan "Edit di editor gambar SonaShare" di menu konteks Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Tampilkan "Edit di editor foto ShareX" di menu konteks Windows Explorer</value>
+    <value>Tampilkan "Edit di editor foto SonaShare" di menu konteks Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Minta konfirmasi sebelum menghapus file</value>
@@ -737,7 +737,7 @@
     <value>Tampilkan tugas terbaru di menu baki</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Tampilkan ShareX di menu "Kirim ke"</value>
+    <value>Tampilkan SonaShare di menu "Kirim ke"</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Tampilkan judul</value>
@@ -746,7 +746,7 @@
     <value>Tampilkan ikon baki</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Tampilkan "Unggah dengan ShareX" di menu konteks Windows Explorer</value>
+    <value>Tampilkan "Unggah dengan SonaShare" di menu konteks Windows Explorer</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Batas unggahan secara bersamaan:</value>
@@ -860,16 +860,16 @@
     <value>Gunakan konfigurasi layanan unggah khusus komputer</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>Gunakan ikon ShareX putih</value>
+    <value>Gunakan ikon SonaShare putih</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Nama:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>Saat ShareX terbuka, tampilkan "In-App" di Steam</value>
+    <value>Saat SonaShare terbuka, tampilkan "In-App" di Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Pengaturan aplikasi</value>
+    <value>SonaShare - Pengaturan aplikasi</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>Berhenti</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Tangkap otomatis</value>
+    <value>SonaShare - Tangkap otomatis</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>Tunggu hingga tugas selesai</value>
@@ -944,7 +944,7 @@
     <value>Pratinjau tidak tersedia</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Sebelum mengunggah</value>
+    <value>SonaShare - Sebelum mengunggah</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Unggah</value>
@@ -1034,13 +1034,13 @@
     <value>Tutup</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Konfirmasi</value>
+    <value>SonaShare - Konfirmasi</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>Buat pengunggah khusus atau impor file .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Pengunggah khusus ShareX</value>
+    <value>Pengunggah khusus SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>URL penghapusan</value>
@@ -1229,7 +1229,7 @@
     <value>Masukan teks atau URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>Pengujian unggah teks ShareX</value>
+    <value>Pengujian unggah teks SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Pengunggah teks</value>
@@ -1238,7 +1238,7 @@
     <value>URL gambar mini</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - Pengaturan pengunggah khusus</value>
+    <value>SonaShare - Pengaturan pengunggah khusus</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>Layanan berbagi URL</value>
@@ -1298,7 +1298,7 @@
     <value>Lokasi awal:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - Log debug</value>
+    <value>SonaShare - Log debug</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>Unggah</value>
@@ -1346,13 +1346,13 @@
     <value>Berkas teks</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - Diagnostik layar</value>
+    <value>SonaShare - Diagnostik layar</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>Letakkan di sini</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Unggah dengan seret dan lepas</value>
+    <value>SonaShare - Unggah dengan seret dan lepas</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Kesalahan</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg tidak ditemukan</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg yang disertakan dengan ShareX hanya mendukung sistem operasi 64-bit.</value>
+    <value>FFmpeg yang disertakan dengan SonaShare hanya mendukung sistem operasi 64-bit.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>Kesalahan FFmpeg</value>
@@ -1385,7 +1385,7 @@
     <value>File dengan nama ini sudah ada</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Pilih nama file baru atau tentukan cara ShareX melanjutkan.</value>
+    <value>Pilih nama file baru atau tentukan cara SonaShare melanjutkan.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Nama file baru</value>
@@ -1394,7 +1394,7 @@
     <value>Timpa</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - Bagaimana file harus disimpan?</value>
+    <value>SonaShare - Bagaimana file harus disimpan?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>Gunakan nama baru</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentangan dan buka kembali ShareX.</value>
+Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentangan dan buka kembali SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>tombol cepat</value>
@@ -1470,7 +1470,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Atur ulang</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Semua tombol pintas dan pengaturan tugas khususnya akan diganti dengan nilai bawaan ShareX.</value>
+    <value>Semua tombol pintas dan pengaturan tugas khususnya akan diganti dengan nilai bawaan SonaShare.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>Atur ulang tombol pintas?</value>
@@ -1485,7 +1485,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Tugas ini memiliki pengaturan khusus</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Pengaturan tombol pintas</value>
+    <value>SonaShare - Pengaturan tombol pintas</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>Anda dapat mengubahnya kapan saja di pengaturan aplikasi.</value>
@@ -1497,7 +1497,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Ikon garis yang bersih dan mengikuti warna tema Anda.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX memiliki ikon baru. Pilih tampilan yang Anda sukai.</value>
+    <value>SonaShare memiliki ikon baru. Pilih tampilan yang Anda sukai.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>Pilih ikon Anda</value>
@@ -1506,13 +1506,13 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Tidak dapat menulis gambar ke jalur:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>Edit di editor gambar ShareX</value>
+    <value>Edit di editor gambar SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>Edit di editor foto ShareX</value>
+    <value>Edit di editor foto SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>Unggah dengan ShareX</value>
+    <value>Unggah dengan SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Batal</value>
@@ -1527,7 +1527,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Anda mencoba mengunggah file berukuran besar.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - Unggah file besar</value>
+    <value>SonaShare - Unggah file besar</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>Log debug dapat berisi informasi sensitif. Yakin ingin melanjutkan?</value>
@@ -1632,7 +1632,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Selesai</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>Ikuti ShareX...</value>
+    <value>Ikuti SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>Layar penuh</value>
@@ -1782,7 +1782,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Tampilkan log awakutu...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>Tampilkan ShareX</value>
+    <value>Tampilkan SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Statistik...</value>
@@ -1926,7 +1926,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Jalur file</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>File yang dijatuhkan di sini akan diunggah oleh ShareX.</value>
+    <value>File yang dijatuhkan di sini akan diunggah oleh SonaShare.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Folder</value>
@@ -2019,7 +2019,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Bagikan URL terpilih</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>Tombol pintas ShareX</value>
+    <value>Tombol pintas SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Pendekkan URL terpilih</value>
@@ -2049,7 +2049,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Teks</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>Teks yang dijatuhkan di sini akan diunggah oleh ShareX.</value>
+    <value>Teks yang dijatuhkan di sini akan diunggah oleh SonaShare.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>File gambar mini</value>
@@ -2091,7 +2091,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
     <value>Yakin ingin mengunggah {0} file?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Unggah file</value>
+    <value>SonaShare - Unggah file</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Unggah</value>
@@ -2104,7 +2104,7 @@ Silakan pilih tombol cepat yang berbeda atau keluar dari aplikasi yang bertentan
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>Tidak bisa mengakses file "{0}".
-Jalankan ShareX sebagai administrator untuk mengubah jalur folder pribadi.</value>
+Jalankan SonaShare sebagai administrator untuk mengubah jalur folder pribadi.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Tambah...</value>
@@ -2173,7 +2173,7 @@ Jalankan ShareX sebagai administrator untuk mengubah jalur folder pribadi.</valu
     <value>Tugas tanpa tindakan setelah penangkapan akan muncul sebagai pemisah di menu Tugas Cepat.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Editor menu tugas cepat</value>
+    <value>SonaShare - Editor menu tugas cepat</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>Batal</value>
@@ -2260,7 +2260,7 @@ Jalankan ShareX sebagai administrator untuk mengubah jalur folder pribadi.</valu
     <value>Jeda tangkapan layar: {0}d</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - Kesalahan</value>
+    <value>SonaShare - Kesalahan</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>Kesalahan saat mengekspor cadangan:
@@ -2271,15 +2271,15 @@ Jalankan ShareX sebagai administrator untuk mengubah jalur folder pribadi.</valu
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX tidak dapat ditutup saat perekaman layar aktif.
+    <value>SonaShare tidak dapat ditutup saat perekaman layar aktif.
 
 Apakah Anda ingin membatalkan perekaman layar aktif?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX diminimalkan ke baki sistem.</value>
+    <value>SonaShare diminimalkan ke baki sistem.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX sudah terbaru!</value>
+    <value>SonaShare sudah terbaru!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>Batal</value>
@@ -2291,7 +2291,7 @@ Apakah Anda ingin membatalkan perekaman layar aktif?</value>
     <value>Perpendek</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - Perpendek URL</value>
+    <value>SonaShare - Perpendek URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@ Apakah Anda ingin membatalkan perekaman layar aktif?</value>
     <value>Lega</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>Terima kasih telah mengunduh ShareX</value>
+    <value>Terima kasih telah mengunduh SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>Gunakan pengaturan sistem</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>Selamat datang di ShareX</value>
+    <value>Selamat datang di SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>Tambahkan pengunggah khusus "{0}"?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Konfirmasi pengunggah khusus</value>
+    <value>SonaShare - Konfirmasi pengunggah khusus</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>File tidak ada:
@@ -3096,10 +3096,10 @@ Apakah Anda ingin membatalkan perekaman layar aktif?</value>
     <value>Ofset bayangan:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - Pengaturan tugas</value>
+    <value>SonaShare - Pengaturan tugas</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - Pengaturan tugas untuk {0}</value>
+    <value>SonaShare - Pengaturan tugas untuk {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>Tampilkan garis silang tengah</value>
@@ -3336,7 +3336,7 @@ Apakah Anda ingin membatalkan perekaman layar aktif?</value>
     <value>URL untuk diunduh dan diunggah</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Unggah URL</value>
+    <value>SonaShare - Unggah URL</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@ Anda dapat menonaktifkannya nanti dari menu "Tugas setelah tangkapan".</value>
     <value>Apakah Anda ingin mencoba ulang unggahan clipboard?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Perangkat lunak antivirus Anda atau fitur akses folder terkontrol di Windows mungkin memblokir ShareX.</value>
+    <value>Perangkat lunak antivirus Anda atau fitur akses folder terkontrol di Windows mungkin memblokir SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Admin sistem Anda menonaktifkan fitur unggah.</value>

@@ -1306,7 +1306,7 @@
     <value>Розмір: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX — Редактор зображень</value>
+    <value>SonaShare — Редактор зображень</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Тло:</value>

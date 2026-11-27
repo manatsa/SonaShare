@@ -33,7 +33,7 @@ namespace SonaShare.ImageEditor.Integration;
 /// </summary>
 public static class EditorRecentColors
 {
-    /// <summary>Same limit as the ShareX color picker window, which shares this list.</summary>
+    /// <summary>Same limit as the SonaShare color picker window, which shares this list.</summary>
     public const int MaxCount = 32;
 
     public static List<DrawingColor> Colors { get; set; } = new();

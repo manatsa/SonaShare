@@ -122,7 +122,7 @@
     <value>Telusuri ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Nilai yang lebih rendah meningkatkan kualitas dan ukuran berkas. 0 berarti tanpa kehilangan; 28 adalah nilai bawaan ShareX.</value>
+    <value>Nilai yang lebih rendah meningkatkan kualitas dan ukuran berkas. 0 berarti tanpa kehilangan; 28 adalah nilai bawaan SonaShare.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Batal</value>
@@ -395,7 +395,7 @@
     <value>Laju bit target (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - Opsi perekaman layar</value>
+    <value>SonaShare - Opsi perekaman layar</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Penalaan</value>
@@ -482,7 +482,7 @@
     <value>Mulai</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - Perekaman layar</value>
+    <value>SonaShare - Perekaman layar</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Abaikan tepi bawah secara otomatis</value>
@@ -560,7 +560,7 @@
     <value>kali</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Tangkapan bergulir</value>
+    <value>SonaShare - Tangkapan bergulir</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Unggah / Simpan</value>

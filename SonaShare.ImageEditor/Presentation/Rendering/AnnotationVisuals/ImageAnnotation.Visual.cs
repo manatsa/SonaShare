@@ -58,7 +58,7 @@ public partial class ImageAnnotation
 
     public virtual Control CreateVisual()
     {
-        // Fill, like ShareX 21, so dragging a side handle stretches the image instead of adding empty space around it.
+        // Fill, like SonaShare 21, so dragging a side handle stretches the image instead of adding empty space around it.
         var image = new Image
         {
             Tag = this,

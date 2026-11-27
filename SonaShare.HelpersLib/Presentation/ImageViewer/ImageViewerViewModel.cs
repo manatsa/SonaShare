@@ -237,7 +237,7 @@ public sealed class ImageViewerViewModel : INotifyPropertyChanged, IDisposable
         NotifyNavigationChanged();
     }
 
-    // Plays animated GIFs at full size, like ShareX 21's viewer, until another image is shown or the viewer closes.
+    // Plays animated GIFs at full size, like SonaShare 21's viewer, until another image is shown or the viewer closes.
     private void PlayAnimation(string filePath)
     {
         if (!AnimatedImagePreview.CanBeAnimated(filePath))

@@ -3,7 +3,7 @@
         xmlns:icons="using:SonaShare.Icons">
     <!--
         Photo editor theme: a dense, dark professional-editor look.
-        Applied to the Photo editor window and its dialogs only, so the rest of ShareX keeps its own styling.
+        Applied to the Photo editor window and its dialogs only, so the rest of SonaShare keeps its own styling.
     -->
     <Styles.Resources>
         <Color x:Key="PE.Color.Chrome">#323232</Color>
@@ -38,7 +38,7 @@
         <SolidColorBrush x:Key="PE.Brush.TextDisabled" Color="{StaticResource PE.Color.TextDisabled}"/>
         <SolidColorBrush x:Key="PE.Brush.Menu" Color="{StaticResource PE.Color.Menu}"/>
 
-        <!-- Re-point shared ShareX and Fluent resources so reused controls follow the editor palette. -->
+        <!-- Re-point shared SonaShare and Fluent resources so reused controls follow the editor palette. -->
         <SolidColorBrush x:Key="SonaShare.Brush.Text" Color="{StaticResource PE.Color.Text}"/>
         <SolidColorBrush x:Key="SonaShare.Brush.Text.Secondary" Color="{StaticResource PE.Color.Text}"/>
         <SolidColorBrush x:Key="SonaShare.Brush.Background.Main" Color="{StaticResource PE.Color.Chrome}"/>

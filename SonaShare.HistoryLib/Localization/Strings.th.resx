@@ -325,10 +325,10 @@
     <value>การตั้งค่า</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - ประวัติ</value>
+    <value>SonaShare - ประวัติ</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - ประวัติรูปภาพ</value>
+    <value>SonaShare - ประวัติรูปภาพ</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>URL แบบย่อ</value>
@@ -576,7 +576,7 @@
     <value>ช่วงเวลาของวัน</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - สถิติ</value>
+    <value>SonaShare - สถิติ</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>วันนี้</value>

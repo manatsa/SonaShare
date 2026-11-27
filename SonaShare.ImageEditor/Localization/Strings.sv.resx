@@ -1306,7 +1306,7 @@ Urklipp innehåller ingen bild.</value>
     <value>Storlek: {0} × {1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX – Bildredigerare</value>
+    <value>SonaShare – Bildredigerare</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Bakgrund:</value>

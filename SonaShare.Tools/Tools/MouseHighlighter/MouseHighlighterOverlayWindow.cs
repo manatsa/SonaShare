@@ -50,7 +50,7 @@ internal sealed class MouseHighlighterOverlayWindow : IDisposable
     {
         _service = service;
         _screenBounds = new Rectangle(bounds.X, bounds.Y, bounds.Width, bounds.Height);
-        _window = new WindowsNativeWindow("ShareX - Mouse highlighter overlay", new Rectangle(bounds.X, bounds.Y, 1, 1),
+        _window = new WindowsNativeWindow("SonaShare - Mouse highlighter overlay", new Rectangle(bounds.X, bounds.Y, 1, 1),
             WindowStyles.WS_EX_LAYERED | WindowStyles.WS_EX_TRANSPARENT | WindowStyles.WS_EX_TOOLWINDOW | WindowStyles.WS_EX_NOACTIVATE);
         _window.MessageReceived += OnNativeMessage;
     }

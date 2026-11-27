@@ -314,7 +314,7 @@
     <value>資源資料夾</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>資源資料夾必須位於 ShareX 影像效果資料夾內。</value>
+    <value>資源資料夾必須位於 SonaShare 影像效果資料夾內。</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>瀏覽...</value>
@@ -332,7 +332,7 @@
     <value>套件建立成功。</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>ShareX 影像效果</value>
+    <value>SonaShare 影像效果</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>開啟效果資料夾</value>
@@ -353,7 +353,7 @@
     <value>選取效果資源資料夾</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - 封裝影像效果</value>
+    <value>SonaShare - 封裝影像效果</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>像素 Alpha = 像素 Alpha + 加值
@@ -1014,7 +1014,7 @@
     <value>否</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - 確認</value>
+    <value>SonaShare - 確認</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>是</value>
@@ -1095,7 +1095,7 @@
     <value>儲存影像...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - 影像效果</value>
+    <value>SonaShare - 影像效果</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} 毫秒</value>

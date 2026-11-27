@@ -314,7 +314,7 @@
     <value>Pasta de recursos</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>A pasta de recursos deve estar dentro da pasta de efeitos de imagem do ShareX.</value>
+    <value>A pasta de recursos deve estar dentro da pasta de efeitos de imagem do SonaShare.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Procurar...</value>
@@ -332,7 +332,7 @@
     <value>Pacote criado com sucesso.</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>Efeito de imagem do ShareX</value>
+    <value>Efeito de imagem do SonaShare</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>Abrir Efeitos Pasta</value>
@@ -353,7 +353,7 @@
     <value>Selecionar a pasta de recursos do efeito</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Empacotar efeito de imagem</value>
+    <value>SonaShare - Empacotar efeito de imagem</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Alfa do pixel = Alfa do pixel + Adição
@@ -1014,7 +1014,7 @@ O valor deve estar entre 1 e 100.</value>
     <value>Não</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Confirmação</value>
+    <value>SonaShare - Confirmação</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Sim</value>
@@ -1095,7 +1095,7 @@ O valor deve estar entre 1 e 100.</value>
     <value>Salvar imagem...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Efeitos de imagem</value>
+    <value>SonaShare - Efeitos de imagem</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

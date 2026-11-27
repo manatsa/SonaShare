@@ -365,7 +365,7 @@
     <value>Màu tiêu chuẩn</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Bộ chọn màu</value>
+    <value>SonaShare - Bộ chọn màu</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Vàng %</value>
@@ -431,7 +431,7 @@
     <value>Cài đặt</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Tải xuống bản cập nhật ShareX và các tệp bắt buộc khác.</value>
+    <value>Tải xuống bản cập nhật SonaShare và các tệp bắt buộc khác.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Tải xuống</value>
@@ -443,12 +443,12 @@
     <value>Chữ ký số không hợp lệ</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows không thể xác minh chữ ký số hợp lệ cho trình cài đặt đã tải xuống. Tệp có thể đã bị sửa đổi hoặc có thể không phải là trình cài đặt ShareX chính thức.
+    <value>Windows không thể xác minh chữ ký số hợp lệ cho trình cài đặt đã tải xuống. Tệp có thể đã bị sửa đổi hoặc có thể không phải là trình cài đặt SonaShare chính thức.
 
 Bạn vẫn muốn chạy tệp này chứ?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Trình tải tệp</value>
+    <value>SonaShare - Trình tải tệp</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Kích thước tuyệt đối</value>
@@ -505,7 +505,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Gửi báo cáo lỗi</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Lỗi</value>
+    <value>SonaShare - Lỗi</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Đã xảy ra lỗi không mong muốn.</value>
@@ -670,7 +670,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Kéo và thả để tải lên</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Thoát ShareX</value>
+    <value>Thoát SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Tải lên tệp tin</value>
@@ -898,7 +898,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Mở ảnh</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Trình xem ảnh</value>
+    <value>SonaShare - Trình xem ảnh</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Hình vuông lớn</value>
@@ -922,7 +922,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Đầu vào</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Hủy bỏ</value>
@@ -949,7 +949,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Đầu ra</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Tự động phát hiện</value>
@@ -1042,7 +1042,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Xem trước...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Tùy chọn in</value>
+    <value>SonaShare - Tùy chọn in</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 ngày</value>
@@ -1390,7 +1390,7 @@ Bạn vẫn muốn chạy tệp này chứ?</value>
     <value>Bản cập nhật khả dụng</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Bản cập nhật ShareX khả dụng</value>
+    <value>Bản cập nhật SonaShare khả dụng</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Xem nhật ký thay đổi</value>

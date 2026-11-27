@@ -9,7 +9,7 @@
 
     <ResourceDictionary.ThemeDictionaries>
 
-        <!-- ShareX Dark theme -->
+        <!-- SonaShare Dark theme -->
         <ResourceDictionary x:Key="{x:Static helpers:ThemeManager.SonaShareDark}">
             <Color x:Key="SonaShare.Color.Accent.Start">#09AAFF</Color>
             <Color x:Key="SonaShare.Color.Accent.End">#0899E6</Color>
@@ -119,7 +119,7 @@
             </DrawingBrush>
         </ResourceDictionary>
 
-        <!-- ShareX Light -->
+        <!-- SonaShare Light -->
         <ResourceDictionary x:Key="{x:Static helpers:ThemeManager.SonaShareLight}">
             <Color x:Key="SonaShare.Color.Accent.Start">#09AAFF</Color>
             <Color x:Key="SonaShare.Color.Accent.End">#0899E6</Color>

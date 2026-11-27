@@ -100,7 +100,7 @@ public partial class RegionCaptureWindow : Window
     private RegionShape _regionShape = RegionShape.Rectangle;
     // Points of the freehand region being drawn; frozen into the selection when the button is released.
     private List<Point>? _freehandPoints;
-    // True while Shift draws a straight edge in the freehand region, as in ShareX 21.
+    // True while Shift draws a straight edge in the freehand region, as in SonaShare 21.
     private bool _isFreehandStraightLine;
     private readonly TranslateTransform _magnifierTransform = new();
     private readonly ScaleTransform _magnifierScale = new();
@@ -1754,7 +1754,7 @@ public partial class RegionCaptureWindow : Window
     }
 
     // While Shift is held the region stops following the pointer and draws one straight edge
-    // from its last point to the pointer instead, as in ShareX 21.
+    // from its last point to the pointer instead, as in SonaShare 21.
     private void AddFreehandPoint(Point point, bool straightLine)
     {
         if (_freehandPoints == null || (_freehandPoints.Count > 0 && _freehandPoints[^1] == point))
@@ -2052,7 +2052,7 @@ public partial class RegionCaptureWindow : Window
 
         int width = Math.Max(1, (int)Math.Round(selection.Width));
         int height = Math.Max(1, (int)Math.Round(selection.Height));
-        // Same format as ShareX 21. X and Y are screen coordinates, matching the cursor info label.
+        // Same format as SonaShare 21. X and Y are screen coordinates, matching the cursor info label.
         int screenX = _request.ScreenBounds.X + (int)Math.Round(selection.X);
         int screenY = _request.ScreenBounds.Y + (int)Math.Round(selection.Y);
         _selectionInfoText.Text = $"X: {screenX} Y: {screenY} W: {width} H: {height}";

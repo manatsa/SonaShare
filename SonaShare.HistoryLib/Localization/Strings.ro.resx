@@ -325,10 +325,10 @@
     <value>Setări</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - Istoric</value>
+    <value>SonaShare - Istoric</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - Istoric imagini</value>
+    <value>SonaShare - Istoric imagini</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>URL scurtat</value>
@@ -576,7 +576,7 @@
     <value>Ora din zi</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Statistici</value>
+    <value>SonaShare - Statistici</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Astăzi</value>

@@ -142,7 +142,7 @@ public partial class ApplicationSettingsWindow : Window
         IStorageFile? file = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
         {
             Title = Strings.ApplicationSettingsWindow_ExportSonaShareBackup,
-            SuggestedFileName = $"ShareX-{Helpers.GetApplicationVersion()}-{machineName}-backup.sxb",
+            SuggestedFileName = $"SonaShare-{Helpers.GetApplicationVersion()}-{machineName}-backup.sxb",
             DefaultExtension = "sxb",
             FileTypeChoices =
             [

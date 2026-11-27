@@ -92,7 +92,7 @@ public partial class PinToScreenWindow : Window
     {
         _opened = true;
 
-        // Like ShareX 21, 100% shows the image pixel for pixel, so sizes and positions are worked out in physical
+        // Like SonaShare 21, 100% shows the image pixel for pixel, so sizes and positions are worked out in physical
         // pixels for the screen the window is about to be placed on, which may not be the one it opened on.
         System.Drawing.Rectangle workingArea = _requestedLocation.HasValue
             ? System.Drawing.Rectangle.Empty

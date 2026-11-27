@@ -280,7 +280,7 @@ namespace SonaShare.HelpersLib
             }
             else
             {
-                MessageBox.Show(Localization.Strings.Helpers_OpenFile_File_not_exist_ + Environment.NewLine + filePath, "ShareX",
+                MessageBox.Show(Localization.Strings.Helpers_OpenFile_File_not_exist_ + Environment.NewLine + filePath, "SonaShare",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
 
@@ -321,7 +321,7 @@ namespace SonaShare.HelpersLib
             }
             else if (allowMessageBox)
             {
-                MessageBox.Show(Localization.Strings.Helpers_OpenFolder_Folder_not_exist_ + Environment.NewLine + folderPath, "ShareX",
+                MessageBox.Show(Localization.Strings.Helpers_OpenFolder_Folder_not_exist_ + Environment.NewLine + folderPath, "SonaShare",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
 
@@ -347,7 +347,7 @@ namespace SonaShare.HelpersLib
             }
             else
             {
-                MessageBox.Show(Localization.Strings.Helpers_OpenFile_File_not_exist_ + Environment.NewLine + filePath, "ShareX",
+                MessageBox.Show(Localization.Strings.Helpers_OpenFile_File_not_exist_ + Environment.NewLine + filePath, "SonaShare",
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
 
@@ -521,7 +521,7 @@ namespace SonaShare.HelpersLib
                 catch (Exception e)
                 {
                     DebugHelper.WriteException(e);
-                    MessageBox.Show(Localization.Strings.Helpers_CreateDirectoryIfNotExist_Create_failed_ + "\r\n\r\n" + e, "ShareX - " + Localization.Strings.Error,
+                    MessageBox.Show(Localization.Strings.Helpers_CreateDirectoryIfNotExist_Create_failed_ + "\r\n\r\n" + e, "SonaShare - " + Localization.Strings.Error,
                         MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
@@ -673,7 +673,7 @@ namespace SonaShare.HelpersLib
             }
             catch (Exception e)
             {
-                MessageBox.Show(Localization.Strings.FileHelpers_Rename_file_error + "\r\n" + e.ToString(), "ShareX - " + Localization.Strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show(Localization.Strings.FileHelpers_Rename_file_error + "\r\n" + e.ToString(), "SonaShare - " + Localization.Strings.Error, MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
 
             return filePath;

@@ -60,7 +60,7 @@ internal static class AppPaths
                 return null;
             }
 
-            string fileName = $"ShareX-Log-{DateTime.Now:yyyy-MM}.txt";
+            string fileName = $"SonaShare-Log-{DateTime.Now:yyyy-MM}.txt";
             return Path.Combine(LogsFolder, fileName);
         }
     }

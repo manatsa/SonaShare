@@ -122,7 +122,7 @@
     <value>Procurar ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Valores inferiores melhoram a qualidade e aumentam o tamanho do ficheiro. 0 é sem perdas; 28 é o padrão do ShareX.</value>
+    <value>Valores inferiores melhoram a qualidade e aumentam o tamanho do ficheiro. 0 é sem perdas; 28 é o padrão do SonaShare.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -395,7 +395,7 @@
     <value>Taxa de bits de destino (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - Opções de gravação do ecrã</value>
+    <value>SonaShare - Opções de gravação do ecrã</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Ajuste</value>
@@ -482,7 +482,7 @@
     <value>Iniciar</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - Gravação do ecrã</value>
+    <value>SonaShare - Gravação do ecrã</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Ignorar automaticamente o limite inferior</value>
@@ -560,7 +560,7 @@
     <value>vezes</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Captura com deslocamento</value>
+    <value>SonaShare - Captura com deslocamento</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Carregar / Guardar</value>

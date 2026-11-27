@@ -325,10 +325,10 @@
     <value>הגדרות</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - היסטוריה</value>
+    <value>SonaShare - היסטוריה</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - היסטוריית תמונות</value>
+    <value>SonaShare - היסטוריית תמונות</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>קישור מקוצר</value>
@@ -576,7 +576,7 @@
     <value>שעה ביום</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - סטטיסטיקה</value>
+    <value>SonaShare - סטטיסטיקה</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>היום</value>

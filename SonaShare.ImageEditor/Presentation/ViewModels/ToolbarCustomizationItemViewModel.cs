@@ -53,7 +53,7 @@ public sealed class ToolbarCustomizationItemViewModel : ViewModelBase
         bool IsVisibleByDefault = true,
         bool IsHostItem = false);
 
-    // Secondary defaults are the ShareX 21 numpad tool keys.
+    // Secondary defaults are the SonaShare 21 numpad tool keys.
     private static readonly IReadOnlyList<ToolbarItemDefinition> ItemDefinitions = new[]
     {
         new ToolbarItemDefinition(FileItemId, null, Strings.ToolbarCustomizationItemViewModel_File, EditorIcons.FileMenu, "", true, false, false),

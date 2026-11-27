@@ -96,7 +96,7 @@ namespace SonaShare
         {
             string initialDirectory = Directory.Exists(ApplicationState.Settings.FileUploadDefaultDirectory)
                 ? ApplicationState.Settings.FileUploadDefaultDirectory : Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-            string[] files = FileDialogHelpers.OpenFiles("ShareX - " + Strings.UploadManager_UploadFile_File_upload,
+            string[] files = FileDialogHelpers.OpenFiles("SonaShare - " + Strings.UploadManager_UploadFile_File_upload,
                 multiselect: true, initialDirectory: initialDirectory);
             if (files.Length > 0)
             {
@@ -116,7 +116,7 @@ namespace SonaShare
             {
                 initialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
             }
-            string selectedPath = FileHelpers.BrowseFolder("ShareX - " + Strings.UploadManager_UploadFolder_Folder_upload, initialDirectory);
+            string selectedPath = FileHelpers.BrowseFolder("SonaShare - " + Strings.UploadManager_UploadFolder_Folder_upload, initialDirectory);
 
             if (!string.IsNullOrEmpty(selectedPath))
             {
@@ -222,7 +222,7 @@ namespace SonaShare
             {
                 DebugHelper.WriteException(e);
 
-                if (MessageBox.Show("\"" + e.Message + "\"\r\n\r\n" + Strings.WouldYouLikeToRetryClipboardUpload, "ShareX - " + Strings.ClipboardUpload,
+                if (MessageBox.Show("\"" + e.Message + "\"\r\n\r\n" + Strings.WouldYouLikeToRetryClipboardUpload, "SonaShare - " + Strings.ClipboardUpload,
                     MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == MessageBoxResult.Yes)
                 {
                     ClipboardUpload(taskSettings);

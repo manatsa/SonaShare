@@ -820,7 +820,7 @@
     <value>Paletler</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>ShareX Piksel düzenleyici sprite'ı</value>
+    <value>SonaShare Piksel düzenleyici sprite'ı</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>Karışım Modu</value>
@@ -1795,9 +1795,9 @@
     <value>Piksel Düzenleyici</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - Piksel düzenleyici</value>
+    <value>SonaShare - Piksel düzenleyici</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - Piksel düzenleyici</value>
+    <value>{0} - SonaShare - Piksel düzenleyici</value>
   </data>
 </root>

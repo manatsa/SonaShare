@@ -65,7 +65,7 @@
     <value>Kontrolují se aktualizace...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Copyright © 2007–2026 Tým ShareX</value>
+    <value>Copyright © 2007–2026 Tým SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Přispět</value>
@@ -77,7 +77,7 @@
     <value>Sestavení Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>Je dostupná novější verze ShareX</value>
+    <value>Je dostupná novější verze SonaShare</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>Zásady ochrany osobních údajů</value>
@@ -92,10 +92,10 @@
     <value>Tým</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX – O aplikaci</value>
+    <value>SonaShare – O aplikaci</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX je aktuální.</value>
+    <value>SonaShare je aktuální.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>Kontrola aktualizací se nezdařila.</value>
@@ -128,7 +128,7 @@
     <value>Oddělovač</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX – Upravit panel nástrojů akcí</value>
+    <value>SonaShare – Upravit panel nástrojů akcí</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Zavřít</value>
@@ -143,7 +143,7 @@
     <value>Zamknout polohu</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>Otevřít při spuštění ShareX</value>
+    <value>Otevřít při spuštění SonaShare</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>Vždy navrchu</value>
@@ -152,7 +152,7 @@
     <value>Přetažením přesunete; kliknutím pravým tlačítkem otevřete nabídku</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX – Panel nástrojů akcí</value>
+    <value>SonaShare – Panel nástrojů akcí</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>Po nahrání</value>
@@ -230,7 +230,7 @@
     <value>Zkontrolujte zachycený obsah a vyberte, co se má stát dál.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX – Po zachycení</value>
+    <value>SonaShare – Po zachycení</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>Formáty schránky</value>
@@ -272,13 +272,13 @@
     <value>Otevřít odkaz</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX – Po nahrání</value>
+    <value>SonaShare – Po nahrání</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Nahrávání dokončeno</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>Chcete obnovit nastavení ShareX?</value>
+    <value>Chcete obnovit nastavení SonaShare?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>Spouštění bylo zakázáno vaší organizací</value>
@@ -290,10 +290,10 @@
     <value>Spouštění bylo povoleno vaší organizací</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Spouštět ShareX při spuštění Windows</value>
+    <value>Spouštět SonaShare při spuštění Windows</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>Aby se nastavení projevilo, je nutné ShareX znovu otevřít ze služby Steam.</value>
+    <value>Aby se nastavení projevilo, je nutné SonaShare znovu otevřít ze služby Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>Barva zvýraznění</value>
@@ -395,7 +395,7 @@
     <value>Vybrat cestu ke složce snímků obrazovky</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>Vybrat cestu k osobní složce ShareX</value>
+    <value>Vybrat cestu k osobní složce SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Rozšíření pro Chrome</value>
@@ -494,7 +494,7 @@
     <value>Export a import</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>Exportovat zálohu ShareX</value>
+    <value>Exportovat zálohu SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>Exportuje se záloha...</value>
@@ -551,7 +551,7 @@
     <value>Importovat...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>Importovat zálohu ShareX</value>
+    <value>Importovat zálohu SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>Importuje se záloha...</value>
@@ -563,10 +563,10 @@
     <value>Nainstalovat vývojové sestavení...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>Nainstalovat rozšíření ShareX pro Chrome...</value>
+    <value>Nainstalovat rozšíření SonaShare pro Chrome...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>Nainstalovat doplněk ShareX pro Firefox...</value>
+    <value>Nainstalovat doplněk SonaShare pro Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>Integrace</value>
@@ -662,7 +662,7 @@
     <value>Restartovat nyní</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>Tuto změnu použijete restartováním ShareX.</value>
+    <value>Tuto změnu použijete restartováním SonaShare.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>Kliknutím pravým tlačítkem vložíte proměnnou.</value>
@@ -695,10 +695,10 @@
     <value>Nastavení bylo obnoveno.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>Záloha ShareX</value>
+    <value>Záloha SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>Osobní složka ShareX</value>
+    <value>Osobní složka SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>Zobrazit prohlížeč obsahu schránky</value>
@@ -707,10 +707,10 @@
     <value>Zobrazit sloupce</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Zobrazit tlačítko „Upravit v editoru obrázků ShareX“ v místní nabídce Průzkumníka Windows</value>
+    <value>Zobrazit tlačítko „Upravit v editoru obrázků SonaShare“ v místní nabídce Průzkumníka Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Zobrazit tlačítko „Upravit v editoru fotografií ShareX“ v místní nabídce Průzkumníka Windows</value>
+    <value>Zobrazit tlačítko „Upravit v editoru fotografií SonaShare“ v místní nabídce Průzkumníka Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Před odstraněním souborů požádat o potvrzení</value>
@@ -737,7 +737,7 @@
     <value>Zobrazit nedávné úlohy v nabídce oznamovací oblasti</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Zobrazit ShareX v nabídce „Odeslat“</value>
+    <value>Zobrazit SonaShare v nabídce „Odeslat“</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Zobrazit název</value>
@@ -746,7 +746,7 @@
     <value>Zobrazit ikonu v oznamovací oblasti</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Zobrazit tlačítko „Nahrát pomocí ShareX“ v místní nabídce Průzkumníka Windows</value>
+    <value>Zobrazit tlačítko „Nahrát pomocí SonaShare“ v místní nabídce Průzkumníka Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Limit souběžných nahrávání:</value>
@@ -860,16 +860,16 @@
     <value>Použít konfiguraci nahrávání specifickou pro počítač</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>Použít bílou ikonu ShareX</value>
+    <value>Použít bílou ikonu SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Uživatelské jméno:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>Když je ShareX otevřený, zobrazovat ve službě Steam stav „Ve hře“</value>
+    <value>Když je SonaShare otevřený, zobrazovat ve službě Steam stav „Ve hře“</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX – Nastavení aplikace</value>
+    <value>SonaShare – Nastavení aplikace</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>Zastavit</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX – Automatické zachytávání</value>
+    <value>SonaShare – Automatické zachytávání</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>Čekat na dokončení úloh</value>
@@ -944,7 +944,7 @@
     <value>Náhled není dostupný</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX – Před nahráním</value>
+    <value>SonaShare – Před nahráním</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Nahrát</value>
@@ -1034,13 +1034,13 @@
     <value>Zavřít</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX – Potvrzení</value>
+    <value>SonaShare – Potvrzení</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>Vytvořte vlastní nahrávání nebo importujte soubor .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Vlastní nahrávání ShareX</value>
+    <value>Vlastní nahrávání SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>Adresa URL pro odstranění</value>
@@ -1229,7 +1229,7 @@
     <value>Vstup textu nebo adresy URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>Test nahrávání textu ShareX</value>
+    <value>Test nahrávání textu SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Nahrávání textu</value>
@@ -1238,7 +1238,7 @@
     <value>Adresa URL miniatury</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX – Nastavení vlastního nahrávání</value>
+    <value>SonaShare – Nastavení vlastního nahrávání</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>Služba sdílení URL</value>
@@ -1298,7 +1298,7 @@
     <value>Cesta spuštění:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX – Protokol ladění</value>
+    <value>SonaShare – Protokol ladění</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>Nahrát</value>
@@ -1346,13 +1346,13 @@
     <value>Textový soubor</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - Diagnostika displejů</value>
+    <value>SonaShare - Diagnostika displejů</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>Přetáhněte sem</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX – Nahrání přetažením</value>
+    <value>SonaShare – Nahrání přetažením</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Chyba</value>
@@ -1364,7 +1364,7 @@
     <value>Chybí FFmpeg</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg dodávaný se ShareX podporuje pouze 64bitové operační systémy.</value>
+    <value>FFmpeg dodávaný se SonaShare podporuje pouze 64bitové operační systémy.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>Chyba FFmpeg</value>
@@ -1385,7 +1385,7 @@
     <value>Soubor s tímto názvem již existuje</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Vyberte nový název souboru nebo určete, jak má ShareX pokračovat.</value>
+    <value>Vyberte nový název souboru nebo určete, jak má SonaShare pokračovat.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Nový název souboru</value>
@@ -1394,7 +1394,7 @@
     <value>Přepsat</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX – Jak se má soubor uložit?</value>
+    <value>SonaShare – Jak se má soubor uložit?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>Použít nový název</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu otevřete ShareX.</value>
+Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu otevřete SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>klávesová zkratka</value>
@@ -1470,7 +1470,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Obnovit</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Všechny klávesové zkratky a jejich vlastní nastavení úloh budou nahrazeny výchozími hodnotami ShareX.</value>
+    <value>Všechny klávesové zkratky a jejich vlastní nastavení úloh budou nahrazeny výchozími hodnotami SonaShare.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>Obnovit klávesové zkratky?</value>
@@ -1485,7 +1485,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Tato úloha má vlastní nastavení</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX – Nastavení klávesových zkratek</value>
+    <value>SonaShare – Nastavení klávesových zkratek</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>Toto můžete kdykoli změnit v nastavení aplikace.</value>
@@ -1497,7 +1497,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Čisté obrysové ikony, které přebírají barvy motivu.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX má nové ikony. Vyberte si vzhled, který se vám líbí.</value>
+    <value>SonaShare má nové ikony. Vyberte si vzhled, který se vám líbí.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>Vyberte si ikony</value>
@@ -1506,13 +1506,13 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Obrázek nelze zapsat do cesty:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>Upravit v editoru obrázků ShareX</value>
+    <value>Upravit v editoru obrázků SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>Upravit v editoru fotografií ShareX</value>
+    <value>Upravit v editoru fotografií SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>Nahrát pomocí ShareX</value>
+    <value>Nahrát pomocí SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Zrušit</value>
@@ -1527,7 +1527,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Pokoušíte se nahrát velký soubor.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX – Nahrání velkého souboru</value>
+    <value>SonaShare – Nahrání velkého souboru</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>Protokol ladění může obsahovat citlivé údaje. Opravdu chcete pokračovat?</value>
@@ -1632,7 +1632,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Hotovo</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>Sledovat ShareX...</value>
+    <value>Sledovat SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>Celá obrazovka</value>
@@ -1782,7 +1782,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Zobrazit protokol ladění...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>Zobrazit ShareX</value>
+    <value>Zobrazit SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Statistiky...</value>
@@ -1926,7 +1926,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Cesta k souboru</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>Soubory přetažené sem budou nahrány pomocí ShareX.</value>
+    <value>Soubory přetažené sem budou nahrány pomocí SonaShare.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Složka</value>
@@ -2019,7 +2019,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Sdílet vybranou adresu URL</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>Klávesové zkratky ShareX</value>
+    <value>Klávesové zkratky SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Zkrátit vybranou adresu URL</value>
@@ -2049,7 +2049,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Text</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>Text přetažený sem bude nahrán pomocí ShareX.</value>
+    <value>Text přetažený sem bude nahrán pomocí SonaShare.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>Soubor miniatury</value>
@@ -2091,7 +2091,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
     <value>Opravdu chcete nahrát {0} souborů?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX – Nahrát soubory</value>
+    <value>SonaShare – Nahrát soubory</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Nahrát</value>
@@ -2104,7 +2104,7 @@ Vyberte jinou klávesovou zkratku nebo ukončete konfliktní aplikaci a znovu ot
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>K souboru „{0}“ nelze přistupovat.
-Chcete-li změnit cestu k osobní složce, spusťte ShareX jako správce.</value>
+Chcete-li změnit cestu k osobní složce, spusťte SonaShare jako správce.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Přidat...</value>
@@ -2173,7 +2173,7 @@ Chcete-li změnit cestu k osobní složce, spusťte ShareX jako správce.</value
     <value>Úloha bez akcí po zachycení se v nabídce Rychlá úloha zobrazí jako oddělovač.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX – Editor nabídky rychlých úloh</value>
+    <value>SonaShare – Editor nabídky rychlých úloh</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>Zrušit</value>
@@ -2260,7 +2260,7 @@ Chcete-li změnit cestu k osobní složce, spusťte ShareX jako správce.</value
     <value>Prodleva snímku obrazovky: {0} s</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX – Chyba</value>
+    <value>SonaShare – Chyba</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>Chyba při exportu zálohy:
@@ -2271,15 +2271,15 @@ Chcete-li změnit cestu k osobní složce, spusťte ShareX jako správce.</value
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX nelze zavřít, když probíhá nahrávání obrazovky.
+    <value>SonaShare nelze zavřít, když probíhá nahrávání obrazovky.
 
 Chcete aktivní nahrávání obrazovky přerušit?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX je minimalizován do oznamovací oblasti.</value>
+    <value>SonaShare je minimalizován do oznamovací oblasti.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX je aktuální!</value>
+    <value>SonaShare je aktuální!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>Zrušit</value>
@@ -2291,7 +2291,7 @@ Chcete aktivní nahrávání obrazovky přerušit?</value>
     <value>Zkrátit</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX – Zkrátit adresu URL</value>
+    <value>SonaShare – Zkrátit adresu URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>Adresa URL</value>
@@ -2309,19 +2309,19 @@ Chcete aktivní nahrávání obrazovky přerušit?</value>
     <value>Prostorný</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>Děkujeme, že jste si stáhli ShareX</value>
+    <value>Děkujeme, že jste si stáhli SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>Použít nastavení systému</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>Vítejte v ShareX</value>
+    <value>Vítejte v SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>Chcete přidat vlastní nahrávání „{0}“?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX – Potvrzení vlastního nahrávání</value>
+    <value>SonaShare – Potvrzení vlastního nahrávání</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>Soubor neexistuje:
@@ -3096,10 +3096,10 @@ Chcete aktivní nahrávání obrazovky přerušit?</value>
     <value>Odsazení stínu:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX – Nastavení úloh</value>
+    <value>SonaShare – Nastavení úloh</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX – Nastavení úlohy {0}</value>
+    <value>SonaShare – Nastavení úlohy {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>Zobrazit středový nitkový kříž</value>
@@ -3336,7 +3336,7 @@ Chcete aktivní nahrávání obrazovky přerušit?</value>
     <value>Adresa URL ke stažení a nahrání</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX – Nahrání adresy URL</value>
+    <value>SonaShare – Nahrání adresy URL</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>Adresa URL</value>
@@ -3414,7 +3414,7 @@ Později je můžete zakázat v nabídce „Úlohy po zachycení“.</value>
     <value>Chcete nahrání schránky zkusit znovu?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Antivirový software nebo funkce Řízený přístup ke složkám ve Windows mohou blokovat ShareX.</value>
+    <value>Antivirový software nebo funkce Řízený přístup ke složkám ve Windows mohou blokovat SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Správce systému zakázal funkci nahrávání.</value>

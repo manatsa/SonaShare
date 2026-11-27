@@ -30,7 +30,7 @@ namespace SonaShare.HelpersLib
 {
     public static class SonaShareResources
     {
-        public static string Name { get; set; } = "ShareX";
+        public static string Name { get; set; } = "SonaShare";
 
         public static string UserAgent
         {

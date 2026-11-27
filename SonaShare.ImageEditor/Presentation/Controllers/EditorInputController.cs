@@ -59,7 +59,7 @@ public class EditorInputController
     private bool _isCreatingEffect;
     private bool _isMovingShapeDuringCreation;
     private bool _wasCtrlHeldDuringDraw;
-    // True while Shift draws a straight segment in a freehand stroke, as in ShareX 21.
+    // True while Shift draws a straight segment in a freehand stroke, as in SonaShare 21.
     private bool _isFreehandStraightLine;
 
     private static bool UsesCrosshairInteractionCapture(EditorTool tool)
@@ -1042,7 +1042,7 @@ public class EditorInputController
 
     /// <summary>
     /// Adds a pointer position to a freehand stroke. While Shift is held the stroke stops following the
-    /// pointer and draws one straight segment from its last point to the pointer instead, as in ShareX 21.
+    /// pointer and draws one straight segment from its last point to the pointer instead, as in SonaShare 21.
     /// </summary>
     internal void AddFreehandPoint(FreehandAnnotation freehand, SKPoint point, bool straightLine)
     {

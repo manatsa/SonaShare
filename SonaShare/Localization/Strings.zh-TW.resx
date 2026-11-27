@@ -65,7 +65,7 @@
     <value>正在檢查更新...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>著作權 © 2007–2026 ShareX 團隊</value>
+    <value>著作權 © 2007–2026 SonaShare 團隊</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>捐贈</value>
@@ -77,7 +77,7 @@
     <value>Microsoft Store 版本</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>有較新版本的 ShareX 可用</value>
+    <value>有較新版本的 SonaShare 可用</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>隱私權政策</value>
@@ -92,10 +92,10 @@
     <value>團隊</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - 關於</value>
+    <value>SonaShare - 關於</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX 已是最新版本。</value>
+    <value>SonaShare 已是最新版本。</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>檢查更新失敗。</value>
@@ -128,7 +128,7 @@
     <value>分隔線</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - 編輯動作工具列</value>
+    <value>SonaShare - 編輯動作工具列</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>關閉</value>
@@ -143,7 +143,7 @@
     <value>鎖定位置</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>ShareX 啟動時開啟</value>
+    <value>SonaShare 啟動時開啟</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>保持最上層</value>
@@ -152,7 +152,7 @@
     <value>拖曳可移動；按一下滑鼠右鍵可開啟功能表</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - 動作工具列</value>
+    <value>SonaShare - 動作工具列</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>上傳後</value>
@@ -230,7 +230,7 @@
     <value>檢查擷取的內容並選擇後續動作。</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - 擷取後</value>
+    <value>SonaShare - 擷取後</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>剪貼簿格式</value>
@@ -272,13 +272,13 @@
     <value>開啟連結</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - 上傳後</value>
+    <value>SonaShare - 上傳後</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>上傳完成</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>是否要重設 ShareX 設定？</value>
+    <value>是否要重設 SonaShare 設定？</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>開機啟動已被你的組織停用</value>
@@ -290,10 +290,10 @@
     <value>開機啟動已被你的組織啟用</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Windows 開機時執行 ShareX</value>
+    <value>Windows 開機時執行 SonaShare</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>需從 Steam 重新開啟 ShareX，設定才會生效。</value>
+    <value>需從 Steam 重新開啟 SonaShare，設定才會生效。</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>強調色</value>
@@ -395,7 +395,7 @@
     <value>選擇螢幕擷取畫面資料夾路徑</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>選擇 ShareX 個人資料夾路徑</value>
+    <value>選擇 SonaShare 個人資料夾路徑</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Chrome 擴充功能</value>
@@ -494,7 +494,7 @@
     <value>匯出與匯入</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>匯出 ShareX 備份</value>
+    <value>匯出 SonaShare 備份</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>正在匯出備份...</value>
@@ -551,7 +551,7 @@
     <value>匯入...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>匯入 ShareX 備份</value>
+    <value>匯入 SonaShare 備份</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>正在匯入備份...</value>
@@ -563,10 +563,10 @@
     <value>安裝開發版...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>安裝 ShareX Chrome 擴充功能...</value>
+    <value>安裝 SonaShare Chrome 擴充功能...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>安裝 ShareX Firefox 附加元件...</value>
+    <value>安裝 SonaShare Firefox 附加元件...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>整合</value>
@@ -662,7 +662,7 @@
     <value>立即重新啟動</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>重新啟動 ShareX 以套用此變更。</value>
+    <value>重新啟動 SonaShare 以套用此變更。</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>按一下滑鼠右鍵以插入變數。</value>
@@ -695,10 +695,10 @@
     <value>設定已重設。</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>ShareX 備份</value>
+    <value>SonaShare 備份</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>ShareX 個人資料夾</value>
+    <value>SonaShare 個人資料夾</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>顯示剪貼簿內容檢視器</value>
@@ -707,10 +707,10 @@
     <value>顯示列</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>在檔案總管的右鍵選單中顯示「使用 ShareX 圖片編輯器編輯」按鈕</value>
+    <value>在檔案總管的右鍵選單中顯示「使用 SonaShare 圖片編輯器編輯」按鈕</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>在檔案總管的右鍵選單中顯示「使用 ShareX 相片編輯器編輯」按鈕</value>
+    <value>在檔案總管的右鍵選單中顯示「使用 SonaShare 相片編輯器編輯」按鈕</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>刪除檔案前要求確認</value>
@@ -737,7 +737,7 @@
     <value>在系統匣選單顯示最近的排程</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>在「傳送到」選單中顯示 ShareX</value>
+    <value>在「傳送到」選單中顯示 SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>顯示標題</value>
@@ -746,7 +746,7 @@
     <value>顯示系統匣圖示</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>在檔案總管的右鍵選單中顯示「使用 ShareX 上傳」按鈕</value>
+    <value>在檔案總管的右鍵選單中顯示「使用 SonaShare 上傳」按鈕</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>同時上傳限制：</value>
@@ -860,16 +860,16 @@
     <value>使用此電腦專用的上傳器設定</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>使用白色 ShareX 圖示</value>
+    <value>使用白色 SonaShare 圖示</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>使用者名稱：</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>當 ShareX 開啟時，在 Steam 狀態顯示 ShareX</value>
+    <value>當 SonaShare 開啟時，在 Steam 狀態顯示 SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - 應用程式設定</value>
+    <value>SonaShare - 應用程式設定</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>停止</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - 自動擷取</value>
+    <value>SonaShare - 自動擷取</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>等待工作完成</value>
@@ -944,7 +944,7 @@
     <value>沒有可用的預覽</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - 上傳前</value>
+    <value>SonaShare - 上傳前</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>上傳</value>
@@ -1034,13 +1034,13 @@
     <value>關閉</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - 確認</value>
+    <value>SonaShare - 確認</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>建立自訂上傳器或匯入 .sxcu 檔案。</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>ShareX 自訂上傳器</value>
+    <value>SonaShare 自訂上傳器</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>刪除 URL</value>
@@ -1229,7 +1229,7 @@
     <value>文字或 URL 輸入</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>ShareX 文字上傳測試</value>
+    <value>SonaShare 文字上傳測試</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>文字上傳器</value>
@@ -1238,7 +1238,7 @@
     <value>縮圖 URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - 自訂上傳器設定</value>
+    <value>SonaShare - 自訂上傳器設定</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>URL 分享服務</value>
@@ -1298,7 +1298,7 @@
     <value>啟動路徑：</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - 偵錯記錄</value>
+    <value>SonaShare - 偵錯記錄</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>上傳</value>
@@ -1346,13 +1346,13 @@
     <value>文字檔</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - 顯示器診斷</value>
+    <value>SonaShare - 顯示器診斷</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>拖放到此處</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - 拖放上傳</value>
+    <value>SonaShare - 拖放上傳</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>錯誤</value>
@@ -1364,7 +1364,7 @@
     <value>未找到 FFmpeg</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>ShareX 包含的 FFmpeg 僅支援 64 位元的作業系統。</value>
+    <value>SonaShare 包含的 FFmpeg 僅支援 64 位元的作業系統。</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>FFmpeg 錯誤</value>
@@ -1385,7 +1385,7 @@
     <value>已存在同名檔案</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>請選擇新的檔案名稱，或選擇 ShareX 的後續處理方式。</value>
+    <value>請選擇新的檔案名稱，或選擇 SonaShare 的後續處理方式。</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>新檔案名稱</value>
@@ -1394,7 +1394,7 @@
     <value>覆寫</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - 如何儲存檔案？</value>
+    <value>SonaShare - 如何儲存檔案？</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>使用新名稱</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-請選擇其他快捷鍵，或退出衝突的應用程式並重啟 ShareX。</value>
+請選擇其他快捷鍵，或退出衝突的應用程式並重啟 SonaShare。</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>快捷鍵</value>
@@ -1470,7 +1470,7 @@
     <value>重設</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>所有快速鍵及其自訂工作設定都將取代為 ShareX 預設值。</value>
+    <value>所有快速鍵及其自訂工作設定都將取代為 SonaShare 預設值。</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>重設快速鍵？</value>
@@ -1485,7 +1485,7 @@
     <value>此工作使用了自訂設定</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - 快速鍵設定</value>
+    <value>SonaShare - 快速鍵設定</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>你可以隨時在應用程式設定中變更此項。</value>
@@ -1497,7 +1497,7 @@
     <value>簡潔的線條圖示，隨主題色彩變化。</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX 有了新圖示。請選擇你喜歡的樣式。</value>
+    <value>SonaShare 有了新圖示。請選擇你喜歡的樣式。</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>選擇圖示</value>
@@ -1506,13 +1506,13 @@
     <value>無法寫入圖片至路徑：</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>使用 ShareX 圖片編輯器編輯</value>
+    <value>使用 SonaShare 圖片編輯器編輯</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>使用 ShareX 相片編輯器編輯</value>
+    <value>使用 SonaShare 相片編輯器編輯</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>使用 ShareX 上傳</value>
+    <value>使用 SonaShare 上傳</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>取消</value>
@@ -1527,7 +1527,7 @@
     <value>您正嘗試上傳大型檔案。</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - 上傳大型檔案</value>
+    <value>SonaShare - 上傳大型檔案</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>偵錯日誌可能包含敏感資訊。確定要繼續嗎？</value>
@@ -1632,7 +1632,7 @@
     <value>完成</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>追蹤 ShareX...</value>
+    <value>追蹤 SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>全螢幕</value>
@@ -1782,7 +1782,7 @@
     <value>顯示偵錯記錄...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>顯示 ShareX</value>
+    <value>顯示 SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>統計...</value>
@@ -1926,7 +1926,7 @@
     <value>檔案路徑</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>拖放到此處的檔案將由 ShareX 上傳。</value>
+    <value>拖放到此處的檔案將由 SonaShare 上傳。</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>資料夾</value>
@@ -2019,7 +2019,7 @@
     <value>分享選取的 URL</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>ShareX 快速鍵</value>
+    <value>SonaShare 快速鍵</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>縮短選取的 URL</value>
@@ -2049,7 +2049,7 @@
     <value>文字</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>拖放到此處的文字將由 ShareX 上傳。</value>
+    <value>拖放到此處的文字將由 SonaShare 上傳。</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>縮圖檔案</value>
@@ -2091,7 +2091,7 @@
     <value>確定要上傳 {0} 個檔案嗎？</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - 上傳檔案</value>
+    <value>SonaShare - 上傳檔案</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>上傳</value>
@@ -2104,7 +2104,7 @@
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>無法存取「{0}」檔案。
-請以管理員身分執行 ShareX 以更改個人資料夾路徑。</value>
+請以管理員身分執行 SonaShare 以更改個人資料夾路徑。</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>新增...</value>
@@ -2173,7 +2173,7 @@
     <value>沒有擷取後動作的工作會在快速工作功能表中顯示為分隔線。</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - 快速工作功能表編輯器</value>
+    <value>SonaShare - 快速工作功能表編輯器</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>取消</value>
@@ -2260,7 +2260,7 @@
     <value>截圖倒數計時：{0} 秒</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - 錯誤</value>
+    <value>SonaShare - 錯誤</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>匯出備份時發生錯誤：
@@ -2271,15 +2271,15 @@
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>錄製螢幕時無法關閉 ShareX。
+    <value>錄製螢幕時無法關閉 SonaShare。
 
 是否要取消目前的螢幕錄製？</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX 已最小化到系統匣。</value>
+    <value>SonaShare 已最小化到系統匣。</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX 已為最新版！</value>
+    <value>SonaShare 已為最新版！</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>取消</value>
@@ -2291,7 +2291,7 @@
     <value>縮短</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - 縮短 URL</value>
+    <value>SonaShare - 縮短 URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@
     <value>寬鬆</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>感謝下載 ShareX</value>
+    <value>感謝下載 SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>使用系統設定</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>歡迎使用 ShareX</value>
+    <value>歡迎使用 SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>要新增自訂上傳器「{0}」嗎？</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - 自訂上傳器確認</value>
+    <value>SonaShare - 自訂上傳器確認</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>檔案不存在：
@@ -3096,10 +3096,10 @@
     <value>陰影位移：</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - 工作設定</value>
+    <value>SonaShare - 工作設定</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - {0} 的工作設定</value>
+    <value>SonaShare - {0} 的工作設定</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>顯示中央十字線</value>
@@ -3336,7 +3336,7 @@
     <value>要下載並上傳的 URL</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - URL 上傳</value>
+    <value>SonaShare - URL 上傳</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@
     <value>是否要重試剪貼簿上傳？</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>你的防毒軟體或 Windows 的受控資料夾存取權功能可能阻擋了 ShareX。</value>
+    <value>你的防毒軟體或 Windows 的受控資料夾存取權功能可能阻擋了 SonaShare。</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>你的系統管理員已停用上傳功能。</value>

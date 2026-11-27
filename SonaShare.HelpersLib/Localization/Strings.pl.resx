@@ -365,7 +365,7 @@
     <value>Kolory standardowe</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Selektor kolorów</value>
+    <value>SonaShare - Selektor kolorów</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Żółty %</value>
@@ -431,7 +431,7 @@
     <value>Instaluj</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Pobieraj aktualizacje ShareX i inne wymagane pliki.</value>
+    <value>Pobieraj aktualizacje SonaShare i inne wymagane pliki.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Pobierz</value>
@@ -443,12 +443,12 @@
     <value>Nieprawidłowy podpis cyfrowy</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>System Windows nie mógł zweryfikować prawidłowego podpisu cyfrowego pobranego instalatora. Plik mógł zostać zmodyfikowany lub może nie być oficjalnym instalatorem ShareX.
+    <value>System Windows nie mógł zweryfikować prawidłowego podpisu cyfrowego pobranego instalatora. Plik mógł zostać zmodyfikowany lub może nie być oficjalnym instalatorem SonaShare.
 
 Czy mimo to chcesz go uruchomić?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Pobieranie plików</value>
+    <value>SonaShare - Pobieranie plików</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Rozmiar absolutny</value>
@@ -505,7 +505,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Wyślij raport o błędzie</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Błąd</value>
+    <value>SonaShare - Błąd</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Wystąpił nieoczekiwany błąd.</value>
@@ -670,7 +670,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Przeciągnij i upuść przesyłanie</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Zamknij ShareX</value>
+    <value>Zamknij SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Prześlij plik</value>
@@ -898,7 +898,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Otwórz obraz</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Przeglądarka obrazów</value>
+    <value>SonaShare - Przeglądarka obrazów</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Duży kwadrat</value>
@@ -922,7 +922,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Wejście</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Anuluj</value>
@@ -949,7 +949,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Wyjście</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Wykryj automatycznie</value>
@@ -1042,7 +1042,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Podgląd...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Opcje drukowania</value>
+    <value>SonaShare - Opcje drukowania</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 dzień</value>
@@ -1390,7 +1390,7 @@ Czy mimo to chcesz go uruchomić?</value>
     <value>Dostępna jest aktualizacja</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Dostępna jest aktualizacja ShareX</value>
+    <value>Dostępna jest aktualizacja SonaShare</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Wyświetl dziennik zmian</value>

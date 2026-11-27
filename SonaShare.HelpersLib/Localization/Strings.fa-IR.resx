@@ -365,7 +365,7 @@
     <value>رنگ‌های استاندارد</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - انتخابگر رنگ</value>
+    <value>SonaShare - انتخابگر رنگ</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>زرد %</value>
@@ -431,7 +431,7 @@
     <value>نصب</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>به‌روزرسانی‌های ShareX و سایر فایل‌های لازم را بارگیری کنید.</value>
+    <value>به‌روزرسانی‌های SonaShare و سایر فایل‌های لازم را بارگیری کنید.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>بارگیری</value>
@@ -443,12 +443,12 @@
     <value>امضای دیجیتال نامعتبر</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows نتوانست یک امضای دیجیتال معتبر را برای نصب‌کننده دانلودشده تأیید کند. ممکن است فایل تغییر کرده باشد یا نصب‌کننده رسمی ShareX نباشد.
+    <value>Windows نتوانست یک امضای دیجیتال معتبر را برای نصب‌کننده دانلودشده تأیید کند. ممکن است فایل تغییر کرده باشد یا نصب‌کننده رسمی SonaShare نباشد.
 
 آیا همچنان می‌خواهید آن را اجرا کنید؟</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - بارگیری فایل</value>
+    <value>SonaShare - بارگیری فایل</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>اندازه مطلق</value>
@@ -505,7 +505,7 @@
     <value>ارسال گزارش خطا</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - خطا</value>
+    <value>SonaShare - خطا</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>خطای غیرمنتظره‌ای رخ داد.</value>
@@ -898,7 +898,7 @@
     <value>باز کردن تصویر</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - نمایشگر تصویر</value>
+    <value>SonaShare - نمایشگر تصویر</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>مربع بزرگ</value>
@@ -922,7 +922,7 @@
     <value>ورودی</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>انصراف</value>
@@ -949,7 +949,7 @@
     <value>خروجی</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>تشخیص خودکار</value>
@@ -1042,7 +1042,7 @@
     <value>پیش‌نمایش...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - گزینه‌های چاپ</value>
+    <value>SonaShare - گزینه‌های چاپ</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>۱ روز</value>
@@ -1390,7 +1390,7 @@
     <value>یک به‌روزرسانی در دسترس است</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>یک به‌روزرسانی ShareX در دسترس است</value>
+    <value>یک به‌روزرسانی SonaShare در دسترس است</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>مشاهده فهرست تغییرات</value>

@@ -71,8 +71,8 @@ namespace SonaShare.UploadersLib.FileUploaders
             string timestamp = DateTimeOffset.UtcNow.ToString("O");
             Dictionary<string, string> arguments = new Dictionary<string, string>
             {
-                ["deviceAssetId"] = $"ShareX-{Guid.NewGuid():N}",
-                ["deviceId"] = "ShareX",
+                ["deviceAssetId"] = $"SonaShare-{Guid.NewGuid():N}",
+                ["deviceId"] = "SonaShare",
                 ["fileCreatedAt"] = timestamp,
                 ["fileModifiedAt"] = timestamp,
                 ["isFavorite"] = "false",

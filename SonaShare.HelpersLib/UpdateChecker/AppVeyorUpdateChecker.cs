@@ -39,8 +39,8 @@ namespace SonaShare.HelpersLib
             {
                 AppVeyor appveyor = new AppVeyor()
                 {
-                    AccountName = "ShareX",
-                    ProjectSlug = "sharex"
+                    AccountName = "SonaShare",
+                    ProjectSlug = "sonashare"
                 };
 
                 AppVeyorProject project = await appveyor.GetProjectByBranch(Branch);

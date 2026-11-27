@@ -1306,7 +1306,7 @@ Het klembord bevat geen afbeelding.</value>
     <value>Grootte: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Afbeeldingseditor</value>
+    <value>SonaShare - Afbeeldingseditor</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Achtergrond:</value>

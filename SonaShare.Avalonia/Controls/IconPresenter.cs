@@ -33,7 +33,7 @@ using SonaShare.Icons;
 namespace SonaShare.AvaloniaUI.Controls;
 
 /// <summary>
-/// Shows a ShareX icon, a key of one of the icon sets such as <see cref="AppIcons"/>, in the Foreground as a square
+/// Shows a SonaShare icon, a key of one of the icon sets such as <see cref="AppIcons"/>, in the Foreground as a square
 /// of FontSize, so it lines up with the text around it.
 /// </summary>
 public class IconPresenter : Control

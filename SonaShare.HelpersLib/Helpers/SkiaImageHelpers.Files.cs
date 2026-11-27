@@ -73,7 +73,7 @@ public static partial class SkiaImageHelpers
         return false;
     }
 
-    // Every format ShareX can save images in, in the same order as SaveImageFilter.
+    // Every format SonaShare can save images in, in the same order as SaveImageFilter.
     private static readonly EImageFormat[] SaveImageFormats = [EImageFormat.PNG, EImageFormat.JPEG, EImageFormat.WEBP, EImageFormat.GIF, EImageFormat.BMP];
 
     public const string SaveImageFilter = "PNG (*.png)|*.png|JPEG (*.jpg, *.jpeg, *.jpe, *.jfif)|*.jpg;*.jpeg;*.jpe;*.jfif|" +

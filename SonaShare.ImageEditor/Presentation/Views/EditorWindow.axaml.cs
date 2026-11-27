@@ -342,8 +342,8 @@ namespace SonaShare.ImageEditor.Presentation.Views
         private static string GetWindowTitle(string? dimensions)
         {
             return string.IsNullOrEmpty(dimensions)
-                ? "ShareX - Image Editor"
-                : $"ShareX - Image Editor - {dimensions}";
+                ? "SonaShare - Image Editor"
+                : $"SonaShare - Image Editor - {dimensions}";
         }
 
         private static string GetVersionString()

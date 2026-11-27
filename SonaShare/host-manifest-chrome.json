@@ -1,6 +1,6 @@
 ﻿{
   "name": "com.sonashare.sonashare",
-  "description": "ShareX",
+  "description": "SonaShare",
   "path": "SonaShare_NativeMessagingHost.exe",
   "type": "stdio",
   "allowed_origins": [

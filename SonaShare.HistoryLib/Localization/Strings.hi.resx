@@ -325,10 +325,10 @@
     <value>सेटिंग</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - इतिहास</value>
+    <value>SonaShare - इतिहास</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - छवि इतिहास</value>
+    <value>SonaShare - छवि इतिहास</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>संक्षिप्त URL</value>
@@ -576,7 +576,7 @@
     <value>दिन का समय</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - आँकड़े</value>
+    <value>SonaShare - आँकड़े</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>आज</value>

@@ -41,8 +41,8 @@ using DrawingRectangle = System.Drawing.Rectangle;
 namespace SonaShare.Tools.Controls;
 
 /// <summary>
-/// The ShareX 21 ruler (a freely drawn, adjustable rectangle over a frozen screenshot) drawn with the
-/// ShareX 22 region capture visuals. All coordinates are physical pixels relative to the screenshot, so a
+/// The SonaShare 21 ruler (a freely drawn, adjustable rectangle over a frozen screenshot) drawn with the
+/// SonaShare 22 region capture visuals. All coordinates are physical pixels relative to the screenshot, so a
 /// 1 px line is exactly one screen pixel. Cards, handles and the magnifier are sized in DIPs through
 /// <see cref="HudScale"/>, like the region capture HUD.
 /// </summary>

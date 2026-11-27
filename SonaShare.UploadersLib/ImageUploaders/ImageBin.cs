@@ -35,8 +35,8 @@ namespace SonaShare.UploadersLib.ImageUploaders
         {
             Dictionary<string, string> arguments = new Dictionary<string, string>();
             arguments.Add("t", "file");
-            arguments.Add("name", "ShareX");
-            arguments.Add("tags", "ShareX");
+            arguments.Add("name", "SonaShare");
+            arguments.Add("tags", "SonaShare");
             arguments.Add("description", "test");
             arguments.Add("adult", "t");
             arguments.Add("sfile", "Upload");

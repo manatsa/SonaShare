@@ -125,7 +125,7 @@
     <value>Salvează</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - Opțiuni de analiză a imaginii</value>
+    <value>SonaShare - Opțiuni de analiză a imaginii</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Testează conexiunea</value>
@@ -212,7 +212,7 @@
     <value>Selectează regiunea...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - Analiză imagine</value>
+    <value>SonaShare - Analiză imagine</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>Crearea GIF-ului a eșuat: {0}</value>
@@ -335,7 +335,7 @@
     <value>Cronologia GIF-ului și selecția de decupare</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Instrument de decupare GIF animat</value>
+    <value>SonaShare - Instrument de decupare GIF animat</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Acest GIF conține un bloc grafic de text simplu pe care instrumentul de decupare fără pierderi nu îl poate copia în siguranță.</value>
@@ -396,7 +396,7 @@ Calea fișierului: {0}</value>
     <value>Selectați o imagine pentru previzualizare aici.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - Eliminare fundal</value>
+    <value>SonaShare - Eliminare fundal</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Nu se poate comuta fereastra selectată. {0}</value>
@@ -423,7 +423,7 @@ Calea fișierului: {0}</value>
     <value>Selectează fereastra</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - Fereastră fără margini</value>
+    <value>SonaShare - Fereastră fără margini</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Comutați din nou pentru a restabili marginea și dimensiunea inițială a ferestrei.</value>
@@ -450,7 +450,7 @@ Calea fișierului: {0}</value>
     <value>Lățime: {0} px | Înălțime: {1} px | Arie: {2} px | Perimetru: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - Riglă</value>
+    <value>SonaShare - Riglă</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Conținut clipboard</value>
@@ -501,7 +501,7 @@ Calea fișierului: {0}</value>
     <value>Reîmprospătează</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - Vizualizator clipboard</value>
+    <value>SonaShare - Vizualizator clipboard</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>Index pentru {0}</value>
@@ -588,7 +588,7 @@ Calea fișierului: {0}</value>
     <value>Selectați dosarul de indexat</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - Indexator de directoare</value>
+    <value>SonaShare - Indexator de directoare</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Afișează dimensiunile</value>
@@ -711,7 +711,7 @@ Calea fișierului: {0}</value>
     <value>Al doilea fișier</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - Verificator hash</value>
+    <value>SonaShare - Verificator hash</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Oprește</value>
@@ -801,7 +801,7 @@ Calea fișierului: {0}</value>
     <value>Salvează pictograma ca</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - Convertor de pictograme</value>
+    <value>SonaShare - Convertor de pictograme</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Dimensiuni</value>
@@ -879,7 +879,7 @@ Calea fișierului: {0}</value>
     <value>Orientare</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - Combinator de imagini</value>
+    <value>SonaShare - Combinator de imagini</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Spațiere</value>
@@ -930,7 +930,7 @@ Calea fișierului: {0}</value>
     <value>Selectați Imaginea 1 și Imaginea 2 pentru a afișa previzualizarea comparației.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - Comparator de imagini</value>
+    <value>SonaShare - Comparator de imagini</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Glisor</value>
@@ -1056,7 +1056,7 @@ Calea fișierului: {0}</value>
     <value>Rânduri</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - Separator de imagini</value>
+    <value>SonaShare - Separator de imagini</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Împarte imaginea</value>
@@ -1113,7 +1113,7 @@ Calea fișierului: {0}</value>
     <value>Ieșire</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Generator de miniaturi</value>
+    <value>SonaShare - Generator de miniaturi</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Dimensiunea miniaturii</value>
@@ -1170,7 +1170,7 @@ Calea fișierului: {0}</value>
     <value>{0:n0} dosar</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Generat de ShareX Directory Indexer la {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Cea mai recentă versiune poate fi descărcată de la: {1}</value>
+    <value>Generat de SonaShare Directory Indexer la {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Cea mai recentă versiune poate fi descărcată de la: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Faceți clic pe un control pentru a-l inspecta  |  Esc pentru anulare</value>
@@ -1251,7 +1251,7 @@ Calea fișierului: {0}</value>
     <value>Selectează fereastra</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - Inspectare fereastră</value>
+    <value>SonaShare - Inspectare fereastră</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Informații despre fereastră</value>
@@ -1355,10 +1355,10 @@ Calea fișierului: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - Metadate</value>
+    <value>SonaShare - Metadate</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - Metadate - {0}</value>
+    <value>SonaShare - Metadate - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Anulare</value>
@@ -1439,7 +1439,7 @@ Calea fișierului: {0}</value>
     <value>Roșu</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - Test monitor</value>
+    <value>SonaShare - Test monitor</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Viteză</value>
@@ -1451,7 +1451,7 @@ Calea fișierului: {0}</value>
     <value>Utilizați o culoare transparentă pentru a dezactiva evidențierea persistentă.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Activați automat când pornește ShareX</value>
+    <value>Activați automat când pornește SonaShare</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Cerc evidențiere</value>
@@ -1616,7 +1616,7 @@ Calea fișierului: {0}</value>
     <value>Interval</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Monitor de rețea</value>
+    <value>SonaShare - Monitor de rețea</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Pornește</value>
@@ -1703,7 +1703,7 @@ Calea fișierului: {0}</value>
     <value>Separă paragrafele</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - Recunoaștere optică a caracterelor</value>
+    <value>SonaShare - Recunoaștere optică a caracterelor</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>O singură linie</value>
@@ -1805,7 +1805,7 @@ Calea fișierului: {0}</value>
     <value>Decalaj față de marginea ecranului</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - Opțiuni fixare pe ecran</value>
+    <value>SonaShare - Opțiuni fixare pe ecran</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Dimensiune și opacitate</value>
@@ -1841,7 +1841,7 @@ Calea fișierului: {0}</value>
     <value>Selectează regiunea...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - Fixare pe ecran</value>
+    <value>SonaShare - Fixare pe ecran</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Închide</value>
@@ -1928,7 +1928,7 @@ Calea fișierului: {0}</value>
     <value>Selectați imaginea care conține un cod QR</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - Cod QR</value>
+    <value>SonaShare - Cod QR</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Încarcă</value>
@@ -2048,7 +2048,7 @@ Calea fișierului: {0}</value>
     <value>Toleranță: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - Măsurare</value>
+    <value>SonaShare - Măsurare</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Alegeți un videoclip pentru a începe.</value>
@@ -2141,7 +2141,7 @@ Calea fișierului: {0}</value>
     <value>Rezultat</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - Convertor video</value>
+    <value>SonaShare - Convertor video</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Fișier mai mic</value>
@@ -2186,7 +2186,7 @@ Calea fișierului: {0}</value>
     <value>Poziția redării</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Player video</value>
+    <value>SonaShare - Player video</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Activează sunetul</value>
@@ -2270,7 +2270,7 @@ Calea fișierului: {0}</value>
     <value>Selectează videoclipul</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Generator de miniaturi video</value>
+    <value>SonaShare - Generator de miniaturi video</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Afișează marcajele temporale</value>
@@ -2372,7 +2372,7 @@ Calea fișierului: {0}</value>
     <value>Cronologia videoclipului și selecția decupării</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Decupare video</value>
+    <value>SonaShare - Decupare video</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Mod de decupare:</value>

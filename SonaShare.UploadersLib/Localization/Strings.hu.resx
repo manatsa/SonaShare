@@ -206,7 +206,7 @@
     <value>Nem támogatott kérésformátum: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX – Célhelybeállítások</value>
+    <value>SonaShare – Célhelybeállítások</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API-kulcs:</value>
@@ -863,7 +863,7 @@
     <value>Küldés</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX – E-mail küldése</value>
+    <value>SonaShare – E-mail küldése</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Tárgy</value>
@@ -1079,7 +1079,7 @@
     <value>Mégse</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX – Engedélyezés</value>
+    <value>SonaShare – Engedélyezés</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Várakozás az engedélyezés befejezésére a böngészőben...</value>
@@ -1117,7 +1117,7 @@
     <value>Az ownCloud gazdagépe üres.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX – Kiválasztás</value>
+    <value>SonaShare – Kiválasztás</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>Eredmény</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX – Válasz</value>
+    <value>SonaShare – Válasz</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>Rövidített URL</value>
@@ -1370,7 +1370,7 @@ Szöveg: {2}</value>
     <value>Írja be vagy illessze be a feltöltendő szöveget.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX – Szövegfeltöltés</value>
+    <value>SonaShare – Szövegfeltöltés</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Szövegfeltöltés</value>
@@ -1493,7 +1493,7 @@ Szöveg: {2}</value>
     <value>OK</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX – YouTube-videó beállításai</value>
+    <value>SonaShare – YouTube-videó beállításai</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Cím</value>

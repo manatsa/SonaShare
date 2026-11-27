@@ -41,13 +41,13 @@ public sealed class SonaShareClickerGame
     public static readonly IReadOnlyList<SonaShareClickerBuilding> Buildings =
     [
         new("auto-clicker", "Auto Clicker", AppIcons.PointerClick, 15, 1, 10),
-        new("sharex-bot", "ShareX Bot", AppIcons.Robot, 100, 6, 100),
+        new("sonashare-bot", "SonaShare Bot", AppIcons.Robot, 100, 6, 100),
         new("screenshot-station", "Screenshot Station", AppIcons.Monitor, 600, 30, 500),
         new("upload-server", "Upload Server", AppIcons.Server, 3500, 150, 2500),
         new("screenshot-factory", "Screenshot Factory", AppIcons.Factory, 20000, 800, 10000),
-        new("sharex-datacenter", "ShareX Datacenter", AppIcons.Database, 120000, 4000, 50000),
+        new("sonashare-datacenter", "SonaShare Datacenter", AppIcons.Database, 120000, 4000, 50000),
         new("capture-cloud", "Capture Cloud", AppIcons.Cloud, 700000, 20000, 250000),
-        new("sharex-satellite", "ShareX Satellite", AppIcons.Satellite, 4000000, 100000, 1000000)
+        new("sonashare-satellite", "SonaShare Satellite", AppIcons.Satellite, 4000000, 100000, 1000000)
     ];
 
     public static readonly IReadOnlyList<SonaShareClickerUpgrade> Upgrades =

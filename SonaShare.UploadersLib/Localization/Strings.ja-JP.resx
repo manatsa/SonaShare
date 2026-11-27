@@ -206,7 +206,7 @@
     <value>サポートされていない要求形式: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX — アップロード先の設定</value>
+    <value>SonaShare — アップロード先の設定</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API キー:</value>
@@ -863,7 +863,7 @@
     <value>送信</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX — メールを送信</value>
+    <value>SonaShare — メールを送信</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>件名</value>
@@ -1079,7 +1079,7 @@
     <value>キャンセル</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX — 認証</value>
+    <value>SonaShare — 認証</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>ブラウザーでの認証が完了するまでお待ちください...</value>
@@ -1117,7 +1117,7 @@
     <value>ownCloud のホストが空です。</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX — 選択</value>
+    <value>SonaShare — 選択</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>結果</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX — 応答</value>
+    <value>SonaShare — 応答</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>短縮URL</value>
@@ -1370,7 +1370,7 @@
     <value>アップロードするテキストを入力または貼り付けてください。</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX — テキストのアップロード</value>
+    <value>SonaShare — テキストのアップロード</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>テキストのアップロード</value>
@@ -1493,7 +1493,7 @@
     <value>OK</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX — YouTube 動画のオプション</value>
+    <value>SonaShare — YouTube 動画のオプション</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>タイトル</value>

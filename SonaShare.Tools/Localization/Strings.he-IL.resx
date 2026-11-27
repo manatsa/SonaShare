@@ -125,7 +125,7 @@
     <value>שמירה</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - אפשרויות ניתוח תמונה</value>
+    <value>SonaShare - אפשרויות ניתוח תמונה</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>בדוק חיבור</value>
@@ -212,7 +212,7 @@
     <value>בחר אזור...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - ניתוח תמונה</value>
+    <value>SonaShare - ניתוח תמונה</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>יצירת ה-GIF נכשלה: {0}</value>
@@ -335,7 +335,7 @@
     <value>ציר הזמן של ה־GIF ובחירת טווח החיתוך</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - כלי חיתוך GIF מונפש</value>
+    <value>SonaShare - כלי חיתוך GIF מונפש</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>ה־GIF הזה מכיל בלוק גרפי של טקסט פשוט שכלי החיתוך ללא אובדן אינו יכול להעתיק בבטחה.</value>
@@ -396,7 +396,7 @@
     <value>בחר תמונה לתצוגה מקדימה כאן.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - מסיר רקע</value>
+    <value>SonaShare - מסיר רקע</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>לא ניתן לשנות את מצב החלון שנבחר. {0}</value>
@@ -423,7 +423,7 @@
     <value>בחר חלון</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - חלון ללא מסגרת</value>
+    <value>SonaShare - חלון ללא מסגרת</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>שנה שוב כדי לשחזר את המסגרת ואת גודל החלון המקוריים.</value>
@@ -450,7 +450,7 @@
     <value>רוחב: {0} px | גובה: {1} px | שטח: {2} px | היקף: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - סרגל</value>
+    <value>SonaShare - סרגל</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>תוכן הלוח</value>
@@ -501,7 +501,7 @@
     <value>רענן</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - מציג הלוח</value>
+    <value>SonaShare - מציג הלוח</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>אינדקס עבור {0}</value>
@@ -588,7 +588,7 @@
     <value>בחר תיקייה לאינדוקס</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - מאנדקס תיקיות</value>
+    <value>SonaShare - מאנדקס תיקיות</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>הצג גדלים</value>
@@ -711,7 +711,7 @@
     <value>הקובץ השני</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - בודק גיבוב</value>
+    <value>SonaShare - בודק גיבוב</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>עצור</value>
@@ -801,7 +801,7 @@
     <value>שמור סמל בשם</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - ממיר סמלים</value>
+    <value>SonaShare - ממיר סמלים</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>גדלים</value>
@@ -879,7 +879,7 @@
     <value>כיוון</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - משלב תמונות</value>
+    <value>SonaShare - משלב תמונות</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>מרווח</value>
@@ -930,7 +930,7 @@
     <value>בחר תמונה 1 ותמונה 2 כדי להציג תצוגה מקדימה של ההשוואה.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - משווה תמונות</value>
+    <value>SonaShare - משווה תמונות</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>מחוון</value>
@@ -1056,7 +1056,7 @@
     <value>שורות</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - מפצל תמונות</value>
+    <value>SonaShare - מפצל תמונות</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>פצל תמונה</value>
@@ -1113,7 +1113,7 @@
     <value>פלט</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - יוצר תמונות ממוזערות</value>
+    <value>SonaShare - יוצר תמונות ממוזערות</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>גודל תמונה ממוזערת</value>
@@ -1170,7 +1170,7 @@
     <value>{0:n0} תיקייה</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>נוצר על ידי ShareX Directory Indexer בתאריך {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. ניתן להוריד את הגרסה האחרונה מכאן: {1}</value>
+    <value>נוצר על ידי SonaShare Directory Indexer בתאריך {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. ניתן להוריד את הגרסה האחרונה מכאן: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>לחץ על פקד כדי לבדוק אותו  |  Esc לביטול</value>
@@ -1251,7 +1251,7 @@
     <value>בחר חלון</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - בדיקת חלון</value>
+    <value>SonaShare - בדיקת חלון</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>מידע על החלון</value>
@@ -1355,10 +1355,10 @@
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - מטא-נתונים</value>
+    <value>SonaShare - מטא-נתונים</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - מטא-נתונים - {0}</value>
+    <value>SonaShare - מטא-נתונים - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>ביטול</value>
@@ -1439,7 +1439,7 @@
     <value>אדום</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - בדיקת צג</value>
+    <value>SonaShare - בדיקת צג</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>מהירות</value>
@@ -1451,7 +1451,7 @@
     <value>השתמש בצבע שקוף כדי להשבית את ההדגשה המתמשכת.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>הפעלה אוטומטית כאשר ShareX מתחיל</value>
+    <value>הפעלה אוטומטית כאשר SonaShare מתחיל</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>סימון עיגול</value>
@@ -1616,7 +1616,7 @@
     <value>טווח</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - מנטר רשת</value>
+    <value>SonaShare - מנטר רשת</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>התחל</value>
@@ -1703,7 +1703,7 @@
     <value>הפרדת פסקאות</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - זיהוי תווים אופטי</value>
+    <value>SonaShare - זיהוי תווים אופטי</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>שורה יחידה</value>
@@ -1805,7 +1805,7 @@
     <value>מרחק מקצה המסך</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - אפשרויות הצמדה למסך</value>
+    <value>SonaShare - אפשרויות הצמדה למסך</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>גודל ואטימות</value>
@@ -1841,7 +1841,7 @@
     <value>בחר אזור...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - הצמדה למסך</value>
+    <value>SonaShare - הצמדה למסך</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>סגור</value>
@@ -1928,7 +1928,7 @@
     <value>בחר תמונה המכילה קוד QR</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - קוד QR</value>
+    <value>SonaShare - קוד QR</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>העלאה</value>
@@ -2048,7 +2048,7 @@
     <value>סבילות: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - מדידה</value>
+    <value>SonaShare - מדידה</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>בחר סרטון כדי להתחיל.</value>
@@ -2141,7 +2141,7 @@
     <value>תוצאה</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - ממיר סרטונים</value>
+    <value>SonaShare - ממיר סרטונים</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>קובץ קטן יותר</value>
@@ -2186,7 +2186,7 @@
     <value>מיקום ההפעלה</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - נגן וידאו</value>
+    <value>SonaShare - נגן וידאו</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>ביטול השתקה</value>
@@ -2270,7 +2270,7 @@
     <value>בחר סרטון</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - יוצר תמונות ממוזערות לסרטון</value>
+    <value>SonaShare - יוצר תמונות ממוזערות לסרטון</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>הצג חותמות זמן</value>
@@ -2372,7 +2372,7 @@
     <value>ציר זמן של הווידאו ובחירת חיתוך</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - חיתוך וידאו</value>
+    <value>SonaShare - חיתוך וידאו</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>מצב חיתוך:</value>

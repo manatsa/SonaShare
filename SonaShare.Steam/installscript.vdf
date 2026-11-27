@@ -4,7 +4,7 @@
 	{
 		"Uninstaller"
 		{
-			"Process 1" "%INSTALLDIR%\\ShareX_Launcher.exe"
+			"Process 1" "%INSTALLDIR%\\SonaShare_Launcher.exe"
 			"Command 1" "-uninstall"
 		}
 	}

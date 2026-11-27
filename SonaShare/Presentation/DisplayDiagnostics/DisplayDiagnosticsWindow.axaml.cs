@@ -129,7 +129,7 @@ public partial class DisplayDiagnosticsWindow : Window
         IStorageFile? file = await StorageProvider.SaveFilePickerAsync(new FilePickerSaveOptions
         {
             Title = Strings.DisplayDiagnosticsWindow_SaveDialogTitle,
-            SuggestedFileName = $"ShareX-display-diagnostics-{DateTime.Now.ToString("yyyy-MM-dd-HHmmss", CultureInfo.InvariantCulture)}.txt",
+            SuggestedFileName = $"SonaShare-display-diagnostics-{DateTime.Now.ToString("yyyy-MM-dd-HHmmss", CultureInfo.InvariantCulture)}.txt",
             DefaultExtension = "txt",
             FileTypeChoices =
             [

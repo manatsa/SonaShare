@@ -25,7 +25,7 @@
 
 namespace SonaShare.Icons;
 
-/// <summary>The look of the icons across ShareX.</summary>
+/// <summary>The look of the icons across SonaShare.</summary>
 public enum IconPack
 {
     /// <summary>The line art icons, drawn in the color of the text around them.</summary>

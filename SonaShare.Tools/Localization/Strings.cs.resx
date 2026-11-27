@@ -125,7 +125,7 @@
     <value>Uložit</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX – Možnosti analýzy obrázku</value>
+    <value>SonaShare – Možnosti analýzy obrázku</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Otestovat připojení</value>
@@ -212,7 +212,7 @@
     <value>Vybrat oblast...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX – Analýza obrázku</value>
+    <value>SonaShare – Analýza obrázku</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>Vytvoření GIFu se nezdařilo: {0}</value>
@@ -335,7 +335,7 @@
     <value>Časová osa GIFu a výběr ořezu</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Ořezávač animovaných GIFů</value>
+    <value>SonaShare - Ořezávač animovaných GIFů</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Tento GIF obsahuje grafický blok prostého textu, který bezeztrátový ořezávač nedokáže bezpečně zkopírovat.</value>
@@ -396,7 +396,7 @@ Cesta k souboru: {0}</value>
     <value>Vyberte obrázek a zobrazí se zde jeho náhled.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX – Odstranění pozadí</value>
+    <value>SonaShare – Odstranění pozadí</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Vybrané okno nelze přepnout. {0}</value>
@@ -423,7 +423,7 @@ Cesta k souboru: {0}</value>
     <value>Vybrat okno</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX – Okno bez ohraničení</value>
+    <value>SonaShare – Okno bez ohraničení</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Dalším přepnutím obnovíte původní ohraničení a velikost okna.</value>
@@ -450,7 +450,7 @@ Cesta k souboru: {0}</value>
     <value>Šířka: {0} px | Výška: {1} px | Plocha: {2} px | Obvod: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX – Pravítko</value>
+    <value>SonaShare – Pravítko</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Obsah schránky</value>
@@ -501,7 +501,7 @@ Cesta k souboru: {0}</value>
     <value>Obnovit</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX – Prohlížeč schránky</value>
+    <value>SonaShare – Prohlížeč schránky</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>Index pro {0}</value>
@@ -588,7 +588,7 @@ Cesta k souboru: {0}</value>
     <value>Vybrat složku k indexování</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX – Indexování adresářů</value>
+    <value>SonaShare – Indexování adresářů</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Zobrazit velikosti</value>
@@ -711,7 +711,7 @@ Cesta k souboru: {0}</value>
     <value>Druhý soubor</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX – Kontrola kontrolního součtu</value>
+    <value>SonaShare – Kontrola kontrolního součtu</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Zastavit</value>
@@ -801,7 +801,7 @@ Cesta k souboru: {0}</value>
     <value>Uložit ikonu jako</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX – Převodník ikon</value>
+    <value>SonaShare – Převodník ikon</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Velikosti</value>
@@ -879,7 +879,7 @@ Cesta k souboru: {0}</value>
     <value>Orientace</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX – Spojování obrázků</value>
+    <value>SonaShare – Spojování obrázků</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Mezery</value>
@@ -930,7 +930,7 @@ Cesta k souboru: {0}</value>
     <value>Výběrem obrázku 1 a obrázku 2 zobrazíte náhled porovnání.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX – Porovnání obrázků</value>
+    <value>SonaShare – Porovnání obrázků</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Posuvník</value>
@@ -1056,7 +1056,7 @@ Cesta k souboru: {0}</value>
     <value>Řádky</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX – Rozdělení obrázku</value>
+    <value>SonaShare – Rozdělení obrázku</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Rozdělit obrázek</value>
@@ -1113,7 +1113,7 @@ Cesta k souboru: {0}</value>
     <value>Výstup</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Generátor miniatur obrázků</value>
+    <value>SonaShare – Generátor miniatur obrázků</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Velikost miniatury</value>
@@ -1170,7 +1170,7 @@ Cesta k souboru: {0}</value>
     <value>{0:n0} složka</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Vygenerováno nástrojem ShareX Directory Indexer dne {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Nejnovější verzi lze stáhnout z: {1}</value>
+    <value>Vygenerováno nástrojem SonaShare Directory Indexer dne {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Nejnovější verzi lze stáhnout z: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Kliknutím vyberte ovládací prvek ke kontrole  |  Esc – zrušit</value>
@@ -1251,7 +1251,7 @@ Cesta k souboru: {0}</value>
     <value>Vybrat okno</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX – Kontrola okna</value>
+    <value>SonaShare – Kontrola okna</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Informace o okně</value>
@@ -1355,10 +1355,10 @@ Cesta k souboru: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX – Metadata</value>
+    <value>SonaShare – Metadata</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX – Metadata – {0}</value>
+    <value>SonaShare – Metadata – {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Zrušit</value>
@@ -1439,7 +1439,7 @@ Cesta k souboru: {0}</value>
     <value>Červená</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX – Test monitoru</value>
+    <value>SonaShare – Test monitoru</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Rychlost</value>
@@ -1451,7 +1451,7 @@ Cesta k souboru: {0}</value>
     <value>Chcete-li zakázat trvalé zvýraznění, použijte průhlednou barvu.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Automaticky aktivovat při spuštění ShareX</value>
+    <value>Automaticky aktivovat při spuštění SonaShare</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Zvýraznění kruhu</value>
@@ -1616,7 +1616,7 @@ Cesta k souboru: {0}</value>
     <value>Rozsah</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Sledování sítě</value>
+    <value>SonaShare - Sledování sítě</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Spustit</value>
@@ -1703,7 +1703,7 @@ Cesta k souboru: {0}</value>
     <value>Oddělit odstavce</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX – Optické rozpoznávání znaků</value>
+    <value>SonaShare – Optické rozpoznávání znaků</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>Jeden řádek</value>
@@ -1805,7 +1805,7 @@ Cesta k souboru: {0}</value>
     <value>Odsazení od okraje obrazovky</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX – Možnosti připnutí na obrazovku</value>
+    <value>SonaShare – Možnosti připnutí na obrazovku</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Velikost a neprůhlednost</value>
@@ -1841,7 +1841,7 @@ Cesta k souboru: {0}</value>
     <value>Vybrat oblast...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX – Připnout na obrazovku</value>
+    <value>SonaShare – Připnout na obrazovku</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Zavřít</value>
@@ -1928,7 +1928,7 @@ Cesta k souboru: {0}</value>
     <value>Vybrat obrázek obsahující QR kód</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX – QR kód</value>
+    <value>SonaShare – QR kód</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Nahrát</value>
@@ -2048,7 +2048,7 @@ Cesta k souboru: {0}</value>
     <value>Tolerance: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX – Měření</value>
+    <value>SonaShare – Měření</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Začněte výběrem videa.</value>
@@ -2141,7 +2141,7 @@ Cesta k souboru: {0}</value>
     <value>Výsledek</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX – Převodník videa</value>
+    <value>SonaShare – Převodník videa</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Menší soubor</value>
@@ -2186,7 +2186,7 @@ Cesta k souboru: {0}</value>
     <value>Pozice přehrávání</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Přehrávač videa</value>
+    <value>SonaShare - Přehrávač videa</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Zapnout zvuk</value>
@@ -2270,7 +2270,7 @@ Cesta k souboru: {0}</value>
     <value>Vybrat video</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Generátor miniatur videa</value>
+    <value>SonaShare – Generátor miniatur videa</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Zobrazit časové značky</value>
@@ -2372,7 +2372,7 @@ Cesta k souboru: {0}</value>
     <value>Časová osa videa a výběr ořezu</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX – Ořez videa</value>
+    <value>SonaShare – Ořez videa</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Režim ořezu:</value>

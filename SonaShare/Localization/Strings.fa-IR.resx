@@ -65,7 +65,7 @@
     <value>در حال بررسی به‌روزرسانی‌ها...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>حق نشر © ۲۰۰۷–۲۰۲۶ تیم ShareX</value>
+    <value>حق نشر © ۲۰۰۷–۲۰۲۶ تیم SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>اهدا</value>
@@ -77,7 +77,7 @@
     <value>نسخه Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>نسخه جدیدتری از ShareX موجود است</value>
+    <value>نسخه جدیدتری از SonaShare موجود است</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>سیاست حفظ حریم خصوصی</value>
@@ -92,10 +92,10 @@
     <value>تیم</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - درباره</value>
+    <value>SonaShare - درباره</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX به‌روز است.</value>
+    <value>SonaShare به‌روز است.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>بررسی به‌روزرسانی ناموفق بود.</value>
@@ -128,7 +128,7 @@
     <value>جداکننده</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - ویرایش نوار ابزار کنش‌ها</value>
+    <value>SonaShare - ویرایش نوار ابزار کنش‌ها</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>بستن</value>
@@ -143,7 +143,7 @@
     <value>قفل کردن موقعیت</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>باز شدن هنگام شروع ShareX</value>
+    <value>باز شدن هنگام شروع SonaShare</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>همیشه در بالا</value>
@@ -152,7 +152,7 @@
     <value>برای جابه‌جایی بکشید؛ برای منو راست‌کلیک کنید</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - نوار ابزار کنش‌ها</value>
+    <value>SonaShare - نوار ابزار کنش‌ها</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>پس از بارگذاری</value>
@@ -230,7 +230,7 @@
     <value>محتوای گرفته‌شده را بررسی کنید و مرحله بعد را انتخاب کنید.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - پس از تصویربرداری</value>
+    <value>SonaShare - پس از تصویربرداری</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>قالب‌های کلیپ‌بورد</value>
@@ -272,13 +272,13 @@
     <value>باز کردن پیوند</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - پس از بارگذاری</value>
+    <value>SonaShare - پس از بارگذاری</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>بارگذاری کامل شد</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>آیا می خواهید تنظیمات ShareX را به حالت اولیه برگردانید؟</value>
+    <value>آیا می خواهید تنظیمات SonaShare را به حالت اولیه برگردانید؟</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>شروعup has been disabled by your organization</value>
@@ -290,7 +290,7 @@
     <value>شروعup has been enabled by your organization</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>هنگام شروع ویندوز، ShareX را اجرا کن</value>
+    <value>هنگام شروع ویندوز، SonaShare را اجرا کن</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
     <value>برای اعمال تنظیمات نرم افزار باید بسته و سپس باز شود.</value>
@@ -395,7 +395,7 @@
     <value>انتخاب مسیر پوشهٔ اسکرین‌شات‌ها</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>انتخاب مسیر پوشهٔ شخصی ShareX</value>
+    <value>انتخاب مسیر پوشهٔ شخصی SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>افزونه کروم</value>
@@ -494,7 +494,7 @@
     <value>صدور و وارد کردن</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>صدور نسخهٔ پشتیبان ShareX</value>
+    <value>صدور نسخهٔ پشتیبان SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>در حال صدور نسخهٔ پشتیبان...</value>
@@ -551,7 +551,7 @@
     <value>وارد کردن تنظیمات برنامه ...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>وارد کردن نسخهٔ پشتیبان ShareX</value>
+    <value>وارد کردن نسخهٔ پشتیبان SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>در حال وارد کردن نسخهٔ پشتیبان...</value>
@@ -566,7 +566,7 @@
     <value>نصب افزونه کروم شیرایکس ...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>نصب افزونه ShareX فایرفاکس ...</value>
+    <value>نصب افزونه SonaShare فایرفاکس ...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>تعامل</value>
@@ -662,7 +662,7 @@
     <value>اکنون راه‌اندازی مجدد شود</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>برای اعمال این تغییر، ShareX را مجدداً راه‌اندازی کنید.</value>
+    <value>برای اعمال این تغییر، SonaShare را مجدداً راه‌اندازی کنید.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>برای درج متغیر راست‌کلیک کنید.</value>
@@ -695,10 +695,10 @@
     <value>تنظیمات بازنشانی شد.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>نسخهٔ پشتیبان ShareX</value>
+    <value>نسخهٔ پشتیبان SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>پوشهٔ شخصی ShareX</value>
+    <value>پوشهٔ شخصی SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>نمایش مشاهده‌گر محتوای کلیپ‌بورد</value>
@@ -707,10 +707,10 @@
     <value>نمایش ستون‌ها</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>دکمه «ویرایش در ویرایشگر تصویر ShareX» را در منوی راست‌کلیک ویندوز اکسپلورر نمایش بده</value>
+    <value>دکمه «ویرایش در ویرایشگر تصویر SonaShare» را در منوی راست‌کلیک ویندوز اکسپلورر نمایش بده</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>دکمه «ویرایش در ویرایشگر عکس ShareX» را در منوی راست‌کلیک ویندوز اکسپلورر نمایش بده</value>
+    <value>دکمه «ویرایش در ویرایشگر عکس SonaShare» را در منوی راست‌کلیک ویندوز اکسپلورر نمایش بده</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>درخواست تأیید پیش از حذف فایل‌ها</value>
@@ -866,10 +866,10 @@
     <value>نام کاربری:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>هنگامی که ShareX باز است، در Steam «درون‌برنامه» نمایش داده شود</value>
+    <value>هنگامی که SonaShare باز است، در Steam «درون‌برنامه» نمایش داده شود</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - تنظیمات برنامه</value>
+    <value>SonaShare - تنظیمات برنامه</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>توقف</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - تصویربرداری خودکار</value>
+    <value>SonaShare - تصویربرداری خودکار</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>انتظار تا تکمیل وظایف</value>
@@ -944,7 +944,7 @@
     <value>پیش‌نمایشی موجود نیست</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - پیش از بارگذاری</value>
+    <value>SonaShare - پیش از بارگذاری</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>بارگذاری</value>
@@ -1034,13 +1034,13 @@
     <value>بستن</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - تأیید</value>
+    <value>SonaShare - تأیید</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>یک بارگذار سفارشی بسازید یا فایل .sxcu را درون‌ریزی کنید.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>بارگذار سفارشی ShareX</value>
+    <value>بارگذار سفارشی SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>نشانی حذف</value>
@@ -1229,7 +1229,7 @@
     <value>ورودی متن یا نشانی</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>آزمایش بارگذاری متن ShareX</value>
+    <value>آزمایش بارگذاری متن SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>بارگذار متن</value>
@@ -1238,7 +1238,7 @@
     <value>نشانی تصویر بندانگشتی</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - تنظیمات بارگذار سفارشی</value>
+    <value>SonaShare - تنظیمات بارگذار سفارشی</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>سرویس اشتراک‌گذاری نشانی</value>
@@ -1298,7 +1298,7 @@
     <value>مسیر راه‌اندازی:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - گزارش اشکال‌زدایی</value>
+    <value>SonaShare - گزارش اشکال‌زدایی</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>بارگذاری</value>
@@ -1346,13 +1346,13 @@
     <value>فایل متنی</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - عیب‌یابی نمایشگرها</value>
+    <value>SonaShare - عیب‌یابی نمایشگرها</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>اینجا رها کنید</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - بارگذاری با کشیدن و رها کردن</value>
+    <value>SonaShare - بارگذاری با کشیدن و رها کردن</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>خطا</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg موجود نیست</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg همراه ShareX فقط از سیستم‌عامل‌های ۶۴ بیتی پشتیبانی می‌کند.</value>
+    <value>FFmpeg همراه SonaShare فقط از سیستم‌عامل‌های ۶۴ بیتی پشتیبانی می‌کند.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>FFmpeg خطا</value>
@@ -1385,7 +1385,7 @@
     <value>فایلی با این نام از قبل وجود دارد</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>یک نام فایل جدید انتخاب کنید یا نحوه ادامه کار ShareX را مشخص کنید.</value>
+    <value>یک نام فایل جدید انتخاب کنید یا نحوه ادامه کار SonaShare را مشخص کنید.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>نام فایل جدید</value>
@@ -1394,7 +1394,7 @@
     <value>بازنویسی</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - فایل چگونه ذخیره شود؟</value>
+    <value>SonaShare - فایل چگونه ذخیره شود؟</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>استفاده از نام جدید</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Please select a different hotkey or quit the conflicting application and reباز کردن ShareX.</value>
+Please select a different hotkey or quit the conflicting application and reباز کردن SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>کلیدمیانبر</value>
@@ -1470,7 +1470,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>بازنشانی</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>همه کلیدهای میانبر و تنظیمات سفارشی وظیفه آن‌ها با پیش‌فرض‌های ShareX جایگزین خواهند شد.</value>
+    <value>همه کلیدهای میانبر و تنظیمات سفارشی وظیفه آن‌ها با پیش‌فرض‌های SonaShare جایگزین خواهند شد.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>کلیدهای میانبر بازنشانی شوند؟</value>
@@ -1485,7 +1485,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>این وظیفه تنظیمات سفارشی دارد</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - تنظیمات کلیدهای میانبر</value>
+    <value>SonaShare - تنظیمات کلیدهای میانبر</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>می‌توانید این را هر زمان در تنظیمات برنامه تغییر دهید.</value>
@@ -1497,7 +1497,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>نمادهای خطی ساده که از رنگ‌های پوسته شما پیروی می‌کنند.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX نمادهای جدیدی دارد. ظاهری را که ترجیح می‌دهید انتخاب کنید.</value>
+    <value>SonaShare نمادهای جدیدی دارد. ظاهری را که ترجیح می‌دهید انتخاب کنید.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>نمادهای خود را انتخاب کنید</value>
@@ -1506,13 +1506,13 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>Could not write تصویر to مسیر:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>ویرایش در ویرایشگر تصویر ShareX</value>
+    <value>ویرایش در ویرایشگر تصویر SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>ویرایش در ویرایشگر عکس ShareX</value>
+    <value>ویرایش در ویرایشگر عکس SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>آپلود با ShareX</value>
+    <value>آپلود با SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>انصراف</value>
@@ -1527,7 +1527,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>در حال تلاش برای بارگذاری یک فایل بزرگ هستید.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - بارگذاری فایل بزرگ</value>
+    <value>SonaShare - بارگذاری فایل بزرگ</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>گزارش اشکال‌زدایی می‌تواند شامل اطلاعات حساس باشد. آیا مطمئنید می‌خواهید ادامه دهید؟</value>
@@ -1632,7 +1632,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>انجام شد</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>دنبال کردن ShareX...</value>
+    <value>دنبال کردن SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>تمام صفحه</value>
@@ -1782,7 +1782,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>نمایش گزارش اشکال‌زدایی...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>نمایش ShareX</value>
+    <value>نمایش SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>آمار...</value>
@@ -1926,7 +1926,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>مسیر فایل</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>فایل‌های رهاشده در اینجا توسط ShareX بارگذاری می‌شوند.</value>
+    <value>فایل‌های رهاشده در اینجا توسط SonaShare بارگذاری می‌شوند.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>پوشه</value>
@@ -2019,7 +2019,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>اشتراک‌گذاری URL انتخاب‌شده</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>کلیدهای میانبر ShareX</value>
+    <value>کلیدهای میانبر SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>کوتاه کردن URL انتخاب‌شده</value>
@@ -2049,7 +2049,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>متن</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>متن رهاشده در اینجا توسط ShareX بارگذاری می‌شود.</value>
+    <value>متن رهاشده در اینجا توسط SonaShare بارگذاری می‌شود.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>فایل تصویر بندانگشتی</value>
@@ -2091,7 +2091,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>آیا مطمئن هستید که می‌خواهید {0} فایل را بارگذاری کنید؟</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - بارگذاری فایل‌ها</value>
+    <value>SonaShare - بارگذاری فایل‌ها</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>بارگذاری</value>
@@ -2173,7 +2173,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>وظیفه‌ای بدون کنش پس از تصویربرداری به‌صورت جداکننده در منوی وظایف سریع نمایش داده می‌شود.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - ویرایشگر منوی وظایف سریع</value>
+    <value>SonaShare - ویرایشگر منوی وظایف سریع</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>انصراف</value>
@@ -2260,7 +2260,7 @@ Please select a different hotkey or quit the conflicting application and reبا�
     <value>تاخیر ضبط: {0} ثانیه</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - خطا</value>
+    <value>SonaShare - خطا</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>خطا هنگام برون‌بری پشتیبان:
@@ -2271,15 +2271,15 @@ Please select a different hotkey or quit the conflicting application and reبا�
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX cannot be closed while ضبط صفحه is active.
+    <value>SonaShare cannot be closed while ضبط صفحه is active.
 
 Do you want to abort the active ضبط صفحه?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX در سینی سیستم کمینه شده است.</value>
+    <value>SonaShare در سینی سیستم کمینه شده است.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX به‌روز است!</value>
+    <value>SonaShare به‌روز است!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>انصراف</value>
@@ -2291,7 +2291,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>کوتاه کردن</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - کوتاه کردن نشانی</value>
+    <value>SonaShare - کوتاه کردن نشانی</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>نشانی</value>
@@ -2309,19 +2309,19 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>گشاده</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>از اینکه ShareX را دانلود کردید سپاسگزاریم</value>
+    <value>از اینکه SonaShare را دانلود کردید سپاسگزاریم</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>استفاده از تنظیمات سیستم</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>به ShareX خوش آمدید</value>
+    <value>به SonaShare خوش آمدید</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>آیا می‌خواهید بارگذار سفارشی «{0}» را اضافه کنید؟</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - تأیید بارگذار سفارشی</value>
+    <value>SonaShare - تأیید بارگذار سفارشی</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>پرونده وجود ندارد:
@@ -3096,10 +3096,10 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>فاصله سایه:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - تنظیمات وظیفه</value>
+    <value>SonaShare - تنظیمات وظیفه</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - تنظیمات وظیفه برای {0}</value>
+    <value>SonaShare - تنظیمات وظیفه برای {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>نمایش نشانه تقاطع مرکزی</value>
@@ -3336,7 +3336,7 @@ Do you want to abort the active ضبط صفحه?</value>
     <value>نشانی برای دانلود و بارگذاری</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - بارگذاری نشانی</value>
+    <value>SonaShare - بارگذاری نشانی</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>نشانی</value>
@@ -3414,7 +3414,7 @@ You can later disable it from "After ضبط tasks" منو.</value>
     <value>Would you like to retry کلیپ‌بورد بارگذاری?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Your anti-virus software or the controlled پوشه access feature in پنجرهs could be blocking ShareX.</value>
+    <value>Your anti-virus software or the controlled پوشه access feature in پنجرهs could be blocking SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Your system admin disabled the بارگذاری feature.</value>

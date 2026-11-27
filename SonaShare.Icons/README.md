@@ -1,6 +1,6 @@
 # SonaShare.Icons
 
-The icons used across ShareX, in two packs that the user picks between in Application settings.
+The icons used across SonaShare, in two packs that the user picks between in Application settings.
 
 | Folder | Pack | Style |
 | --- | --- | --- |

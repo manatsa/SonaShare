@@ -1300,7 +1300,7 @@
     <value>قرینه عمودی</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>«{0}» از لایه‌ها پشتیبانی نمی‌کند. یک نسخه مسطح در این قالب ذخیره شود، یا برای حفظ لایه‌ها به‌عنوان پروژه ShareX Photo Editor ذخیره شود؟</value>
+    <value>«{0}» از لایه‌ها پشتیبانی نمی‌کند. یک نسخه مسطح در این قالب ذخیره شود، یا برای حفظ لایه‌ها به‌عنوان پروژه SonaShare Photo Editor ذخیره شود؟</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>تبدیل آزاد</value>
@@ -1909,7 +1909,7 @@
     <value>فرستادن به عقب</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>ارسال به ShareX (وظایف پس از ضبط)</value>
+    <value>ارسال به SonaShare (وظایف پس از ضبط)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>تنظیم اندازه قلم</value>
@@ -1927,7 +1927,7 @@
     <value>شکل {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>اشتراک‌گذاری با ShareX</value>
+    <value>اشتراک‌گذاری با SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>نمایش</value>
@@ -2047,7 +2047,7 @@
     <value>لغو پیوند لایه‌ها</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>آپلود با ShareX</value>
+    <value>آپلود با SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>عمودی</value>
@@ -2830,10 +2830,10 @@
     <value>فایل وجود ندارد.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>باز کردن «{0}» ممکن نیست، زیرا یک پروژه معتبر ShareX Photo Editor نیست یا فایل آسیب دیده است.</value>
+    <value>باز کردن «{0}» ممکن نیست، زیرا یک پروژه معتبر SonaShare Photo Editor نیست یا فایل آسیب دیده است.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>پروژه ShareX Photo Editor</value>
+    <value>پروژه SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>صادر کردن TIFF به Windows نیاز دارد.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   سند: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - ویرایشگر عکس - ShareX</value>
+    <value>{0} - ویرایشگر عکس - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>ذخیره نشود</value>
@@ -3385,7 +3385,7 @@
     <value>نما: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - ویرایشگر عکس</value>
+    <value>SonaShare - ویرایشگر عکس</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>زیرتقسیم‌ها:</value>

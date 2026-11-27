@@ -314,7 +314,7 @@
     <value>Složka prostředků</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>Složka prostředků musí být uvnitř složky obrazových efektů ShareX.</value>
+    <value>Složka prostředků musí být uvnitř složky obrazových efektů SonaShare.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Procházet...</value>
@@ -332,7 +332,7 @@
     <value>Balíček byl úspěšně vytvořen.</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>Obrazový efekt ShareX</value>
+    <value>Obrazový efekt SonaShare</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>Otevřít složku efektů</value>
@@ -353,7 +353,7 @@
     <value>Vyberte složku prostředků efektu</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX – Zabalení obrazového efektu</value>
+    <value>SonaShare – Zabalení obrazového efektu</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Alfa pixelu = alfa pixelu + přírůstek
@@ -1014,7 +1014,7 @@ Hodnota musí být od 1 do 100.</value>
     <value>Ne</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX – Potvrzení</value>
+    <value>SonaShare – Potvrzení</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Ano</value>
@@ -1095,7 +1095,7 @@ Hodnota musí být od 1 do 100.</value>
     <value>Uložit obrázek...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX – Obrazové efekty</value>
+    <value>SonaShare – Obrazové efekty</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

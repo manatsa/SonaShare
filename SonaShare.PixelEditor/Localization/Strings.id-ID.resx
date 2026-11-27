@@ -820,7 +820,7 @@
     <value>Palet</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>Sprite editor piksel ShareX</value>
+    <value>Sprite editor piksel SonaShare</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>Mode Campuran</value>
@@ -1795,9 +1795,9 @@
     <value>Editor Piksel</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - Editor piksel</value>
+    <value>SonaShare - Editor piksel</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - Editor piksel</value>
+    <value>{0} - SonaShare - Editor piksel</value>
   </data>
 </root>

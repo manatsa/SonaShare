@@ -123,7 +123,7 @@ public static partial class EditorCommands
         }
     }
 
-    /// <summary>Opens an in-memory image (for example from a ShareX capture).</summary>
+    /// <summary>Opens an in-memory image (for example from a SonaShare capture).</summary>
     public static void OpenBitmap(PhotoEditorWindow w, SKBitmap bitmap, string title, string? filePath = null)
     {
         PhotoDocument doc = ImageIO.FromBitmap(bitmap, title);

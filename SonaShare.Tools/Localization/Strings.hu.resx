@@ -125,7 +125,7 @@
     <value>Mentés</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX – Képelemzési beállítások</value>
+    <value>SonaShare – Képelemzési beállítások</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Kapcsolat tesztelése</value>
@@ -212,7 +212,7 @@
     <value>Terület kijelölése...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX – Képelemzés</value>
+    <value>SonaShare – Képelemzés</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>A GIF létrehozása sikertelen: {0}</value>
@@ -335,7 +335,7 @@
     <value>GIF-idővonal és vágási kijelölés</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Animált GIF-vágó</value>
+    <value>SonaShare - Animált GIF-vágó</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Ez a GIF egyszerű szöveges grafikai blokkot tartalmaz, amelyet a veszteségmentes vágó nem tud biztonságosan másolni.</value>
@@ -396,7 +396,7 @@ Fájl elérési útja: {0}</value>
     <value>Válasszon ki egy képet az előnézethez.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX – Háttér eltávolítása</value>
+    <value>SonaShare – Háttér eltávolítása</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>A kijelölt ablak nem váltható át. {0}</value>
@@ -423,7 +423,7 @@ Fájl elérési útja: {0}</value>
     <value>Ablak kiválasztása</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX – Keret nélküli ablak</value>
+    <value>SonaShare – Keret nélküli ablak</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Váltson át újra az eredeti keret és ablakméret visszaállításához.</value>
@@ -450,7 +450,7 @@ Fájl elérési útja: {0}</value>
     <value>Szélesség: {0} px | Magasság: {1} px | Terület: {2} px | Kerület: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX – Vonalzó</value>
+    <value>SonaShare – Vonalzó</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Vágólap tartalma</value>
@@ -501,7 +501,7 @@ Fájl elérési útja: {0}</value>
     <value>Frissítés</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX – Vágólap-megjelenítő</value>
+    <value>SonaShare – Vágólap-megjelenítő</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>{0} indexe</value>
@@ -588,7 +588,7 @@ Fájl elérési útja: {0}</value>
     <value>Indexelendő mappa kiválasztása</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX – Könyvtárindexelő</value>
+    <value>SonaShare – Könyvtárindexelő</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Méretek megjelenítése</value>
@@ -711,7 +711,7 @@ Fájl elérési útja: {0}</value>
     <value>Második fájl</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX – Kivonatellenőrző</value>
+    <value>SonaShare – Kivonatellenőrző</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Leállítás</value>
@@ -801,7 +801,7 @@ Fájl elérési útja: {0}</value>
     <value>Ikon mentése másként</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX – Ikonátalakító</value>
+    <value>SonaShare – Ikonátalakító</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Méretek</value>
@@ -879,7 +879,7 @@ Fájl elérési útja: {0}</value>
     <value>Tájolás</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX – Képegyesítő</value>
+    <value>SonaShare – Képegyesítő</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Térköz</value>
@@ -930,7 +930,7 @@ Fájl elérési útja: {0}</value>
     <value>Az összehasonlítás előnézetéhez válassza ki az 1. és a 2. képet.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX – Kép-összehasonlító</value>
+    <value>SonaShare – Kép-összehasonlító</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Csúszka</value>
@@ -1056,7 +1056,7 @@ Fájl elérési útja: {0}</value>
     <value>Sorok</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX – Képfelosztó</value>
+    <value>SonaShare – Képfelosztó</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Kép felosztása</value>
@@ -1113,7 +1113,7 @@ Fájl elérési útja: {0}</value>
     <value>Kimenet</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Bélyegkép-készítő</value>
+    <value>SonaShare – Bélyegkép-készítő</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Bélyegkép mérete</value>
@@ -1170,7 +1170,7 @@ Fájl elérési útja: {0}</value>
     <value>{0:n0} mappa</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Létrehozta a ShareX Directory Indexer ekkor: {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. A legújabb verzió innen tölthető le: {1}</value>
+    <value>Létrehozta a SonaShare Directory Indexer ekkor: {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. A legújabb verzió innen tölthető le: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Kattintson egy vezérlőre a vizsgálathoz  |  Esc a megszakításhoz</value>
@@ -1251,7 +1251,7 @@ Fájl elérési útja: {0}</value>
     <value>Ablak kiválasztása</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX – Ablak vizsgálata</value>
+    <value>SonaShare – Ablak vizsgálata</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Ablakinformációk</value>
@@ -1355,10 +1355,10 @@ Fájl elérési útja: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX – Metaadatok</value>
+    <value>SonaShare – Metaadatok</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX – Metaadatok – {0}</value>
+    <value>SonaShare – Metaadatok – {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Mégse</value>
@@ -1439,7 +1439,7 @@ Fájl elérési útja: {0}</value>
     <value>Piros</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX – Monitorteszt</value>
+    <value>SonaShare – Monitorteszt</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Sebesség</value>
@@ -1451,7 +1451,7 @@ Fájl elérési útja: {0}</value>
     <value>Használjon átlátszó színt a tartós kiemelés letiltásához.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Automatikus aktiválás, amikor a ShareX elindul</value>
+    <value>Automatikus aktiválás, amikor a SonaShare elindul</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Kör kiemelése</value>
@@ -1616,7 +1616,7 @@ Fájl elérési útja: {0}</value>
     <value>Tartomány</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Hálózatfigyelő</value>
+    <value>SonaShare - Hálózatfigyelő</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Indítás</value>
@@ -1703,7 +1703,7 @@ Fájl elérési útja: {0}</value>
     <value>Bekezdések elválasztása</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX – Optikai karakterfelismerés</value>
+    <value>SonaShare – Optikai karakterfelismerés</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>Egy sor</value>
@@ -1805,7 +1805,7 @@ Fájl elérési útja: {0}</value>
     <value>Eltolás a képernyő szélétől</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX – Képernyőre rögzítés beállításai</value>
+    <value>SonaShare – Képernyőre rögzítés beállításai</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Méret és átlátszatlanság</value>
@@ -1841,7 +1841,7 @@ Fájl elérési útja: {0}</value>
     <value>Terület kijelölése...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX – Képernyőre rögzítés</value>
+    <value>SonaShare – Képernyőre rögzítés</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Bezárás</value>
@@ -1928,7 +1928,7 @@ Fájl elérési útja: {0}</value>
     <value>Válasszon QR-kódot tartalmazó képet</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX – QR-kód</value>
+    <value>SonaShare – QR-kód</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Feltöltés</value>
@@ -2048,7 +2048,7 @@ Fájl elérési útja: {0}</value>
     <value>Tűrés: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX – Mérés</value>
+    <value>SonaShare – Mérés</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>A kezdéshez válasszon videót.</value>
@@ -2141,7 +2141,7 @@ Fájl elérési útja: {0}</value>
     <value>Eredmény</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX – Videóátalakító</value>
+    <value>SonaShare – Videóátalakító</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Kisebb fájl</value>
@@ -2186,7 +2186,7 @@ Fájl elérési útja: {0}</value>
     <value>Lejátszási pozíció</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Videolejátszó</value>
+    <value>SonaShare - Videolejátszó</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Hang visszakapcsolása</value>
@@ -2270,7 +2270,7 @@ Fájl elérési útja: {0}</value>
     <value>Videó kiválasztása</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Videóbélyegkép-készítő</value>
+    <value>SonaShare – Videóbélyegkép-készítő</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Időbélyegek megjelenítése</value>
@@ -2372,7 +2372,7 @@ Fájl elérési útja: {0}</value>
     <value>Videó idővonala és vágási kijelölés</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX – Videóvágó</value>
+    <value>SonaShare – Videóvágó</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Vágási mód:</value>

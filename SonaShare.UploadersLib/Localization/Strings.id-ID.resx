@@ -206,7 +206,7 @@
     <value>Format permintaan tidak didukung: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX — Pengaturan tujuan</value>
+    <value>SonaShare — Pengaturan tujuan</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>Kunci API:</value>
@@ -863,7 +863,7 @@
     <value>Kirim</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX — Kirim email</value>
+    <value>SonaShare — Kirim email</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Subjek</value>
@@ -1079,7 +1079,7 @@
     <value>Batal</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX — Otorisasi</value>
+    <value>SonaShare — Otorisasi</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Menunggu otorisasi di browser Anda selesai...</value>
@@ -1117,7 +1117,7 @@ Pesan: {2}</value>
     <value>Host ownCloud kosong.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX — Pilih</value>
+    <value>SonaShare — Pilih</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@ Pesan: {2}</value>
     <value>Hasil</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX — Respons</value>
+    <value>SonaShare — Respons</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>URL yang dipersingkat</value>
@@ -1370,7 +1370,7 @@ Teks: {2}</value>
     <value>Masukkan atau tempel teks yang ingin Anda unggah.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX — Unggah teks</value>
+    <value>SonaShare — Unggah teks</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Unggah teks</value>
@@ -1493,7 +1493,7 @@ Teks: {2}</value>
     <value>OK</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX — Opsi video YouTube</value>
+    <value>SonaShare — Opsi video YouTube</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Judul</value>

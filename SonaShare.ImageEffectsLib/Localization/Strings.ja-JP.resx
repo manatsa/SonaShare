@@ -314,7 +314,7 @@
     <value>アセットフォルダー</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>アセットフォルダーは ShareX の画像エフェクトフォルダー内に置く必要があります。</value>
+    <value>アセットフォルダーは SonaShare の画像エフェクトフォルダー内に置く必要があります。</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>参照...</value>
@@ -332,7 +332,7 @@
     <value>パッケージを作成しました。</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>ShareX 画像エフェクト</value>
+    <value>SonaShare 画像エフェクト</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>開く効果フォルダー</value>
@@ -353,7 +353,7 @@
     <value>エフェクトのアセットフォルダーを選択</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - 画像エフェクトをパッケージ化</value>
+    <value>SonaShare - 画像エフェクトをパッケージ化</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>ピクセルのアルファ値 = ピクセルのアルファ値 + 加算値
@@ -1014,7 +1014,7 @@
     <value>いいえ</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - 確認</value>
+    <value>SonaShare - 確認</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>はい</value>
@@ -1095,7 +1095,7 @@
     <value>画像を保存...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - 画像エフェクト</value>
+    <value>SonaShare - 画像エフェクト</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ミリ秒</value>

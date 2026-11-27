@@ -47,7 +47,7 @@ public static class ProjectSerializer
     private sealed class DocumentDto
     {
         public int Version { get; set; }
-        public string Application { get; set; } = "ShareX Photo editor";
+        public string Application { get; set; } = "SonaShare Photo editor";
         public int Width { get; set; }
         public int Height { get; set; }
         public float Resolution { get; set; }

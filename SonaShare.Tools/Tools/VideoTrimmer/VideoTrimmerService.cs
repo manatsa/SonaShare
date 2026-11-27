@@ -74,7 +74,7 @@ internal sealed class VideoTrimmerService(string ffmpegPath)
         }
 
         // Publish only after success; cancellation or a muxer failure leaves an existing destination intact.
-        string temporary = Path.Combine(Path.GetDirectoryName(Path.GetFullPath(output))!, $".sharex-trim-{Guid.NewGuid():N}{extension}");
+        string temporary = Path.Combine(Path.GetDirectoryName(Path.GetFullPath(output))!, $".sonashare-trim-{Guid.NewGuid():N}{extension}");
         try
         {
             await RunAsync(BuildTrimArguments(input, temporary, start, end, precise), token, progress: progress, duration: end - start);

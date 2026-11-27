@@ -30,7 +30,7 @@ using SonaShare.PixelEditor.UI.Commands;
 
 namespace SonaShare.PixelEditor.Integration;
 
-/// <summary>Callbacks the host application (ShareX) provides to the Pixel editor.</summary>
+/// <summary>Callbacks the host application (SonaShare) provides to the Pixel editor.</summary>
 public sealed class PixelEditorServices
 {
     /// <summary>Where preferences, shortcuts and the workspace layout are stored.</summary>
@@ -43,7 +43,7 @@ public sealed class PixelEditorServices
     public string? DefaultFolder { get; init; }
 }
 
-/// <summary>Entry point used by ShareX to open the Pixel editor. A single window hosts all open sprites.</summary>
+/// <summary>Entry point used by SonaShare to open the Pixel editor. A single window hosts all open sprites.</summary>
 public static class PixelEditorIntegration
 {
     private static PixelEditorWindow? _window;

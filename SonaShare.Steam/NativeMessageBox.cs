@@ -33,7 +33,7 @@ namespace SonaShare.Steam
         [DllImport("user32.dll", EntryPoint = "MessageBoxW", CharSet = CharSet.Unicode)]
         private static extern int Show(IntPtr owner, string text, string caption, uint flags);
 
-        public static void ShowError(string text) => Show(IntPtr.Zero, text, "ShareX - Error", 0x10);
+        public static void ShowError(string text) => Show(IntPtr.Zero, text, "SonaShare - Error", 0x10);
         public static bool Retry(string text, string caption) => Show(IntPtr.Zero, text, caption, 0x5 | 0x30) == 4;
     }
 }

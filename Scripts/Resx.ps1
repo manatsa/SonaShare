@@ -1,7 +1,7 @@
 #requires -Version 7.2
 <#
 .SYNOPSIS
-Export, find, import, or check ShareX translation strings without loading whole catalogs into an agent's context.
+Export, find, import, or check SonaShare translation strings without loading whole catalogs into an agent's context.
 .EXAMPLE
 pwsh -File Scripts/Resx.ps1 export -Project SonaShare.Tools -Prefix AnimatedGifTrimmer_ -Path artifacts/gif.json
 .EXAMPLE

@@ -820,7 +820,7 @@
     <value>لوحات الألوان</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>سبرايت محرر البكسل في ShareX</value>
+    <value>سبرايت محرر البكسل في SonaShare</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>وضع الدمج</value>
@@ -1795,9 +1795,9 @@
     <value>محرر البكسل</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - محرر البكسل</value>
+    <value>SonaShare - محرر البكسل</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - محرر البكسل</value>
+    <value>{0} - SonaShare - محرر البكسل</value>
   </data>
 </root>

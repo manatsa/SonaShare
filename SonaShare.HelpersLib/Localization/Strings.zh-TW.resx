@@ -365,7 +365,7 @@
     <value>標準色彩</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - 色彩選擇器</value>
+    <value>SonaShare - 色彩選擇器</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>黃色 %</value>
@@ -431,7 +431,7 @@
     <value>安裝</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>下載 ShareX 更新和其他必要檔案。</value>
+    <value>下載 SonaShare 更新和其他必要檔案。</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>下載</value>
@@ -443,12 +443,12 @@
     <value>數位簽章無效</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows 無法驗證所下載安裝程式的有效數位簽章。該檔案可能已遭修改，或不是 ShareX 官方安裝程式。
+    <value>Windows 無法驗證所下載安裝程式的有效數位簽章。該檔案可能已遭修改，或不是 SonaShare 官方安裝程式。
 
 仍要執行嗎？</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - 檔案下載器</value>
+    <value>SonaShare - 檔案下載器</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>絕對大小</value>
@@ -505,7 +505,7 @@
     <value>傳送錯誤報告</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - 錯誤</value>
+    <value>SonaShare - 錯誤</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>發生未預期的錯誤。</value>
@@ -670,7 +670,7 @@
     <value>拖放上傳</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>退出 ShareX</value>
+    <value>退出 SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>上傳檔案</value>
@@ -898,7 +898,7 @@
     <value>開啟影像</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - 影像檢視器</value>
+    <value>SonaShare - 影像檢視器</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>大正方形</value>
@@ -922,7 +922,7 @@
     <value>輸入</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>取消</value>
@@ -949,7 +949,7 @@
     <value>輸出</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>自動偵測</value>
@@ -1042,7 +1042,7 @@
     <value>預覽...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - 列印選項</value>
+    <value>SonaShare - 列印選項</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 天</value>
@@ -1390,7 +1390,7 @@
     <value>有更新</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX 有更新</value>
+    <value>SonaShare 有更新</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>檢視變更記錄</value>

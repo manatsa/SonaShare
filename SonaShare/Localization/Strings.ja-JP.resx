@@ -77,7 +77,7 @@
     <value>Microsoft Store ビルド</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>新しいバージョンの ShareX を利用できます</value>
+    <value>新しいバージョンの SonaShare を利用できます</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>プライバシーポリシー</value>
@@ -92,10 +92,10 @@
     <value>チーム</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - バージョン情報</value>
+    <value>SonaShare - バージョン情報</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX は最新です。</value>
+    <value>SonaShare は最新です。</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>更新の確認に失敗しました。</value>
@@ -128,7 +128,7 @@
     <value>区切り</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - アクションツールバーの編集</value>
+    <value>SonaShare - アクションツールバーの編集</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>閉じる</value>
@@ -143,7 +143,7 @@
     <value>位置を固定</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>ShareX の起動時に開く</value>
+    <value>SonaShare の起動時に開く</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>常に手前に表示</value>
@@ -152,7 +152,7 @@
     <value>ドラッグで移動、右クリックでメニューを表示</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - アクションツールバー</value>
+    <value>SonaShare - アクションツールバー</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>アップロード後</value>
@@ -230,7 +230,7 @@
     <value>キャプチャした内容を確認し、次の処理を選択してください。</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - キャプチャ後</value>
+    <value>SonaShare - キャプチャ後</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>クリップボード形式</value>
@@ -272,13 +272,13 @@
     <value>リンクを開く</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - アップロード後</value>
+    <value>SonaShare - アップロード後</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>アップロード完了</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>ShareX の設定を初期化しますか？</value>
+    <value>SonaShare の設定を初期化しますか？</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>スタートアップの設定は組織によって無効にされています</value>
@@ -290,10 +290,10 @@
     <value>スタートアップの設定は組織によって有効にされています</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Windows開始時に ShareX を起動</value>
+    <value>Windows開始時に SonaShare を起動</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>設定を反映するには、Steam から ShareX を開きなおしてください。</value>
+    <value>設定を反映するには、Steam から SonaShare を開きなおしてください。</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>アクセント カラー</value>
@@ -395,7 +395,7 @@
     <value>スクリーンショット フォルダーのパスを選択</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>ShareX の個人用フォルダーのパスを選択</value>
+    <value>SonaShare の個人用フォルダーのパスを選択</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Chrome 拡張機能</value>
@@ -494,7 +494,7 @@
     <value>エクスポートとインポート</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>ShareX バックアップをエクスポート</value>
+    <value>SonaShare バックアップをエクスポート</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>バックアップをエクスポート中...</value>
@@ -551,7 +551,7 @@
     <value>インポート...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>ShareX バックアップをインポート</value>
+    <value>SonaShare バックアップをインポート</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>バックアップをインポート中...</value>
@@ -662,7 +662,7 @@
     <value>今すぐ再起動</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>この変更を適用するには ShareX を再起動してください。</value>
+    <value>この変更を適用するには SonaShare を再起動してください。</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>右クリックして変数を挿入します。</value>
@@ -695,10 +695,10 @@
     <value>設定をリセットしました。</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>ShareX バックアップ</value>
+    <value>SonaShare バックアップ</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>ShareX 個人用フォルダー</value>
+    <value>SonaShare 個人用フォルダー</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>クリップボード内容ビューアーを表示する</value>
@@ -707,10 +707,10 @@
     <value>カラム名を表示</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>エクスプローラのコンテキストメニューに「ShareX 画像エディターで編集」を表示</value>
+    <value>エクスプローラのコンテキストメニューに「SonaShare 画像エディターで編集」を表示</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>エクスプローラのコンテキストメニューに「ShareX フォトエディターで編集」を表示</value>
+    <value>エクスプローラのコンテキストメニューに「SonaShare フォトエディターで編集」を表示</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>ファイルを削除する前に確認する</value>
@@ -737,7 +737,7 @@
     <value>最近使用したタスクをトレイメニューに表示</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>「送る」メニューにShareXを表示</value>
+    <value>「送る」メニューにSonaShareを表示</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>タイトルを表示</value>
@@ -746,7 +746,7 @@
     <value>トレイアイコンを表示</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>エクスプローラのコンテキストメニューに「ShareXでアップロード」を表示</value>
+    <value>エクスプローラのコンテキストメニューに「SonaShareでアップロード」を表示</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>同時アップロード数の上限:</value>
@@ -866,10 +866,10 @@
     <value>ユーザー名:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>ShareX起動中は、Steamの「ゲーム中」に表示</value>
+    <value>SonaShare起動中は、Steamの「ゲーム中」に表示</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - アプリの設定</value>
+    <value>SonaShare - アプリの設定</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>停止</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - 自動キャプチャ</value>
+    <value>SonaShare - 自動キャプチャ</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>タスクが完了するまで待機</value>
@@ -944,7 +944,7 @@
     <value>プレビューを利用できません</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - アップロード前</value>
+    <value>SonaShare - アップロード前</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>アップロード</value>
@@ -1034,13 +1034,13 @@
     <value>閉じる</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - 確認</value>
+    <value>SonaShare - 確認</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>カスタムアップローダーを作成するか、.sxcu ファイルをインポートしてください。</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>ShareX カスタムアップローダー</value>
+    <value>SonaShare カスタムアップローダー</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>削除 URL</value>
@@ -1229,7 +1229,7 @@
     <value>テキストまたは URL 入力</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>ShareX テキストアップロードテスト</value>
+    <value>SonaShare テキストアップロードテスト</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>テキストアップローダー</value>
@@ -1238,7 +1238,7 @@
     <value>サムネイル URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - カスタムアップローダー設定</value>
+    <value>SonaShare - カスタムアップローダー設定</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>URL 共有サービス</value>
@@ -1298,7 +1298,7 @@
     <value>起動パス:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - デバッグログ</value>
+    <value>SonaShare - デバッグログ</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>アップロード</value>
@@ -1346,13 +1346,13 @@
     <value>テキストファイル</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - ディスプレイ診断</value>
+    <value>SonaShare - ディスプレイ診断</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>ここにドロップ</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - ドラッグ＆ドロップでアップロード</value>
+    <value>SonaShare - ドラッグ＆ドロップでアップロード</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>エラー</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg がありません</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>ShareX の用意する FFmpeg は、64ビットOSにしか対応していません。</value>
+    <value>SonaShare の用意する FFmpeg は、64ビットOSにしか対応していません。</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>FFmpegのエラーです</value>
@@ -1385,7 +1385,7 @@
     <value>同じ名前のファイルが既に存在します</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>新しいファイル名を選択するか、ShareX の処理方法を選択してください。</value>
+    <value>新しいファイル名を選択するか、SonaShare の処理方法を選択してください。</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>新しいファイル名</value>
@@ -1394,7 +1394,7 @@
     <value>上書き</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - ファイルをどのように保存しますか？</value>
+    <value>SonaShare - ファイルをどのように保存しますか？</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>新しい名前を使用</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-別のホットキーを選択するか、競合するアプリケーションを終了し、ShareXを再起動してください。</value>
+別のホットキーを選択するか、競合するアプリケーションを終了し、SonaShareを再起動してください。</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>ホットキー</value>
@@ -1470,7 +1470,7 @@
     <value>リセット</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>すべてのホットキーとカスタムタスク設定が ShareX の既定値に置き換えられます。</value>
+    <value>すべてのホットキーとカスタムタスク設定が SonaShare の既定値に置き換えられます。</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>ホットキーをリセットしますか？</value>
@@ -1485,7 +1485,7 @@
     <value>このタスクにはカスタム設定があります</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - ホットキー設定</value>
+    <value>SonaShare - ホットキー設定</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>これはアプリケーション設定でいつでも変更できます。</value>
@@ -1497,7 +1497,7 @@
     <value>テーマの色に合わせたシンプルな線画アイコン。</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX のアイコンが新しくなりました。お好みの見た目を選んでください。</value>
+    <value>SonaShare のアイコンが新しくなりました。お好みの見た目を選んでください。</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>アイコンを選択</value>
@@ -1506,13 +1506,13 @@
     <value>次のパスへ画像を書き込めません:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>ShareX 画像エディターで編集</value>
+    <value>SonaShare 画像エディターで編集</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>ShareX フォトエディターで編集</value>
+    <value>SonaShare フォトエディターで編集</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>ShareX でアップロード</value>
+    <value>SonaShare でアップロード</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>キャンセル</value>
@@ -1527,7 +1527,7 @@
     <value>大きなファイルをアップロードしようとしています。</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - 大きなファイルのアップロード</value>
+    <value>SonaShare - 大きなファイルのアップロード</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>デバッグのログには詳細な情報が含まれます。続行しますか？</value>
@@ -1632,7 +1632,7 @@
     <value>完了</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>ShareX をフォロー...</value>
+    <value>SonaShare をフォロー...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>フルスクリーン</value>
@@ -1782,7 +1782,7 @@
     <value>デバッグ ログを表示...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>ShareX を表示</value>
+    <value>SonaShare を表示</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>統計...</value>
@@ -1926,7 +1926,7 @@
     <value>ファイルのパス</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>ここにドロップしたファイルは ShareX によってアップロードされます。</value>
+    <value>ここにドロップしたファイルは SonaShare によってアップロードされます。</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>フォルダー</value>
@@ -2019,7 +2019,7 @@
     <value>選択した URL を共有</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>ShareX ホットキー</value>
+    <value>SonaShare ホットキー</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>選択した URL を短縮</value>
@@ -2049,7 +2049,7 @@
     <value>テキスト</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>ここにドロップしたテキストは ShareX によってアップロードされます。</value>
+    <value>ここにドロップしたテキストは SonaShare によってアップロードされます。</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>サムネイル ファイル</value>
@@ -2091,7 +2091,7 @@
     <value>{0} 個のファイルをアップロードしますか？</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - ファイルのアップロード</value>
+    <value>SonaShare - ファイルのアップロード</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>アップロード</value>
@@ -2104,7 +2104,7 @@
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>ファイル「{0}」にアクセスできません。
-個人フォルダー パスを変更するには、ShareX を管理者で実行してください。</value>
+個人フォルダー パスを変更するには、SonaShare を管理者で実行してください。</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>追加...</value>
@@ -2173,7 +2173,7 @@
     <value>キャプチャ後のアクションがないタスクは、クイックタスクメニューに区切りとして表示されます。</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - クイックタスクメニューエディター</value>
+    <value>SonaShare - クイックタスクメニューエディター</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>キャンセル</value>
@@ -2260,7 +2260,7 @@
     <value>スクリーンショットを{0}秒後に起動する</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - エラー</value>
+    <value>SonaShare - エラー</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>バックアップのエクスポート中にエラーが発生しました:
@@ -2271,15 +2271,15 @@
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>画面録画中はShareXを閉じることができません。
+    <value>画面録画中はSonaShareを閉じることができません。
 
 現在の画面録画を中止しますか？</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX はシステムトレイに最小化されています。</value>
+    <value>SonaShare はシステムトレイに最小化されています。</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>最新版のShareXです！</value>
+    <value>最新版のSonaShareです！</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>キャンセル</value>
@@ -2291,7 +2291,7 @@
     <value>短縮</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - URL の短縮</value>
+    <value>SonaShare - URL の短縮</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@
     <value>ゆったり</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>ShareX をダウンロードしていただきありがとうございます</value>
+    <value>SonaShare をダウンロードしていただきありがとうございます</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>システム設定を使用</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>ShareX へようこそ</value>
+    <value>SonaShare へようこそ</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>カスタムアップローダー「{0}」を追加しますか？</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - カスタムアップローダーの確認</value>
+    <value>SonaShare - カスタムアップローダーの確認</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>ファイルが存在しません:
@@ -3096,10 +3096,10 @@
     <value>影のオフセット:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - タスク設定</value>
+    <value>SonaShare - タスク設定</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - {0} のタスク設定</value>
+    <value>SonaShare - {0} のタスク設定</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>中央の十字線を表示</value>
@@ -3336,7 +3336,7 @@
     <value>ダウンロードしてアップロードする URL</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - URL のアップロード</value>
+    <value>SonaShare - URL のアップロード</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@
     <value>クリップボードのアップロードを再試行しますか？</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>アンチウィルスソフトやWindowsのフォルダアクセス権限により、ShareX の使用が阻止されている可能性があります。</value>
+    <value>アンチウィルスソフトやWindowsのフォルダアクセス権限により、SonaShare の使用が阻止されている可能性があります。</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>お使いのシステムの管理者がアップロード機能を無効にしています。</value>

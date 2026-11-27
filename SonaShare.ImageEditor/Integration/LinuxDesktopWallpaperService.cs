@@ -47,7 +47,7 @@ internal sealed class LinuxDesktopWallpaperService : IDesktopWallpaperService
         "/usr/local/bin"
     ];
 
-    private const string WallpaperConversionCacheDirectoryName = "sharex-imageeditor-wallpaper-cache";
+    private const string WallpaperConversionCacheDirectoryName = "sonashare-imageeditor-wallpaper-cache";
     private const int WallpaperConverterTimeoutMilliseconds = 15000;
     private const int GdkPixbufWallpaperSize = 4096;
     private static readonly object[] WallpaperConversionLocks = Enumerable.Range(0, 64).Select(_ => new object()).ToArray();

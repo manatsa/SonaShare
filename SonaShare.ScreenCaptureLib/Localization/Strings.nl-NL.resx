@@ -122,7 +122,7 @@
     <value>Bladeren naar ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Lagere waarden verbeteren de kwaliteit en vergroten het bestand. 0 is verliesvrij; 28 is de ShareX-standaard.</value>
+    <value>Lagere waarden verbeteren de kwaliteit en vergroten het bestand. 0 is verliesvrij; 28 is de SonaShare-standaard.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Annuleren</value>
@@ -395,7 +395,7 @@
     <value>Doelbitrate (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - Opties voor schermopname</value>
+    <value>SonaShare - Opties voor schermopname</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Afstemming</value>
@@ -482,7 +482,7 @@
     <value>Starten</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - Schermopname</value>
+    <value>SonaShare - Schermopname</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Onderrand automatisch negeren</value>
@@ -560,7 +560,7 @@
     <value>keer</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Scrollende opname</value>
+    <value>SonaShare - Scrollende opname</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Uploaden / Opslaan</value>

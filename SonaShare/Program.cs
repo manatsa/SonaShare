@@ -80,7 +80,7 @@ internal static class Program
 
     private static void Run(string[] args)
     {
-        DebugHelper.WriteLine("ShareX starting.");
+        DebugHelper.WriteLine("SonaShare starting.");
         DebugHelper.WriteLine("Version: " + ApplicationInfo.VersionText);
         DebugHelper.WriteLine("Build: " + ApplicationInfo.Build);
         DebugHelper.WriteLine("Command line: " + Environment.CommandLine);

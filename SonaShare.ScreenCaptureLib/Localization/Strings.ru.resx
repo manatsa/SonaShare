@@ -122,7 +122,7 @@
     <value>Выбрать ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Меньшие значения повышают качество и размер файла. 0 — без потерь; значение ShareX по умолчанию — 28.</value>
+    <value>Меньшие значения повышают качество и размер файла. 0 — без потерь; значение SonaShare по умолчанию — 28.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Отмена</value>
@@ -395,7 +395,7 @@
     <value>Целевой битрейт (кбит/с)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX — Параметры записи экрана</value>
+    <value>SonaShare — Параметры записи экрана</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Настройка</value>
@@ -482,7 +482,7 @@
     <value>Начать</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX — Запись экрана</value>
+    <value>SonaShare — Запись экрана</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Автоматически игнорировать нижний край</value>
@@ -560,7 +560,7 @@
     <value>раз</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX — Захват с прокруткой</value>
+    <value>SonaShare — Захват с прокруткой</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Отправить / Сохранить</value>

@@ -1300,7 +1300,7 @@
     <value>Dikey çevir</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" katmanları desteklemiyor. Bu biçimde düzleştirilmiş bir kopya mı kaydedilsin, yoksa katmanları korumak için ShareX Photo Editor projesi olarak mı kaydedilsin?</value>
+    <value>"{0}" katmanları desteklemiyor. Bu biçimde düzleştirilmiş bir kopya mı kaydedilsin, yoksa katmanları korumak için SonaShare Photo Editor projesi olarak mı kaydedilsin?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Serbest dönüştürme</value>
@@ -1909,7 +1909,7 @@
     <value>En arkaya gönder</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>ShareX'e gönder (yakalama sonrası görevler)</value>
+    <value>SonaShare'e gönder (yakalama sonrası görevler)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Yazı tipi boyutunu ayarla</value>
@@ -1927,7 +1927,7 @@
     <value>Şekil {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>ShareX ile paylaş</value>
+    <value>SonaShare ile paylaş</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Göster</value>
@@ -2047,7 +2047,7 @@
     <value>Katman bağlantısını kaldır</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>ShareX ile yükle</value>
+    <value>SonaShare ile yükle</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Dikey</value>
@@ -2830,10 +2830,10 @@
     <value>Dosya mevcut değil.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>"{0}" açılamadı çünkü geçerli bir ShareX Photo Editor projesi değil veya dosya hasarlı.</value>
+    <value>"{0}" açılamadı çünkü geçerli bir SonaShare Photo Editor projesi değil veya dosya hasarlı.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>ShareX Photo Editor projesi</value>
+    <value>SonaShare Photo Editor projesi</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>TIFF dışa aktarımı Windows gerektirir.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Belge: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotoğraf düzenleyici - ShareX</value>
+    <value>{0} - Fotoğraf düzenleyici - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Kaydetme</value>
@@ -3385,7 +3385,7 @@
     <value>Görünüm: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotoğraf düzenleyici</value>
+    <value>SonaShare - Fotoğraf düzenleyici</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Alt bölümler:</value>

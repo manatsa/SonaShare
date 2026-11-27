@@ -122,7 +122,7 @@
     <value>ffmpeg.exe 찾아보기</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>값이 낮을수록 품질과 파일 크기가 증가합니다. 0은 무손실이며 ShareX 기본값은 28입니다.</value>
+    <value>값이 낮을수록 품질과 파일 크기가 증가합니다. 0은 무손실이며 SonaShare 기본값은 28입니다.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>취소</value>
@@ -395,7 +395,7 @@
     <value>목표 비트 전송률(kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - 화면 녹화 옵션</value>
+    <value>SonaShare - 화면 녹화 옵션</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>튜닝</value>
@@ -482,7 +482,7 @@
     <value>시작</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - 화면 녹화</value>
+    <value>SonaShare - 화면 녹화</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>아래쪽 가장자리 자동 무시</value>
@@ -560,7 +560,7 @@
     <value>회</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - 스크롤 캡처</value>
+    <value>SonaShare - 스크롤 캡처</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>업로드 / 저장</value>

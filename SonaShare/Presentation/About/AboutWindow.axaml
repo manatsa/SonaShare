@@ -48,7 +48,7 @@
                                    VerticalAlignment="Top"
                                    Stretch="Uniform"/>
                             <TextBlock x:Name="BrandText"
-                                       Text="ShareX"
+                                       Text="SonaShare"
                                        Margin="0,225,0,0"
                                        HorizontalAlignment="Center"
                                        VerticalAlignment="Top"

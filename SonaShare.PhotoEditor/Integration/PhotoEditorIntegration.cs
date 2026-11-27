@@ -30,7 +30,7 @@ using SonaShare.PhotoEditor.UI.Commands;
 
 namespace SonaShare.PhotoEditor.Integration;
 
-/// <summary>Entry point used by ShareX to open the Photo editor. A single window hosts all open documents.</summary>
+/// <summary>Entry point used by SonaShare to open the Photo editor. A single window hosts all open documents.</summary>
 public static class PhotoEditorIntegration
 {
     private static PhotoEditorWindow? _window;

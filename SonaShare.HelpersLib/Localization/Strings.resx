@@ -365,7 +365,7 @@
     <value>Standard colors</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Color picker</value>
+    <value>SonaShare - Color picker</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Yellow %</value>
@@ -431,7 +431,7 @@
     <value>Install</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Download ShareX updates and other required files.</value>
+    <value>Download SonaShare updates and other required files.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Download</value>
@@ -443,12 +443,12 @@
     <value>Invalid digital signature</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows could not verify a valid digital signature for the downloaded installer. The file may have been modified or may not be an official ShareX installer.
+    <value>Windows could not verify a valid digital signature for the downloaded installer. The file may have been modified or may not be an official SonaShare installer.
 
 Do you still want to run it?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - File downloader</value>
+    <value>SonaShare - File downloader</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Absolute size</value>
@@ -505,7 +505,7 @@ Do you still want to run it?</value>
     <value>Send bug report</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Error</value>
+    <value>SonaShare - Error</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>An unexpected error occurred.</value>
@@ -670,7 +670,7 @@ Do you still want to run it?</value>
     <value>Drag and drop upload</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Exit ShareX</value>
+    <value>Exit SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Upload file</value>
@@ -898,7 +898,7 @@ Do you still want to run it?</value>
     <value>Open image</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Image viewer</value>
+    <value>SonaShare - Image viewer</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Big square</value>
@@ -922,7 +922,7 @@ Do you still want to run it?</value>
     <value>Input</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Cancel</value>
@@ -949,7 +949,7 @@ Do you still want to run it?</value>
     <value>Output</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Automatically detect</value>
@@ -1042,7 +1042,7 @@ Do you still want to run it?</value>
     <value>Preview...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Print options</value>
+    <value>SonaShare - Print options</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 Day</value>
@@ -1390,7 +1390,7 @@ Do you still want to run it?</value>
     <value>Update is available</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX update is available</value>
+    <value>SonaShare update is available</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>View changelog</value>

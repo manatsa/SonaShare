@@ -1300,7 +1300,7 @@
     <value>Oglindire pe verticală</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>„{0}” nu acceptă straturi. Salvați o copie aplatizată în acest format sau salvați ca proiect ShareX Photo Editor pentru a păstra straturile?</value>
+    <value>„{0}” nu acceptă straturi. Salvați o copie aplatizată în acest format sau salvați ca proiect SonaShare Photo Editor pentru a păstra straturile?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Transformare liberă</value>
@@ -1909,7 +1909,7 @@
     <value>Trimiteți în spate</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Trimiteți la ShareX (sarcini după captură)</value>
+    <value>Trimiteți la SonaShare (sarcini după captură)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Setați dimensiunea fontului</value>
@@ -1927,7 +1927,7 @@
     <value>Forma {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Partajați cu ShareX</value>
+    <value>Partajați cu SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Afișare</value>
@@ -2047,7 +2047,7 @@
     <value>Dezlegați straturile</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Încărcați cu ShareX</value>
+    <value>Încărcați cu SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertical</value>
@@ -2830,10 +2830,10 @@
     <value>Fișierul nu există.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>„{0}” nu a putut fi deschis, deoarece nu este un proiect ShareX Photo Editor valid sau fișierul este deteriorat.</value>
+    <value>„{0}” nu a putut fi deschis, deoarece nu este un proiect SonaShare Photo Editor valid sau fișierul este deteriorat.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>Proiect ShareX Photo Editor</value>
+    <value>Proiect SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>Exportul TIFF necesită Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Doc: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Editor foto - ShareX</value>
+    <value>{0} - Editor foto - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Nu salvați</value>
@@ -3385,7 +3385,7 @@
     <value>Vizualizare: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor foto</value>
+    <value>SonaShare - Editor foto</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Subdiviziuni:</value>

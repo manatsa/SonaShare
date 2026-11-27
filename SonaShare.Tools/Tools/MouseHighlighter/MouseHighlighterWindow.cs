@@ -42,7 +42,7 @@ public sealed class MouseHighlighterWindow : Window
     public MouseHighlighterWindow(MouseHighlighterOptions options, Action? settingsChanged)
     {
         _options = options;
-        Title = "ShareX - " + Strings.MouseHighlighter_Title;
+        Title = "SonaShare - " + Strings.MouseHighlighter_Title;
         Width = 620;
         Height = 690;
         MinWidth = 520;
@@ -104,7 +104,7 @@ public sealed class MouseHighlighterWindow : Window
         catch (Exception ex)
         {
             SonaShare.AvaloniaUI.MessageBox.Show(Strings.MouseHighlighter_StartFailed + " " + ex.Message,
-                "ShareX", SonaShare.AvaloniaUI.MessageBoxButtons.OK, SonaShare.AvaloniaUI.MessageBoxIcon.Error);
+                "SonaShare", SonaShare.AvaloniaUI.MessageBoxButtons.OK, SonaShare.AvaloniaUI.MessageBoxIcon.Error);
         }
     }
 

@@ -1300,7 +1300,7 @@
     <value>Překlopit svisle</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>„{0}“ nepodporuje vrstvy. Uložit sloučenou kopii v tomto formátu, nebo uložit jako projekt ShareX Photo Editor a zachovat vrstvy?</value>
+    <value>„{0}“ nepodporuje vrstvy. Uložit sloučenou kopii v tomto formátu, nebo uložit jako projekt SonaShare Photo Editor a zachovat vrstvy?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Volná transformace</value>
@@ -1909,7 +1909,7 @@
     <value>Do pozadí</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Odeslat do ShareX (úlohy po zachycení)</value>
+    <value>Odeslat do SonaShare (úlohy po zachycení)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Nastavit velikost písma</value>
@@ -1927,7 +1927,7 @@
     <value>Tvar {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Sdílet pomocí ShareX</value>
+    <value>Sdílet pomocí SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Zobrazit</value>
@@ -2047,7 +2047,7 @@
     <value>Odpojit vrstvy</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Nahrát pomocí ShareX</value>
+    <value>Nahrát pomocí SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Svisle</value>
@@ -2830,10 +2830,10 @@
     <value>Soubor neexistuje.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>„{0}“ nelze otevřít, protože to není platný projekt ShareX Photo Editor nebo je soubor poškozený.</value>
+    <value>„{0}“ nelze otevřít, protože to není platný projekt SonaShare Photo Editor nebo je soubor poškozený.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>Projekt ShareX Photo Editor</value>
+    <value>Projekt SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>Export do formátu TIFF vyžaduje Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Editor fotografií - ShareX</value>
+    <value>{0} - Editor fotografií - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Neukládat</value>
@@ -3385,7 +3385,7 @@
     <value>Zobrazení: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor fotografií</value>
+    <value>SonaShare - Editor fotografií</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Dílčí dělení:</value>

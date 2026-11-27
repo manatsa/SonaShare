@@ -1306,7 +1306,7 @@ Bảng nhớ tạm không chứa ảnh.</value>
     <value>Kích thước: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Trình chỉnh sửa hình ảnh</value>
+    <value>SonaShare - Trình chỉnh sửa hình ảnh</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Nền:</value>

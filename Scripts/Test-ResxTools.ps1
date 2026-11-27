@@ -58,7 +58,7 @@ Keep $filename$ &amp; text</value><comment>A multiline filename message.</commen
 </root>
 '@
 $reuseXml = '<root><data name="Reusable_Pause" xml:space="preserve"><value>Pause</value></data></root>'
-foreach ($projectName in @('ShareX', 'SonaShare.Tools'))
+foreach ($projectName in @('SonaShare', 'SonaShare.Tools'))
 {
     $folder = Join-Path $testRoot "$projectName/Localization"
     $null = [IO.Directory]::CreateDirectory($folder)
@@ -89,7 +89,7 @@ Assert ($found.Count -eq 1 -and $found[0]['source'] -ceq 'Pause') 'Lookup should
 Assert ($found[0]['translations']['tr'] -ceq 'Duraklat') 'Lookup should retrieve the selected culture'
 $message['translations']['fr'] = "Enregistrer {0}`nConserver `$filename`$ & l’image <originale>"
 $message['translations']['tr'] = "Kaydet {0}`n`$filename`$ & özgün <görüntü> korunsun"
-$pauseEntry['reuseFrom'] = @{ project = 'ShareX'; key = 'Reusable_Pause' }
+$pauseEntry['reuseFrom'] = @{ project = 'SonaShare'; key = 'Reusable_Pause' }
 Write-Json $batch
 $before = Get-Snapshot
 & $helper import -RepositoryRoot $testRoot -Path $batchPath -WhatIf | Out-Null

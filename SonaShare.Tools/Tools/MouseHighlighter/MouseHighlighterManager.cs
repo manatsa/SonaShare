@@ -67,7 +67,7 @@ public static class MouseHighlighterManager
             {
                 ToolsDiagnostics.ReportWarning(nameof(MouseHighlighterManager), "Could not start mouse highlighting.", ex);
                 SonaShare.AvaloniaUI.MessageBox.Show(Localization.Strings.MouseHighlighter_StartFailed + " " + ex.Message,
-                    "ShareX", SonaShare.AvaloniaUI.MessageBoxButtons.OK, SonaShare.AvaloniaUI.MessageBoxIcon.Error);
+                    "SonaShare", SonaShare.AvaloniaUI.MessageBoxButtons.OK, SonaShare.AvaloniaUI.MessageBoxIcon.Error);
             }
         });
     }
@@ -108,7 +108,7 @@ public static class MouseHighlighterManager
         AvaloniaBootstrapper.EnsureInitialized();
         return await Dispatcher.UIThread.InvokeAsync(() =>
         {
-            if (_shutdown) throw new InvalidOperationException("ShareX is closing.");
+            if (_shutdown) throw new InvalidOperationException("SonaShare is closing.");
             if (_recordingSession != null) throw new InvalidOperationException("Mouse highlighting is already recording.");
             RecordingSession session = new(options);
             _recordingSession = session;
@@ -147,7 +147,7 @@ public static class MouseHighlighterManager
         _recordingSession = null;
         StateChanged?.Invoke();
         SonaShare.AvaloniaUI.MessageBox.Show(Localization.Strings.MouseHighlighter_StartFailed + " " + exception.Message,
-            "ShareX", SonaShare.AvaloniaUI.MessageBoxButtons.OK, SonaShare.AvaloniaUI.MessageBoxIcon.Error);
+            "SonaShare", SonaShare.AvaloniaUI.MessageBoxButtons.OK, SonaShare.AvaloniaUI.MessageBoxIcon.Error);
     }
 
     private static void ApplyState()

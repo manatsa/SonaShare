@@ -58,7 +58,7 @@ public partial class ClipboardUploadWindow : Window
 
         InitializeComponent();
         RequestedThemeVariant = ThemeManager.GetCurrentTheme();
-        Title = $"ShareX - {Strings.ClipboardUploadWindow_ClipboardUpload}";
+        Title = $"SonaShare - {Strings.ClipboardUploadWindow_ClipboardUpload}";
         HeaderTitle.Text = Strings.ClipboardUploadWindow_ClipboardUpload;
         DontShowAgainCheckBox.IsVisible = showDontShowAgain;
 

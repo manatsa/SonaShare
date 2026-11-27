@@ -125,7 +125,7 @@
     <value>Gem</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX – Indstillinger for billedanalyse</value>
+    <value>SonaShare – Indstillinger for billedanalyse</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Test forbindelsen</value>
@@ -212,7 +212,7 @@
     <value>Vælg område...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX – Analysér billede</value>
+    <value>SonaShare – Analysér billede</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>Kunne ikke oprette GIF: {0}</value>
@@ -335,7 +335,7 @@
     <value>GIF-tidslinje og beskæringsvalg</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Beskæring af animerede GIF-filer</value>
+    <value>SonaShare - Beskæring af animerede GIF-filer</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Denne GIF indeholder en grafikblok med almindelig tekst, som den tabsfri beskæring ikke kan kopiere sikkert.</value>
@@ -396,7 +396,7 @@ Filsti: {0}</value>
     <value>Vælg et billede for at se en forhåndsvisning her.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX – Fjern baggrund</value>
+    <value>SonaShare – Fjern baggrund</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Det valgte vindue kunne ikke skiftes. {0}</value>
@@ -423,7 +423,7 @@ Filsti: {0}</value>
     <value>Vælg vindue</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX – Vindue uden kant</value>
+    <value>SonaShare – Vindue uden kant</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Skift igen for at gendanne den oprindelige kant og vinduesstørrelse.</value>
@@ -450,7 +450,7 @@ Filsti: {0}</value>
     <value>Bredde: {0} px | Højde: {1} px | Areal: {2} px | Omkreds: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX – Lineal</value>
+    <value>SonaShare – Lineal</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Indhold i Udklipsholder</value>
@@ -501,7 +501,7 @@ Filsti: {0}</value>
     <value>Opdater</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX – Udklipsholdervisning</value>
+    <value>SonaShare – Udklipsholdervisning</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>Indeks for {0}</value>
@@ -588,7 +588,7 @@ Filsti: {0}</value>
     <value>Vælg mappe at indeksere</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX – Mappeindeksering</value>
+    <value>SonaShare – Mappeindeksering</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Vis størrelser</value>
@@ -711,7 +711,7 @@ Filsti: {0}</value>
     <value>Anden fil</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX – Kontrolsumskontrol</value>
+    <value>SonaShare – Kontrolsumskontrol</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Stop</value>
@@ -801,7 +801,7 @@ Filsti: {0}</value>
     <value>Gem ikon som</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX – Ikonkonvertering</value>
+    <value>SonaShare – Ikonkonvertering</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Størrelser</value>
@@ -879,7 +879,7 @@ Filsti: {0}</value>
     <value>Orientering</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX – Billedkombinering</value>
+    <value>SonaShare – Billedkombinering</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Mellemrum</value>
@@ -930,7 +930,7 @@ Filsti: {0}</value>
     <value>Vælg Billede 1 og Billede 2 for at vise sammenligningseksemplet.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX – Billedsammenligning</value>
+    <value>SonaShare – Billedsammenligning</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Skyder</value>
@@ -1056,7 +1056,7 @@ Filsti: {0}</value>
     <value>Rækker</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX – Billedopdeling</value>
+    <value>SonaShare – Billedopdeling</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Del billede</value>
@@ -1113,7 +1113,7 @@ Filsti: {0}</value>
     <value>Output</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Billedminiaturegenerator</value>
+    <value>SonaShare – Billedminiaturegenerator</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Miniaturestørrelse</value>
@@ -1170,7 +1170,7 @@ Filsti: {0}</value>
     <value>{0:n0} mappe</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Genereret af ShareX Directory Indexer den {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Den seneste version kan hentes fra: {1}</value>
+    <value>Genereret af SonaShare Directory Indexer den {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Den seneste version kan hentes fra: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Klik på et kontrolelement for at undersøge det  |  Esc for at annullere</value>
@@ -1251,7 +1251,7 @@ Filsti: {0}</value>
     <value>Vælg vindue</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX – Inspicer vindue</value>
+    <value>SonaShare – Inspicer vindue</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Vinduesoplysninger</value>
@@ -1355,10 +1355,10 @@ Filsti: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX – Metadata</value>
+    <value>SonaShare – Metadata</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX – Metadata – {0}</value>
+    <value>SonaShare – Metadata – {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Annuller</value>
@@ -1439,7 +1439,7 @@ Filsti: {0}</value>
     <value>Rød</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX – Skærmtest</value>
+    <value>SonaShare – Skærmtest</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Hastighed</value>
@@ -1451,7 +1451,7 @@ Filsti: {0}</value>
     <value>Brug en gennemsigtig farve til at deaktivere den vedvarende fremhævning.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Aktiveres automatisk, når ShareX starter</value>
+    <value>Aktiveres automatisk, når SonaShare starter</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Cirkel fremhævning</value>
@@ -1616,7 +1616,7 @@ Filsti: {0}</value>
     <value>Interval</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Netværksovervågning</value>
+    <value>SonaShare - Netværksovervågning</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Start</value>
@@ -1703,7 +1703,7 @@ Filsti: {0}</value>
     <value>Adskil afsnit</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX – Optisk tekstgenkendelse</value>
+    <value>SonaShare – Optisk tekstgenkendelse</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>En linje</value>
@@ -1805,7 +1805,7 @@ Filsti: {0}</value>
     <value>Forskydning fra skærmkanten</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX – Indstillinger for Fastgør på skærmen</value>
+    <value>SonaShare – Indstillinger for Fastgør på skærmen</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Størrelse og uigennemsigtighed</value>
@@ -1841,7 +1841,7 @@ Filsti: {0}</value>
     <value>Vælg område...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX – Fastgør på skærmen</value>
+    <value>SonaShare – Fastgør på skærmen</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Luk</value>
@@ -1928,7 +1928,7 @@ Filsti: {0}</value>
     <value>Vælg et billede, der indeholder en QR-kode</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX – QR-kode</value>
+    <value>SonaShare – QR-kode</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Upload</value>
@@ -2048,7 +2048,7 @@ Filsti: {0}</value>
     <value>Tolerance: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX – Måling</value>
+    <value>SonaShare – Måling</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Vælg en video for at begynde.</value>
@@ -2141,7 +2141,7 @@ Filsti: {0}</value>
     <value>Resultat</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX – Videokonvertering</value>
+    <value>SonaShare – Videokonvertering</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Mindre fil</value>
@@ -2186,7 +2186,7 @@ Filsti: {0}</value>
     <value>Afspilningsposition</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Videoafspiller</value>
+    <value>SonaShare - Videoafspiller</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Slå lyden til</value>
@@ -2270,7 +2270,7 @@ Filsti: {0}</value>
     <value>Vælg video</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX – Videominiaturegenerator</value>
+    <value>SonaShare – Videominiaturegenerator</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Vis tidsstempler</value>
@@ -2372,7 +2372,7 @@ Filsti: {0}</value>
     <value>Videotidslinje og trimmarkering</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX – Videotrimmer</value>
+    <value>SonaShare – Videotrimmer</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Trimmetilstand:</value>

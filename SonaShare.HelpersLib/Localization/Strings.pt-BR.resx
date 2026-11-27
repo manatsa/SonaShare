@@ -365,7 +365,7 @@
     <value>Cores padrão</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Seletor de cores</value>
+    <value>SonaShare - Seletor de cores</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Amarelo %</value>
@@ -431,7 +431,7 @@
     <value>Instalar</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Baixe atualizações do ShareX e outros arquivos necessários.</value>
+    <value>Baixe atualizações do SonaShare e outros arquivos necessários.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Baixar</value>
@@ -443,12 +443,12 @@
     <value>Assinatura digital inválida</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>O Windows não conseguiu verificar uma assinatura digital válida para o instalador baixado. O arquivo pode ter sido modificado ou pode não ser um instalador oficial do ShareX.
+    <value>O Windows não conseguiu verificar uma assinatura digital válida para o instalador baixado. O arquivo pode ter sido modificado ou pode não ser um instalador oficial do SonaShare.
 
 Mesmo assim, deseja executá-lo?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Baixador de arquivos</value>
+    <value>SonaShare - Baixador de arquivos</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Tamanho absoluto</value>
@@ -505,7 +505,7 @@ Mesmo assim, deseja executá-lo?</value>
     <value>Enviar relatório de erro</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Erro</value>
+    <value>SonaShare - Erro</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Ocorreu um erro inesperado.</value>
@@ -670,7 +670,7 @@ Mesmo assim, deseja executá-lo?</value>
     <value>Upload de arrastar e soltar</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Sair do ShareX</value>
+    <value>Sair do SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Upload de arquivo</value>
@@ -898,7 +898,7 @@ Mesmo assim, deseja executá-lo?</value>
     <value>Abrir imagem</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Visualizador de imagens</value>
+    <value>SonaShare - Visualizador de imagens</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Quadrado grande</value>
@@ -922,7 +922,7 @@ Mesmo assim, deseja executá-lo?</value>
     <value>Entrada</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Cancelar</value>
@@ -949,7 +949,7 @@ Mesmo assim, deseja executá-lo?</value>
     <value>Saída</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Detectar automaticamente</value>
@@ -1042,7 +1042,7 @@ Mesmo assim, deseja executá-lo?</value>
     <value>Visualizar...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Opções de impressão</value>
+    <value>SonaShare - Opções de impressão</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 dia</value>
@@ -1390,7 +1390,7 @@ Mesmo assim, deseja executá-lo?</value>
     <value>Atualização disponível</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Atualização do ShareX disponível</value>
+    <value>Atualização do SonaShare disponível</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Ver registro de alterações</value>

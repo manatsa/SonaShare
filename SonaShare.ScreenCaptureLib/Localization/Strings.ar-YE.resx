@@ -122,7 +122,7 @@
     <value>استعراض للوصول إلى ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>تؤدي القيم الأقل إلى تحسين الجودة وزيادة حجم الملف. القيمة 0 بلا فقد؛ والقيمة الافتراضية في ShareX هي 28.</value>
+    <value>تؤدي القيم الأقل إلى تحسين الجودة وزيادة حجم الملف. القيمة 0 بلا فقد؛ والقيمة الافتراضية في SonaShare هي 28.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>إلغاء</value>
@@ -395,7 +395,7 @@
     <value>معدل البت المستهدف (كبت/ث)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - خيارات تسجيل الشاشة</value>
+    <value>SonaShare - خيارات تسجيل الشاشة</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>الضبط</value>
@@ -482,7 +482,7 @@
     <value>بدء</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - تسجيل الشاشة</value>
+    <value>SonaShare - تسجيل الشاشة</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>تجاهل الحافة السفلية تلقائيًا</value>
@@ -560,7 +560,7 @@
     <value>مرات</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - الالتقاط بالتمرير</value>
+    <value>SonaShare - الالتقاط بالتمرير</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>رفع / حفظ</value>

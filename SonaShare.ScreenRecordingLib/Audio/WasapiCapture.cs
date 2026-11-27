@@ -62,7 +62,7 @@ internal sealed unsafe class WasapiCapture : IDisposable
     {
         this.options = options;
         this.mixer = mixer;
-        thread = new Thread(Run) { IsBackground = true, Name = "ShareX WASAPI capture" };
+        thread = new Thread(Run) { IsBackground = true, Name = "SonaShare WASAPI capture" };
         thread.Start();
         try { prepared.Task.GetAwaiter().GetResult(); }
         catch { Dispose(); throw; }
@@ -103,8 +103,8 @@ internal sealed unsafe class WasapiCapture : IDisposable
                 cbSize = 0
             };
             const uint eventCallback = 0x00040000, loopbackFlag = 0x00020000, autoConvert = 0x80000000, srcQuality = 0x08000000, sessionHidden = 0x20000000;
-            // System audio is captured in its own hidden audio session. In ShareX's default session, muting or
-            // lowering ShareX in the Windows volume mixer would also silence the recording.
+            // System audio is captured in its own hidden audio session. In SonaShare's default session, muting or
+            // lowering SonaShare in the Windows volume mixer would also silence the recording.
             uint flags = eventCallback | autoConvert | srcQuality | (loopback ? loopbackFlag | sessionHidden : 0);
             Guid session = loopback ? Guid.NewGuid() : Guid.Empty;
             bool initialized = false;

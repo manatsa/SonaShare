@@ -325,10 +325,10 @@
     <value>تنظیمات</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - تاریخچه</value>
+    <value>SonaShare - تاریخچه</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - تاریخچه تصاویر</value>
+    <value>SonaShare - تاریخچه تصاویر</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>URL کوتاه‌شده</value>
@@ -576,7 +576,7 @@
     <value>ساعت روز</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - آمار</value>
+    <value>SonaShare - آمار</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>امروز</value>

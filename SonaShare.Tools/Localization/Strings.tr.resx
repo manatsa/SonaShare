@@ -125,7 +125,7 @@
     <value>Kaydet</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - Görüntü analizi seçenekleri</value>
+    <value>SonaShare - Görüntü analizi seçenekleri</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Bağlantıyı test et</value>
@@ -212,7 +212,7 @@
     <value>Bölge seç...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - Görüntüyü analiz et</value>
+    <value>SonaShare - Görüntüyü analiz et</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>GIF oluşturulamadı: {0}</value>
@@ -335,7 +335,7 @@
     <value>GIF zaman çizelgesi ve kırpma seçimi</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Animasyonlu GIF kırpıcı</value>
+    <value>SonaShare - Animasyonlu GIF kırpıcı</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Bu GIF, kayıpsız kırpıcının güvenle kopyalayamadığı bir düz metin grafik bloğu içeriyor.</value>
@@ -396,7 +396,7 @@ Dosya yolu: {0}</value>
     <value>Önizlemek için burada bir görüntü seçin.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - Arka Plan Kaldırıcı</value>
+    <value>SonaShare - Arka Plan Kaldırıcı</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Seçilen pencere değiştirilemedi. {0}</value>
@@ -423,7 +423,7 @@ Dosya yolu: {0}</value>
     <value>Pencere seç</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - Kenarlıksız Pencere</value>
+    <value>SonaShare - Kenarlıksız Pencere</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Özgün kenarlığı ve pencere boyutunu geri yüklemek için tekrar değiştirin.</value>
@@ -450,7 +450,7 @@ Dosya yolu: {0}</value>
     <value>Genişlik: {0} px | Yükseklik: {1} px | Alan: {2} px | Çevre: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - Cetvel</value>
+    <value>SonaShare - Cetvel</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Pano içeriği</value>
@@ -501,7 +501,7 @@ Dosya yolu: {0}</value>
     <value>Yenile</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - Pano Görüntüleyici</value>
+    <value>SonaShare - Pano Görüntüleyici</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>{0} dizini</value>
@@ -588,7 +588,7 @@ Dosya yolu: {0}</value>
     <value>Dizinlenecek klasörü seç</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - Dizin Oluşturucu</value>
+    <value>SonaShare - Dizin Oluşturucu</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Boyutları göster</value>
@@ -711,7 +711,7 @@ Dosya yolu: {0}</value>
     <value>İkinci dosya</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - Karma Denetleyici</value>
+    <value>SonaShare - Karma Denetleyici</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Durdur</value>
@@ -801,7 +801,7 @@ Dosya yolu: {0}</value>
     <value>Simgeyi farklı kaydet</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - Simge Dönüştürücü</value>
+    <value>SonaShare - Simge Dönüştürücü</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Boyutlar</value>
@@ -879,7 +879,7 @@ Dosya yolu: {0}</value>
     <value>Yön</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - Görüntü Birleştirici</value>
+    <value>SonaShare - Görüntü Birleştirici</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Aralık</value>
@@ -930,7 +930,7 @@ Dosya yolu: {0}</value>
     <value>Karşılaştırma önizlemesini göstermek için Görüntü 1 ve Görüntü 2'yi seçin.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - Görüntü Karşılaştırıcı</value>
+    <value>SonaShare - Görüntü Karşılaştırıcı</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Kaydırıcı</value>
@@ -1056,7 +1056,7 @@ Dosya yolu: {0}</value>
     <value>Satırlar</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - Görüntü Bölücü</value>
+    <value>SonaShare - Görüntü Bölücü</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Görüntüyü böl</value>
@@ -1113,7 +1113,7 @@ Dosya yolu: {0}</value>
     <value>Çıktı</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Görüntü Küçük Resim Oluşturucu</value>
+    <value>SonaShare - Görüntü Küçük Resim Oluşturucu</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Küçük resim boyutu</value>
@@ -1170,7 +1170,7 @@ Dosya yolu: {0}</value>
     <value>{0:n0} klasör</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>ShareX Dizin Oluşturucu tarafından {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'} tarihinde oluşturuldu. En son sürüm şuradan indirilebilir: {1}</value>
+    <value>SonaShare Dizin Oluşturucu tarafından {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'} tarihinde oluşturuldu. En son sürüm şuradan indirilebilir: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>İncelemek için bir denetime tıklayın  |  İptal etmek için Esc'ye basın</value>
@@ -1251,7 +1251,7 @@ Dosya yolu: {0}</value>
     <value>Pencere seç</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - Pencereyi İncele</value>
+    <value>SonaShare - Pencereyi İncele</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Pencere bilgileri</value>
@@ -1355,10 +1355,10 @@ Dosya yolu: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - Meta Veriler</value>
+    <value>SonaShare - Meta Veriler</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - Meta Veriler - {0}</value>
+    <value>SonaShare - Meta Veriler - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>İptal</value>
@@ -1439,7 +1439,7 @@ Dosya yolu: {0}</value>
     <value>Kırmızı</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - Monitör Testi</value>
+    <value>SonaShare - Monitör Testi</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Hız</value>
@@ -1451,7 +1451,7 @@ Dosya yolu: {0}</value>
     <value>Kalıcı vurguyu devre dışı bırakmak için şeffaf bir renk kullanın.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>ShareX başladığında otomatik olarak etkinleştir</value>
+    <value>SonaShare başladığında otomatik olarak etkinleştir</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Daire vurgusu</value>
@@ -1616,7 +1616,7 @@ Dosya yolu: {0}</value>
     <value>Aralık</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Ağ İzleyicisi</value>
+    <value>SonaShare - Ağ İzleyicisi</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Başlat</value>
@@ -1703,7 +1703,7 @@ Dosya yolu: {0}</value>
     <value>Paragrafları ayır</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - Optik Karakter Tanıma</value>
+    <value>SonaShare - Optik Karakter Tanıma</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>Tek satır</value>
@@ -1805,7 +1805,7 @@ Dosya yolu: {0}</value>
     <value>Ekran kenarı uzaklığı</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - Ekrana Sabitleme seçenekleri</value>
+    <value>SonaShare - Ekrana Sabitleme seçenekleri</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Boyut ve opaklık</value>
@@ -1841,7 +1841,7 @@ Dosya yolu: {0}</value>
     <value>Bölge seç...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - Ekrana Sabitle</value>
+    <value>SonaShare - Ekrana Sabitle</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Kapat</value>
@@ -1928,7 +1928,7 @@ Dosya yolu: {0}</value>
     <value>QR kodu içeren görüntüyü seçin</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - QR Kodu</value>
+    <value>SonaShare - QR Kodu</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Yükle</value>
@@ -2048,7 +2048,7 @@ Dosya yolu: {0}</value>
     <value>Tolerans: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - Ölçüm</value>
+    <value>SonaShare - Ölçüm</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Başlamak için bir video seçin.</value>
@@ -2141,7 +2141,7 @@ Dosya yolu: {0}</value>
     <value>Sonuç</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - Video Dönüştürücü</value>
+    <value>SonaShare - Video Dönüştürücü</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Daha küçük dosya</value>
@@ -2186,7 +2186,7 @@ Dosya yolu: {0}</value>
     <value>Oynatma konumu</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Video oynatıcı</value>
+    <value>SonaShare - Video oynatıcı</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Sesi aç</value>
@@ -2270,7 +2270,7 @@ Dosya yolu: {0}</value>
     <value>Video seç</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Video Küçük Resim Oluşturucu</value>
+    <value>SonaShare - Video Küçük Resim Oluşturucu</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Zaman damgalarını göster</value>
@@ -2372,7 +2372,7 @@ Dosya yolu: {0}</value>
     <value>Video zaman çizelgesi ve kırpma seçimi</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Video kırpıcı</value>
+    <value>SonaShare - Video kırpıcı</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Kırpma modu:</value>

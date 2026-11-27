@@ -325,10 +325,10 @@
     <value>설정</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - 기록</value>
+    <value>SonaShare - 기록</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - 이미지 기록</value>
+    <value>SonaShare - 이미지 기록</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>단축 URL</value>
@@ -576,7 +576,7 @@
     <value>시간대</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - 통계</value>
+    <value>SonaShare - 통계</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>오늘</value>

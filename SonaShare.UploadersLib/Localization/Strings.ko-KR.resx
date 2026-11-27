@@ -206,7 +206,7 @@
     <value>지원되지 않는 요청 형식: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX — 대상 설정</value>
+    <value>SonaShare — 대상 설정</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API 키:</value>
@@ -863,7 +863,7 @@
     <value>보내기</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX — 이메일 보내기</value>
+    <value>SonaShare — 이메일 보내기</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>제목</value>
@@ -1079,7 +1079,7 @@
     <value>취소</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX — 인증</value>
+    <value>SonaShare — 인증</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>브라우저에서 인증이 완료되기를 기다리는 중...</value>
@@ -1117,7 +1117,7 @@
     <value>ownCloud 호스트가 비어 있습니다.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX — 선택</value>
+    <value>SonaShare — 선택</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>결과</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX — 응답</value>
+    <value>SonaShare — 응답</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>단축 URL</value>
@@ -1370,7 +1370,7 @@
     <value>업로드할 텍스트를 입력하거나 붙여 넣으세요.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX — 텍스트 업로드</value>
+    <value>SonaShare — 텍스트 업로드</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>텍스트 업로드</value>
@@ -1493,7 +1493,7 @@
     <value>확인</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX — YouTube 비디오 옵션</value>
+    <value>SonaShare — YouTube 비디오 옵션</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>제목</value>

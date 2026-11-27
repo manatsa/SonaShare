@@ -54,7 +54,7 @@ namespace SonaShare
 
                     if (settings.AutoCleanupLogFiles)
                     {
-                        CleanupFolder(AppPaths.LogsFolder, "ShareX-Log-*.txt", keepFileCount);
+                        CleanupFolder(AppPaths.LogsFolder, "SonaShare-Log-*.txt", keepFileCount);
                     }
                 }
             }
@@ -96,13 +96,13 @@ namespace SonaShare
 
             if (!string.IsNullOrEmpty(tempFolder))
             {
-                string folderPath = Path.Combine(tempFolder, "ShareX");
+                string folderPath = Path.Combine(tempFolder, "SonaShare");
 
                 if (Directory.Exists(folderPath))
                 {
                     Directory.Delete(folderPath, true);
 
-                    DebugHelper.WriteLine($"ShareX temp folder cleaned: {folderPath}");
+                    DebugHelper.WriteLine($"SonaShare temp folder cleaned: {folderPath}");
                 }
             }
         }

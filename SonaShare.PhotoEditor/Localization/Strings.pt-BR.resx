@@ -1300,7 +1300,7 @@
     <value>Espelhar verticalmente</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" não suporta camadas. Salvar uma cópia achatada neste formato ou salvar como projeto do ShareX Photo Editor para manter as camadas?</value>
+    <value>"{0}" não suporta camadas. Salvar uma cópia achatada neste formato ou salvar como projeto do SonaShare Photo Editor para manter as camadas?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Transformação livre</value>
@@ -1909,7 +1909,7 @@
     <value>Enviar para trás</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Enviar ao ShareX (tarefas após a captura)</value>
+    <value>Enviar ao SonaShare (tarefas após a captura)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Definir tamanho da fonte</value>
@@ -1927,7 +1927,7 @@
     <value>Forma {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Compartilhar com o ShareX</value>
+    <value>Compartilhar com o SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Mostrar</value>
@@ -2047,7 +2047,7 @@
     <value>Desvincular camadas</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Enviar com o ShareX</value>
+    <value>Enviar com o SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Vertical</value>
@@ -2830,10 +2830,10 @@
     <value>O arquivo não existe.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>Não foi possível abrir "{0}" porque não é um projeto válido do ShareX Photo Editor ou o arquivo está danificado.</value>
+    <value>Não foi possível abrir "{0}" porque não é um projeto válido do SonaShare Photo Editor ou o arquivo está danificado.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>Projeto do ShareX Photo Editor</value>
+    <value>Projeto do SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>A exportação para TIFF requer o Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Doc: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Editor de fotos - ShareX</value>
+    <value>{0} - Editor de fotos - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Não salvar</value>
@@ -3385,7 +3385,7 @@
     <value>Visualização: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Editor de fotos</value>
+    <value>SonaShare - Editor de fotos</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Subdivisões:</value>

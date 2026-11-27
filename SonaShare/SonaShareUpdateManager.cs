@@ -33,7 +33,7 @@ namespace SonaShare
 
         public override GitHubUpdateChecker CreateUpdateChecker()
         {
-            // SonaShare checks its own GitHub releases, never upstream ShareX releases.
+            // SonaShare checks its own GitHub releases, never upstream SonaShare releases.
             // SonaShare ships as a zip, so updates always open the release download in the browser.
             return new GitHubUpdateChecker(Links.GitHubOwner, Links.GitHubRepo)
             {

@@ -65,7 +65,7 @@
     <value>Ricerca aggiornamenti...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Copyright © 2007–2026 Team ShareX</value>
+    <value>Copyright © 2007–2026 Team SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Dona</value>
@@ -77,7 +77,7 @@
     <value>Versione Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>È disponibile una versione più recente di ShareX</value>
+    <value>È disponibile una versione più recente di SonaShare</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>Informativa sulla privacy</value>
@@ -92,10 +92,10 @@
     <value>Team</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - Informazioni</value>
+    <value>SonaShare - Informazioni</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX è aggiornato.</value>
+    <value>SonaShare è aggiornato.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>Controllo degli aggiornamenti non riuscito.</value>
@@ -128,7 +128,7 @@
     <value>Separatore</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Modifica barra delle azioni</value>
+    <value>SonaShare - Modifica barra delle azioni</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Chiudi</value>
@@ -143,7 +143,7 @@
     <value>Blocca posizione</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>Apri all’avvio di ShareX</value>
+    <value>Apri all’avvio di SonaShare</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>Sempre in primo piano</value>
@@ -152,7 +152,7 @@
     <value>Trascina per spostare; clic destro per il menu</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - Barra delle azioni</value>
+    <value>SonaShare - Barra delle azioni</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>Dopo il caricamento</value>
@@ -230,7 +230,7 @@
     <value>Controlla il contenuto acquisito e scegli cosa fare dopo.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Dopo l’acquisizione</value>
+    <value>SonaShare - Dopo l’acquisizione</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>Formati degli appunti</value>
@@ -272,13 +272,13 @@
     <value>Apri collegamento</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Dopo il caricamento</value>
+    <value>SonaShare - Dopo il caricamento</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Caricamento completato</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>Vuoi reimpostare le impostazioni di ShareX?</value>
+    <value>Vuoi reimpostare le impostazioni di SonaShare?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>Avviaup has been disabled by your organization</value>
@@ -290,10 +290,10 @@
     <value>Avviaup has been enabled by your organization</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Esegui ShareX all'Avvio di Windows</value>
+    <value>Esegui SonaShare all'Avvio di Windows</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>Riavviare ShareX da Steam per applicare i cambiamenti.</value>
+    <value>Riavviare SonaShare da Steam per applicare i cambiamenti.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>Colore principale</value>
@@ -395,7 +395,7 @@
     <value>Scegli percorso cartella schermate</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>Scegli percorso cartella personale ShareX</value>
+    <value>Scegli percorso cartella personale SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Estensione Chrome</value>
@@ -494,7 +494,7 @@
     <value>Esporta e importa</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>Esporta backup ShareX</value>
+    <value>Esporta backup SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>Esportazione backup...</value>
@@ -551,7 +551,7 @@
     <value>Importa...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>Importa backup ShareX</value>
+    <value>Importa backup SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>Importazione backup...</value>
@@ -563,10 +563,10 @@
     <value>Installa build di sviluppo...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>Installa estensione ShareX per Chrome...</value>
+    <value>Installa estensione SonaShare per Chrome...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>Installa componente aggiuntivo ShareX per Firefox...</value>
+    <value>Installa componente aggiuntivo SonaShare per Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>Integrazione</value>
@@ -662,7 +662,7 @@
     <value>Riavvia ora</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>Riavvia ShareX per applicare questa modifica.</value>
+    <value>Riavvia SonaShare per applicare questa modifica.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>Fai clic destro per inserire una variabile.</value>
@@ -695,10 +695,10 @@
     <value>Impostazioni reimpostate.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>Backup ShareX</value>
+    <value>Backup SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>Cartella personale ShareX</value>
+    <value>Cartella personale SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>Mostra il visualizzatore del contenuto degli appunti</value>
@@ -707,10 +707,10 @@
     <value>Mostra colonne</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Mostra pulsante "Modifica nell'editor di immagini di ShareX" nel menu contestuale di Esplora file</value>
+    <value>Mostra pulsante "Modifica nell'editor di immagini di SonaShare" nel menu contestuale di Esplora file</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Mostra pulsante "Modifica nell'editor di foto di ShareX" nel menu contestuale di Esplora file</value>
+    <value>Mostra pulsante "Modifica nell'editor di foto di SonaShare" nel menu contestuale di Esplora file</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Chiedi conferma prima di eliminare i file</value>
@@ -737,7 +737,7 @@
     <value>Mostra attività recenti nel menu dell'area di notifica</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Mostra ShareX nel menu "Invia a"</value>
+    <value>Mostra SonaShare nel menu "Invia a"</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Mostra titolo</value>
@@ -746,7 +746,7 @@
     <value>Mostra icona nell'area di notifica</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Mostra pulsante "Carica con ShareX" nel menu contestuale di Esplora file</value>
+    <value>Mostra pulsante "Carica con SonaShare" nel menu contestuale di Esplora file</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Limite caricamenti simultanei:</value>
@@ -860,16 +860,16 @@
     <value>Usa una configurazione degli uploader specifica del computer</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>Usa icona ShareX bianca</value>
+    <value>Usa icona SonaShare bianca</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Nome utente:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>Quando ShareX è aperto, mostra "In gioco" in Steam</value>
+    <value>Quando SonaShare è aperto, mostra "In gioco" in Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Impostazioni applicazione</value>
+    <value>SonaShare - Impostazioni applicazione</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>Arresta</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Acquisizione automatica</value>
+    <value>SonaShare - Acquisizione automatica</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>Attendi il completamento delle attività</value>
@@ -944,7 +944,7 @@
     <value>Anteprima non disponibile</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Prima del caricamento</value>
+    <value>SonaShare - Prima del caricamento</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Carica</value>
@@ -1034,13 +1034,13 @@
     <value>Chiudi</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Conferma</value>
+    <value>SonaShare - Conferma</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>Crea un uploader personalizzato o importa un file .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Uploader personalizzato ShareX</value>
+    <value>Uploader personalizzato SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>URL di eliminazione</value>
@@ -1229,7 +1229,7 @@
     <value>Input di testo o URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>Test di caricamento testo ShareX</value>
+    <value>Test di caricamento testo SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Uploader di testo</value>
@@ -1238,7 +1238,7 @@
     <value>URL miniatura</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - Impostazioni uploader personalizzati</value>
+    <value>SonaShare - Impostazioni uploader personalizzati</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>Servizio di condivisione URL</value>
@@ -1298,7 +1298,7 @@
     <value>Percorso di avvio:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - Registro di debug</value>
+    <value>SonaShare - Registro di debug</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>Carica</value>
@@ -1346,13 +1346,13 @@
     <value>File di testo</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - Diagnostica schermi</value>
+    <value>SonaShare - Diagnostica schermi</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>Rilascia qui</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Caricamento tramite trascinamento</value>
+    <value>SonaShare - Caricamento tramite trascinamento</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Errore</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg mancante</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg incluso con ShareX supporta solo sistemi operativi a 64 bit.</value>
+    <value>FFmpeg incluso con SonaShare supporta solo sistemi operativi a 64 bit.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>FFmpeg errore</value>
@@ -1385,7 +1385,7 @@
     <value>Esiste già un file con questo nome</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Scegli un nuovo nome file o indica come deve procedere ShareX.</value>
+    <value>Scegli un nuovo nome file o indica come deve procedere SonaShare.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Nuovo nome file</value>
@@ -1394,7 +1394,7 @@
     <value>Sovrascrivi</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - Come deve essere salvato il file?</value>
+    <value>SonaShare - Come deve essere salvato il file?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>Usa il nuovo nome</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e riavvia ShareX.</value>
+Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e riavvia SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>scorciatoia</value>
@@ -1470,7 +1470,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Ripristina</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Tutte le scorciatoie e le relative impostazioni attività personalizzate verranno sostituite con i valori predefiniti di ShareX.</value>
+    <value>Tutte le scorciatoie e le relative impostazioni attività personalizzate verranno sostituite con i valori predefiniti di SonaShare.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>Ripristinare le scorciatoie?</value>
@@ -1485,7 +1485,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Questa attività ha impostazioni personalizzate</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Impostazioni delle scorciatoie</value>
+    <value>SonaShare - Impostazioni delle scorciatoie</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>Puoi modificarlo in qualsiasi momento nelle impostazioni dell'applicazione.</value>
@@ -1497,7 +1497,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Icone a linee pulite che seguono i colori del tuo tema.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX ha nuove icone. Scegli l'aspetto che preferisci.</value>
+    <value>SonaShare ha nuove icone. Scegli l'aspetto che preferisci.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>Scegli le tue icone</value>
@@ -1506,13 +1506,13 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Could not write immagine to percorso:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>Modifica nell'editor di immagini di ShareX</value>
+    <value>Modifica nell'editor di immagini di SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>Modifica nell'editor di foto di ShareX</value>
+    <value>Modifica nell'editor di foto di SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>Carica con ShareX</value>
+    <value>Carica con SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Annulla</value>
@@ -1527,7 +1527,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Stai per caricare un file di grandi dimensioni.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - Caricamento di un file grande</value>
+    <value>SonaShare - Caricamento di un file grande</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>Il log di debug può contenere informazioni sensibili. Continuare?</value>
@@ -1632,7 +1632,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Fatto</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>Segui ShareX...</value>
+    <value>Segui SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>Fullschermo</value>
@@ -1782,7 +1782,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Mostra registro di debug...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>Mostra ShareX</value>
+    <value>Mostra SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Statistiche...</value>
@@ -1926,7 +1926,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Percorso File</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>I file rilasciati qui verranno caricati da ShareX.</value>
+    <value>I file rilasciati qui verranno caricati da SonaShare.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Cartella</value>
@@ -2019,7 +2019,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Condividi URL selezionato</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>Tasti di scelta rapida di ShareX</value>
+    <value>Tasti di scelta rapida di SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Abbrevia URL selezionato</value>
@@ -2049,7 +2049,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Testo</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>Il testo rilasciato qui verrà caricato da ShareX.</value>
+    <value>Il testo rilasciato qui verrà caricato da SonaShare.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>File miniatura</value>
@@ -2091,7 +2091,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
     <value>Caricare {0} file?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Carica file</value>
+    <value>SonaShare - Carica file</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Carica</value>
@@ -2104,7 +2104,7 @@ Selezione una scorciatoia diversa o chiudi l'applicazione che crea conflitto e r
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>Impossibile accedere al file "{0}".
-Esegui ShareX come amministratore per cambiare il percorso della cartella personale.</value>
+Esegui SonaShare come amministratore per cambiare il percorso della cartella personale.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Aggiungi...</value>
@@ -2173,7 +2173,7 @@ Esegui ShareX come amministratore per cambiare il percorso della cartella person
     <value>Un’attività senza azioni successive all’acquisizione appare come separatore nel menu Attività rapide.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Editor del menu Attività rapide</value>
+    <value>SonaShare - Editor del menu Attività rapide</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>Annulla</value>
@@ -2260,7 +2260,7 @@ Esegui ShareX come amministratore per cambiare il percorso della cartella person
     <value>Schermoshot delay: {0}s</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - Errore</value>
+    <value>SonaShare - Errore</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>Errore durante l''esportazione del backup:
@@ -2271,15 +2271,15 @@ Esegui ShareX come amministratore per cambiare il percorso della cartella person
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX cannot be closed while registrazione schermo is active.
+    <value>SonaShare cannot be closed while registrazione schermo is active.
 
 Do you want to abort the active registrazione schermo?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX è ridotto nell'area di notifica.</value>
+    <value>SonaShare è ridotto nell'area di notifica.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX è aggiornato!</value>
+    <value>SonaShare è aggiornato!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>Annulla</value>
@@ -2291,7 +2291,7 @@ Do you want to abort the active registrazione schermo?</value>
     <value>Abbrevia</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - Abbrevia URL</value>
+    <value>SonaShare - Abbrevia URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@ Do you want to abort the active registrazione schermo?</value>
     <value>Ampia</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>Grazie per aver scaricato ShareX</value>
+    <value>Grazie per aver scaricato SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>Usa impostazione di sistema</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>Benvenuto in ShareX</value>
+    <value>Benvenuto in SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>Aggiungere l''uploader personalizzato "{0}"?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - Conferma uploader personalizzato</value>
+    <value>SonaShare - Conferma uploader personalizzato</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>Il file non esiste:
@@ -3096,10 +3096,10 @@ Do you want to abort the active registrazione schermo?</value>
     <value>Offset ombra:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - Impostazioni attività</value>
+    <value>SonaShare - Impostazioni attività</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - Impostazioni attività per {0}</value>
+    <value>SonaShare - Impostazioni attività per {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>Mostra mirino centrale</value>
@@ -3336,7 +3336,7 @@ Do you want to abort the active registrazione schermo?</value>
     <value>URL da scaricare e caricare</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Caricamento URL</value>
+    <value>SonaShare - Caricamento URL</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@ You can later disable it from "After acquisizione tasks" menu.</value>
     <value>Would you like to retry appunti caricamento?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Your anti-virus software or the controlled cartella access feature in Finestras could be blocking ShareX.</value>
+    <value>Your anti-virus software or the controlled cartella access feature in Finestras could be blocking SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Your system admin disabled the caricamento feature.</value>

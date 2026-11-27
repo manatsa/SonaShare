@@ -325,10 +325,10 @@
     <value>Ustawienia</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - Historia</value>
+    <value>SonaShare - Historia</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - Historia obrazów</value>
+    <value>SonaShare - Historia obrazów</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>Skrócony link</value>
@@ -576,7 +576,7 @@
     <value>Pora dnia</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Statystyki</value>
+    <value>SonaShare - Statystyki</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Dzisiaj</value>

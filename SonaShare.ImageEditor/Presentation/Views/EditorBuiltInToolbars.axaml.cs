@@ -85,7 +85,7 @@ public partial class EditorBuiltInToolbars : UserControl
         _topToolbarOffset = options != null
             ? new Point(SanitizeOffset(options.TopToolbarOffsetX), SanitizeOffset(options.TopToolbarOffsetY))
             : default;
-        // Compact mode follows the ShareX 21 editor: one short toolbar row and a smaller bottom bar.
+        // Compact mode follows the SonaShare 21 editor: one short toolbar row and a smaller bottom bar.
         bool compact = options?.CompactToolbar ?? false;
         AnnotationToolbar.IsCompact = compact;
         AnnotationToolbar.InlineToolOptions = compact;

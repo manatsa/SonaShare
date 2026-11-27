@@ -65,7 +65,7 @@
     <value>בודק עדכונים...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>זכויות יוצרים © 2007–2026 צוות ShareX</value>
+    <value>זכויות יוצרים © 2007–2026 צוות SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>תרומה</value>
@@ -77,7 +77,7 @@
     <value>גרסת Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>זמינה גרסה חדשה יותר של ShareX</value>
+    <value>זמינה גרסה חדשה יותר של SonaShare</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>מדיניות פרטיות</value>
@@ -92,10 +92,10 @@
     <value>צוות</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - אודות</value>
+    <value>SonaShare - אודות</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX מעודכן.</value>
+    <value>SonaShare מעודכן.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>בדיקת העדכונים נכשלה.</value>
@@ -128,7 +128,7 @@
     <value>מפריד</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - עריכת סרגל הפעולות</value>
+    <value>SonaShare - עריכת סרגל הפעולות</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>סגור</value>
@@ -143,7 +143,7 @@
     <value>נעל מיקום</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>פתח בעת הפעלת ShareX</value>
+    <value>פתח בעת הפעלת SonaShare</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>הישאר מעל הכול</value>
@@ -152,7 +152,7 @@
     <value>גרור כדי להזיז; לחץ לחיצה ימנית לפתיחת התפריט</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - סרגל פעולות</value>
+    <value>SonaShare - סרגל פעולות</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>לאחר ההעלאה</value>
@@ -230,7 +230,7 @@
     <value>בדוק את התוכן שנלכד ובחר מה יקרה בהמשך.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - לאחר הלכידה</value>
+    <value>SonaShare - לאחר הלכידה</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>תבניות הלוח</value>
@@ -272,13 +272,13 @@
     <value>פתח קישור</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - לאחר ההעלאה</value>
+    <value>SonaShare - לאחר ההעלאה</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>ההעלאה הושלמה</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>האם תרצה לאפס את הגדרות ShareX?</value>
+    <value>האם תרצה לאפס את הגדרות SonaShare?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>האתחול הושבת על ידי הארגון שלך</value>
@@ -290,10 +290,10 @@
     <value>האתחול הופעל על ידי הארגון שלך</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>הפעל את ShareX בעת עליית Windows</value>
+    <value>הפעל את SonaShare בעת עליית Windows</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>כדי שההגדרות ייכנסו לתוקף, יש לפתוח מחדש את ShareX מ-Steam.</value>
+    <value>כדי שההגדרות ייכנסו לתוקף, יש לפתוח מחדש את SonaShare מ-Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>צבע הדגשה</value>
@@ -395,7 +395,7 @@
     <value>בחירת נתיב לתיקיית צילומי המסך</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>בחירת נתיב לתיקייה האישית של ShareX</value>
+    <value>בחירת נתיב לתיקייה האישית של SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>תוסף Chrome</value>
@@ -494,7 +494,7 @@
     <value>ייצוא וייבוא</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>ייצוא גיבוי ShareX</value>
+    <value>ייצוא גיבוי SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>מייצא גיבוי...</value>
@@ -551,7 +551,7 @@
     <value>ייבוא...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>ייבוא גיבוי ShareX</value>
+    <value>ייבוא גיבוי SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>מייבא גיבוי...</value>
@@ -563,10 +563,10 @@
     <value>התקן את ה-dev build...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>התקן את תוסף ShareX ל-Chrome...</value>
+    <value>התקן את תוסף SonaShare ל-Chrome...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>התקן את תוסף ShareX ל-Firefox...</value>
+    <value>התקן את תוסף SonaShare ל-Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>אינטגרציה</value>
@@ -662,7 +662,7 @@
     <value>הפעלה מחדש כעת</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>יש להפעיל מחדש את ShareX כדי להחיל שינוי זה.</value>
+    <value>יש להפעיל מחדש את SonaShare כדי להחיל שינוי זה.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>לחיצה ימנית להוספת משתנה.</value>
@@ -695,10 +695,10 @@
     <value>ההגדרות אופסו.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>גיבוי ShareX</value>
+    <value>גיבוי SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>התיקייה האישית של ShareX</value>
+    <value>התיקייה האישית של SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>הצג את מציג תוכן הלוח</value>
@@ -707,10 +707,10 @@
     <value>הצג עמודות</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>הצג את כפתור "ערוך בעורך התמונה של ShareX" בתפריט ההקשר של סייר הקבצים</value>
+    <value>הצג את כפתור "ערוך בעורך התמונה של SonaShare" בתפריט ההקשר של סייר הקבצים</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>הצג את כפתור "ערוך בעורך התמונות של ShareX" בתפריט ההקשר של סייר הקבצים</value>
+    <value>הצג את כפתור "ערוך בעורך התמונות של SonaShare" בתפריט ההקשר של סייר הקבצים</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>בקש אישור לפני מחיקת קבצים</value>
@@ -737,7 +737,7 @@
     <value>הצג משימות אחרונות בתפריט המגש</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>הצג את ShareX בתפריט "שלח אל"</value>
+    <value>הצג את SonaShare בתפריט "שלח אל"</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>הצג כותרת</value>
@@ -746,7 +746,7 @@
     <value>הצג סמל מגש</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>הצג את כפתור "העלה עם ShareX" בתפריט ההקשר של סייר הקבצים</value>
+    <value>הצג את כפתור "העלה עם SonaShare" בתפריט ההקשר של סייר הקבצים</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>מגבלת העלאה סימולטנית:</value>
@@ -860,16 +860,16 @@
     <value>השתמש בתצורת שירותי העלאה ייחודית למחשב</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>השתמש בסמל ShareX לבן</value>
+    <value>השתמש בסמל SonaShare לבן</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>שם משתמש:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>בזמן ש-ShareX פתוח, הצג את "In-App" ב-Steam</value>
+    <value>בזמן ש-SonaShare פתוח, הצג את "In-App" ב-Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - הגדרות יישום</value>
+    <value>SonaShare - הגדרות יישום</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>עצור</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - לכידה אוטומטית</value>
+    <value>SonaShare - לכידה אוטומטית</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>המתן עד להשלמת המשימות</value>
@@ -944,7 +944,7 @@
     <value>אין תצוגה מקדימה</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - לפני ההעלאה</value>
+    <value>SonaShare - לפני ההעלאה</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>העלאה</value>
@@ -1034,13 +1034,13 @@
     <value>סגירה</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - אישור</value>
+    <value>SonaShare - אישור</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>צור מעלה מותאם אישית או ייבא קובץ .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>מעלה מותאם אישית של ShareX</value>
+    <value>מעלה מותאם אישית של SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>כתובת URL למחיקה</value>
@@ -1229,7 +1229,7 @@
     <value>קלט טקסט או URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>בדיקת העלאת טקסט של ShareX</value>
+    <value>בדיקת העלאת טקסט של SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>מעלה טקסט</value>
@@ -1238,7 +1238,7 @@
     <value>כתובת URL של תמונה ממוזערת</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - הגדרות מעלה מותאם אישית</value>
+    <value>SonaShare - הגדרות מעלה מותאם אישית</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>שירות שיתוף כתובות URL</value>
@@ -1298,7 +1298,7 @@
     <value>נתיב הפעלה:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - יומן איתור באגים</value>
+    <value>SonaShare - יומן איתור באגים</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>העלאה</value>
@@ -1346,13 +1346,13 @@
     <value>קובץ טקסט</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - אבחון תצוגה</value>
+    <value>SonaShare - אבחון תצוגה</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>שחרר כאן</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - העלאה בגרירה ושחרור</value>
+    <value>SonaShare - העלאה בגרירה ושחרור</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>שגיאה</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg חסר</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg שמגיע עם ShareX תומך רק במערכות הפעלה של 64 סיביות.</value>
+    <value>FFmpeg שמגיע עם SonaShare תומך רק במערכות הפעלה של 64 סיביות.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>שגיאת FFmpeg</value>
@@ -1385,7 +1385,7 @@
     <value>כבר קיים קובץ בשם זה</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>בחר שם קובץ חדש או קבע כיצד ShareX ימשיך.</value>
+    <value>בחר שם קובץ חדש או קבע כיצד SonaShare ימשיך.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>שם קובץ חדש</value>
@@ -1394,7 +1394,7 @@
     <value>החלף</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - כיצד לשמור את הקובץ?</value>
+    <value>SonaShare - כיצד לשמור את הקובץ?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>השתמש בשם החדש</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-אנא בחר מקש קיצור אחר או צא מהיישום המתנגש ופתח מחדש את ShareX.</value>
+אנא בחר מקש קיצור אחר או צא מהיישום המתנגש ופתח מחדש את SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>קיצור מקש</value>
@@ -1470,7 +1470,7 @@
     <value>אפס</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>כל מקשי הקיצור והגדרות המשימה המותאמות שלהם יוחלפו בברירות המחדל של ShareX.</value>
+    <value>כל מקשי הקיצור והגדרות המשימה המותאמות שלהם יוחלפו בברירות המחדל של SonaShare.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>לאפס את מקשי הקיצור?</value>
@@ -1485,7 +1485,7 @@
     <value>למשימה זו יש הגדרות מותאמות אישית</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - הגדרות מקשי קיצור</value>
+    <value>SonaShare - הגדרות מקשי קיצור</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>ניתן לשנות זאת בכל עת בהגדרות היישום.</value>
@@ -1497,7 +1497,7 @@
     <value>סמלי קו נקיים שתואמים לצבעי ערכת הנושא שלך.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ל-ShareX יש סמלים חדשים. בחר את המראה המועדף עליך.</value>
+    <value>ל-SonaShare יש סמלים חדשים. בחר את המראה המועדף עליך.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>בחר את הסמלים שלך</value>
@@ -1506,13 +1506,13 @@
     <value>לא ניתן היה לכתוב תמונה לנתיב:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>ערוך בעורך התמונה של ShareX</value>
+    <value>ערוך בעורך התמונה של SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>ערוך בעורך התמונות של ShareX</value>
+    <value>ערוך בעורך התמונות של SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>העלה עם ShareX</value>
+    <value>העלה עם SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>ביטול</value>
@@ -1527,7 +1527,7 @@
     <value>אתה מנסה להעלות קובץ גדול.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - העלאת קובץ גדול</value>
+    <value>SonaShare - העלאת קובץ גדול</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>יומן הדיבאג עלול להכיל מידע רגיש. האם אתה בטוח שאתה רוצה להמשיך?</value>
@@ -1632,7 +1632,7 @@
     <value>בוצע</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>עקוב אחר ShareX...</value>
+    <value>עקוב אחר SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>מסך מלא</value>
@@ -1782,7 +1782,7 @@
     <value>הצג יומן איתור באגים...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>הצג את ShareX</value>
+    <value>הצג את SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>סטטיסטיקה...</value>
@@ -1926,7 +1926,7 @@
     <value>נתיב קובץ</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>קבצים שיושלכו כאן יועלו באמצעות ShareX.</value>
+    <value>קבצים שיושלכו כאן יועלו באמצעות SonaShare.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>תיקייה</value>
@@ -2019,7 +2019,7 @@
     <value>שתף כתובת URL נבחרת</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>מקשי קיצור של ShareX</value>
+    <value>מקשי קיצור של SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>קצר כתובת URL נבחרת</value>
@@ -2049,7 +2049,7 @@
     <value>טקסט</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>טקסט שיושלך כאן יועלה באמצעות ShareX.</value>
+    <value>טקסט שיושלך כאן יועלה באמצעות SonaShare.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>קובץ תמונה ממוזערת</value>
@@ -2091,7 +2091,7 @@
     <value>האם להעלות {0} קבצים?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - העלאת קבצים</value>
+    <value>SonaShare - העלאת קבצים</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>העלה</value>
@@ -2104,7 +2104,7 @@
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>לא יכול לגשת לקובץ "{0}".
-אנא הפעל את ShareX כמנהל כדי לשנות את נתיב התיקייה האישית.</value>
+אנא הפעל את SonaShare כמנהל כדי לשנות את נתיב התיקייה האישית.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>הוסף...</value>
@@ -2173,7 +2173,7 @@
     <value>משימה ללא פעולות לאחר לכידה מופיעה כמפריד בתפריט המשימות המהירות.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - עורך תפריט משימות מהירות</value>
+    <value>SonaShare - עורך תפריט משימות מהירות</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>ביטול</value>
@@ -2260,7 +2260,7 @@
     <value>השהייה בצילום מסך: {0} שניות</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - שגיאה</value>
+    <value>SonaShare - שגיאה</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>שגיאה בייצוא הגיבוי:
@@ -2271,15 +2271,15 @@
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>לא ניתן לסגור את ShareX בזמן שהקלטת מסך פעילה.
+    <value>לא ניתן לסגור את SonaShare בזמן שהקלטת מסך פעילה.
 
 האם ברצונך לבטל את הקלטת המסך הפעילה?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX ממוזער למגש המערכת.</value>
+    <value>SonaShare ממוזער למגש המערכת.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX מעודכן עם הגרסה החדשה ביותר!</value>
+    <value>SonaShare מעודכן עם הגרסה החדשה ביותר!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>ביטול</value>
@@ -2291,7 +2291,7 @@
     <value>קצר</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - קיצור כתובת URL</value>
+    <value>SonaShare - קיצור כתובת URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>כתובת URL</value>
@@ -2309,19 +2309,19 @@
     <value>מרווח</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>תודה שהורדת את ShareX</value>
+    <value>תודה שהורדת את SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>שימוש בהגדרת המערכת</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>ברוכים הבאים ל-ShareX</value>
+    <value>ברוכים הבאים ל-SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>להוסיף את המעלה המותאם אישית "{0}"?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - אישור מעלה מותאם אישית</value>
+    <value>SonaShare - אישור מעלה מותאם אישית</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>הקובץ אינו קיים:
@@ -3096,10 +3096,10 @@
     <value>היסט צל:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - הגדרות משימה</value>
+    <value>SonaShare - הגדרות משימה</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - הגדרות משימה עבור {0}</value>
+    <value>SonaShare - הגדרות משימה עבור {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>הצגת צלב מרכזי</value>
@@ -3336,7 +3336,7 @@
     <value>כתובת URL להורדה ולהעלאה</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - העלאת כתובת URL</value>
+    <value>SonaShare - העלאת כתובת URL</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>כתובת URL</value>
@@ -3414,7 +3414,7 @@
     <value>האם תרצה לנסות להעלות את לוח הגזירה שוב?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>תוכנת האנטי-וירוס שלך או אפשרות גישה מבוקרת לתיקיות ב-Windows עלולים לחסום את ShareX.</value>
+    <value>תוכנת האנטי-וירוס שלך או אפשרות גישה מבוקרת לתיקיות ב-Windows עלולים לחסום את SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>מנהל המערכת שלך השבית את תכונת ההעלאה.</value>

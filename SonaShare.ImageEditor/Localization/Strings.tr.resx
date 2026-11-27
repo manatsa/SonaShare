@@ -1306,7 +1306,7 @@ Panoda görüntü yok.</value>
     <value>Boyut: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Resim düzenleyici</value>
+    <value>SonaShare - Resim düzenleyici</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Arka plan:</value>

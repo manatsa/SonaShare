@@ -325,10 +325,10 @@
     <value>Settings</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - History</value>
+    <value>SonaShare - History</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - Image History</value>
+    <value>SonaShare - Image History</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>Shortened URL</value>
@@ -617,7 +617,7 @@
     <comment>Stats section heading for the chart by hour.</comment>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Stats</value>
+    <value>SonaShare - Stats</value>
     <comment>Stats window title.</comment>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">

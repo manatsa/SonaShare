@@ -60,7 +60,7 @@ $localizedScriptPatterns = @{
 
 $projects = @(
     [pscustomobject]@{
-        Name = 'ShareX'
+        Name = 'SonaShare'
         ResourceBaseName = 'SonaShare.Localization.Strings'
         DynamicPrefixes = @()
     }
@@ -345,7 +345,7 @@ function Test-AllowedAxamlLiteral([string]$value)
     {
         return $true
     }
-    if ($value -match '^[A-Za-z]+(?:,[A-Za-z]+)+$' -or $value -match '^https?://example\.com/' -or $value -eq 'ShareX' -or $value -match '^[A-Z]$')
+    if ($value -match '^[A-Za-z]+(?:,[A-Za-z]+)+$' -or $value -match '^https?://example\.com/' -or $value -eq 'SonaShare' -or $value -match '^[A-Z]$')
     {
         return $true
     }

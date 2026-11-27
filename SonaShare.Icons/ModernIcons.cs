@@ -53,7 +53,7 @@ internal static class ModernIcons
 {
     private static readonly ConcurrentDictionary<string, VectorIcon?> Icons = new(StringComparer.Ordinal);
 
-    /// <summary>The icon with key <paramref name="key"/>, or null if it is not a ShareX icon key.</summary>
+    /// <summary>The icon with key <paramref name="key"/>, or null if it is not a SonaShare icon key.</summary>
     public static VectorIcon? Find(string key) => Icons.GetOrAdd(key, static key =>
         IconResources.Find("Modern", key.Replace('/', '.')) is SvgIconDrawing drawing ? new VectorIcon(drawing) : null);
 }

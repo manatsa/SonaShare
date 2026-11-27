@@ -42,7 +42,7 @@ using System.Threading;
 namespace SonaShare.HelpersLib;
 
 /// <summary>
-/// Creates DPI-friendly tray icons from ShareX icons.
+/// Creates DPI-friendly tray icons from SonaShare icons.
 /// </summary>
 public static class TrayIconImage
 {

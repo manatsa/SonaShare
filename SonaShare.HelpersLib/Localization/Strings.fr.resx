@@ -365,7 +365,7 @@
     <value>Couleurs standard</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Sélecteur de couleur</value>
+    <value>SonaShare - Sélecteur de couleur</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Jaune %</value>
@@ -431,7 +431,7 @@
     <value>Installer</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Téléchargez les mises à jour de ShareX et les autres fichiers requis.</value>
+    <value>Téléchargez les mises à jour de SonaShare et les autres fichiers requis.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Télécharger</value>
@@ -443,12 +443,12 @@
     <value>Signature numérique non valide</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows n’a pas pu vérifier la validité de la signature numérique du programme d’installation téléchargé. Le fichier a peut-être été modifié ou il ne s’agit peut-être pas d’un programme d’installation officiel de ShareX.
+    <value>Windows n’a pas pu vérifier la validité de la signature numérique du programme d’installation téléchargé. Le fichier a peut-être été modifié ou il ne s’agit peut-être pas d’un programme d’installation officiel de SonaShare.
 
 Voulez-vous quand même l’exécuter ?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Téléchargeur de fichiers</value>
+    <value>SonaShare - Téléchargeur de fichiers</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Taille absolue</value>
@@ -505,7 +505,7 @@ Voulez-vous quand même l’exécuter ?</value>
     <value>Envoyer un rapport de bogue</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Erreur</value>
+    <value>SonaShare - Erreur</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Une erreur inattendue s’est produite.</value>
@@ -670,7 +670,7 @@ Voulez-vous quand même l’exécuter ?</value>
     <value>Mise en ligne par glisser-déposer</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Quitter ShareX</value>
+    <value>Quitter SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Mise en ligne d'un fichier</value>
@@ -898,7 +898,7 @@ Voulez-vous quand même l’exécuter ?</value>
     <value>Ouvrir une image</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Visionneuse d’images</value>
+    <value>SonaShare - Visionneuse d’images</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Gros carré</value>
@@ -922,7 +922,7 @@ Voulez-vous quand même l’exécuter ?</value>
     <value>Entrée</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Annuler</value>
@@ -949,7 +949,7 @@ Voulez-vous quand même l’exécuter ?</value>
     <value>Sortie</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Détecter automatiquement</value>
@@ -1042,7 +1042,7 @@ Voulez-vous quand même l’exécuter ?</value>
     <value>Aperçu...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Options d’impression</value>
+    <value>SonaShare - Options d’impression</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 jour</value>
@@ -1390,7 +1390,7 @@ Voulez-vous quand même l’exécuter ?</value>
     <value>Mise à jour disponible</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Mise à jour de ShareX disponible</value>
+    <value>Mise à jour de SonaShare disponible</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Afficher le journal des modifications</value>

@@ -36,7 +36,7 @@ namespace SonaShare.ScreenCaptureLib.Presentation.RegionCapture;
 /// Keeps a region capture overlay at the scale it was created with while it is open. On Windows an overlay that spans
 /// monitors with different scaling is otherwise switched between their DPIs whenever it is moved or resized. The overlay is
 /// sized in device pixels, so following each switch only resizes it again: it flickers between scales and pointer positions
-/// map to the wrong screenshot pixels (selecting the empty area of the ShareX main window then captures its sidebar).
+/// map to the wrong screenshot pixels (selecting the empty area of the SonaShare main window then captures its sidebar).
 /// <para>
 /// Windows still gives the window the DPI of the monitor it overlaps most, so the overlay must be created on that monitor
 /// (<see cref="GetDpiAnchor"/>). Otherwise Avalonia keeps one scale while Windows uses another and the toolbar, magnifier

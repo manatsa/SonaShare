@@ -820,7 +820,7 @@
     <value>调色板</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>ShareX 像素编辑器精灵</value>
+    <value>SonaShare 像素编辑器精灵</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>混合模式</value>
@@ -1795,9 +1795,9 @@
     <value>像素编辑器</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - 像素编辑器</value>
+    <value>SonaShare - 像素编辑器</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - 像素编辑器</value>
+    <value>{0} - SonaShare - 像素编辑器</value>
   </data>
 </root>

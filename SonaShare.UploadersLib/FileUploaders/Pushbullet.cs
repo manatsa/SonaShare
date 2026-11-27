@@ -101,7 +101,7 @@ namespace SonaShare.UploadersLib.FileUploaders
             pushArgs.Add("device_iden", Config.CurrentDevice.Key);
             pushArgs.Add("type", "file");
             pushArgs.Add("file_url", fileInfo.file_url);
-            pushArgs.Add("body", "Sent via ShareX");
+            pushArgs.Add("body", "Sent via SonaShare");
             pushArgs.Add("file_type", fileInfo.file_type);
 
             string pushResult = await SendRequestMultiPartAsync(apiSendPushURL, pushArgs, headers,
@@ -133,7 +133,7 @@ namespace SonaShare.UploadersLib.FileUploaders
                 if (pushType == "link")
                     args.Add("body", value);
                 else
-                    args.Add("body", "Sent via ShareX");
+                    args.Add("body", "Sent via SonaShare");
             }
 
             string response = await SendRequestMultiPartAsync(apiSendPushURL, args, headers,

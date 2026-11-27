@@ -1300,7 +1300,7 @@
     <value>הפוך אנכית</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" אינו תומך בשכבות. לשמור עותק משוטח בתבנית זו, או לשמור כפרויקט ShareX Photo Editor כדי לשמור על השכבות?</value>
+    <value>"{0}" אינו תומך בשכבות. לשמור עותק משוטח בתבנית זו, או לשמור כפרויקט SonaShare Photo Editor כדי לשמור על השכבות?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>המרה חופשית</value>
@@ -1909,7 +1909,7 @@
     <value>שלח לרקע</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>שלח ל-ShareX (משימות לאחר לכידה)</value>
+    <value>שלח ל-SonaShare (משימות לאחר לכידה)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>הגדר גודל גופן</value>
@@ -1927,7 +1927,7 @@
     <value>צורה {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>שתף עם ShareX</value>
+    <value>שתף עם SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>הצג</value>
@@ -2047,7 +2047,7 @@
     <value>נתק שכבות</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>העלה עם ShareX</value>
+    <value>העלה עם SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>אנכי</value>
@@ -2830,10 +2830,10 @@
     <value>הקובץ אינו קיים.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>לא ניתן לפתוח את "{0}" כי זה אינו פרויקט ShareX Photo Editor תקין או שהקובץ פגום.</value>
+    <value>לא ניתן לפתוח את "{0}" כי זה אינו פרויקט SonaShare Photo Editor תקין או שהקובץ פגום.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>פרויקט ShareX Photo Editor</value>
+    <value>פרויקט SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>ייצוא TIFF דורש Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   מסמך: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - עורך תמונות - ShareX</value>
+    <value>{0} - עורך תמונות - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>אל תשמור</value>
@@ -3385,7 +3385,7 @@
     <value>תצוגה: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - עורך תמונות</value>
+    <value>SonaShare - עורך תמונות</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>חלוקות משנה:</value>

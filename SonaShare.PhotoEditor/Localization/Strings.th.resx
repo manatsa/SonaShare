@@ -1300,7 +1300,7 @@
     <value>พลิกแนวตั้ง</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" ไม่รองรับเลเยอร์ ต้องการบันทึกสำเนาที่รวมเป็นชั้นเดียวในรูปแบบนี้ หรือบันทึกเป็นโปรเจกต์ ShareX Photo Editor เพื่อเก็บเลเยอร์ไว้?</value>
+    <value>"{0}" ไม่รองรับเลเยอร์ ต้องการบันทึกสำเนาที่รวมเป็นชั้นเดียวในรูปแบบนี้ หรือบันทึกเป็นโปรเจกต์ SonaShare Photo Editor เพื่อเก็บเลเยอร์ไว้?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>แปลงรูปแบบอิสระ</value>
@@ -1909,7 +1909,7 @@
     <value>ส่งไปหลังสุด</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>ส่งไปยัง ShareX (งานหลังการจับภาพ)</value>
+    <value>ส่งไปยัง SonaShare (งานหลังการจับภาพ)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>ตั้งค่าขนาดฟอนต์</value>
@@ -1927,7 +1927,7 @@
     <value>รูปร่าง {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>แชร์ด้วย ShareX</value>
+    <value>แชร์ด้วย SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>แสดง</value>
@@ -2047,7 +2047,7 @@
     <value>ยกเลิกลิงก์เลเยอร์</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>อัปโหลด ด้วย ShareX</value>
+    <value>อัปโหลด ด้วย SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>แนวตั้ง</value>
@@ -2830,10 +2830,10 @@
     <value>ไม่มีไฟล์นี้</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>ไม่สามารถเปิด "{0}" ได้ เนื่องจากไม่ใช่โปรเจกต์ ShareX Photo Editor ที่ถูกต้อง หรือไฟล์เสียหาย</value>
+    <value>ไม่สามารถเปิด "{0}" ได้ เนื่องจากไม่ใช่โปรเจกต์ SonaShare Photo Editor ที่ถูกต้อง หรือไฟล์เสียหาย</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>โปรเจกต์ ShareX Photo Editor</value>
+    <value>โปรเจกต์ SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>การส่งออก TIFF ต้องใช้ Windows</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   เอกสาร: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - โปรแกรมแก้ไขรูปภาพ - ShareX</value>
+    <value>{0} - โปรแกรมแก้ไขรูปภาพ - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>ไม่บันทึก</value>
@@ -3385,7 +3385,7 @@
     <value>มุมมอง: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - โปรแกรมแก้ไขรูปภาพ</value>
+    <value>SonaShare - โปรแกรมแก้ไขรูปภาพ</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>การแบ่งย่อย:</value>

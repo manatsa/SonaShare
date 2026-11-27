@@ -38,7 +38,7 @@ public static class DesktopServices
     private static Window? _serviceWindow;
 
     // Call on the UI thread. A hidden top level supplies clipboard, screens and pickers
-    // while ShareX is running only in the notification area.
+    // while SonaShare is running only in the notification area.
     public static Window GetWindow(Window? owner = null)
     {
         Dispatcher.UIThread.VerifyAccess();
@@ -51,7 +51,7 @@ public static class DesktopServices
         }
         if (_serviceWindow == null)
         {
-            _serviceWindow = new Window { ShowInTaskbar = false, Title = "ShareX" };
+            _serviceWindow = new Window { ShowInTaskbar = false, Title = "SonaShare" };
             if (Application.Current?.ApplicationLifetime is IClassicDesktopStyleApplicationLifetime lifetime)
                 lifetime.Exit += (_, _) => { _serviceWindow?.Close(); _serviceWindow = null; };
         }
@@ -59,7 +59,7 @@ public static class DesktopServices
     }
 
     /// <summary>
-    /// Call before the window is first shown. When the ShareX main window is visible, the window opens
+    /// Call before the window is first shown. When the SonaShare main window is visible, the window opens
     /// centered on the main window's screen, otherwise on the screen under the mouse cursor, unless its
     /// saved position is already on that screen.
     /// </summary>
@@ -75,7 +75,7 @@ public static class DesktopServices
     /// <summary>
     /// Call before the window is first shown. The window opens centered on the screen under the mouse cursor,
     /// which after a capture is the screen the capture was taken on, unless its saved position is already on
-    /// that screen. ShareX 21 opened its windows there.
+    /// that screen. SonaShare 21 opened its windows there.
     /// </summary>
     public static void PlaceOnCursorScreen(Window window)
     {
@@ -95,7 +95,7 @@ public static class DesktopServices
         }
         if (savedScreen?.Bounds == screen.Bounds) return;
         // Without an owner, CenterScreen centers on the screen that contains the window's position, which for a
-        // new window is the primary screen. Windows Forms, which ShareX 21 used, centered on the cursor's screen.
+        // new window is the primary screen. Windows Forms, which SonaShare 21 used, centered on the cursor's screen.
         window.WindowStartupLocation = WindowStartupLocation.CenterScreen;
         window.Position = screen.WorkingArea.Position;
     }

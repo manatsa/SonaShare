@@ -122,7 +122,7 @@
     <value>ffmpeg.exe を参照</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>値を小さくすると品質とファイルサイズが増加します。0 は可逆圧縮、ShareX の既定値は 28 です。</value>
+    <value>値を小さくすると品質とファイルサイズが増加します。0 は可逆圧縮、SonaShare の既定値は 28 です。</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>キャンセル</value>
@@ -395,7 +395,7 @@
     <value>目標ビットレート (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - 画面録画オプション</value>
+    <value>SonaShare - 画面録画オプション</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>調整</value>
@@ -482,7 +482,7 @@
     <value>開始</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - 画面録画</value>
+    <value>SonaShare - 画面録画</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>下端を自動的に無視</value>
@@ -560,7 +560,7 @@
     <value>回</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - スクロールキャプチャ</value>
+    <value>SonaShare - スクロールキャプチャ</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>アップロード / 保存</value>

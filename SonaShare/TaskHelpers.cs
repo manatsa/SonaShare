@@ -717,7 +717,7 @@ namespace SonaShare
             }
 
             MessageBoxResult result = MessageBox.Show(Strings.MainForm_tsmiDeleteSelectedFile_Click_Do_you_really_want_to_delete_this_file_,
-                "ShareX - " + Strings.MainForm_tsmiDeleteSelectedFile_Click_File_delete_confirmation,
+                "SonaShare - " + Strings.MainForm_tsmiDeleteSelectedFile_Click_File_delete_confirmation,
                 MessageBoxButtons.YesNo, Strings.FileDeleteConfirmation_DontRemindAgain, out bool dontRemindAgain);
 
             if (result != MessageBoxResult.Yes)
@@ -962,7 +962,7 @@ namespace SonaShare
         public static void OpenStats()
         {
             HistoryIntegration.ShowStatsWindow(ApplicationState.HistoryManager,
-                image => UploadManager.RunImageTask(new TaskMetadata(image) { ProcessName = "ShareX" }, TaskSettings.GetDefaultTaskSettings()));
+                image => UploadManager.RunImageTask(new TaskMetadata(image) { ProcessName = "SonaShare" }, TaskSettings.GetDefaultTaskSettings()));
         }
 
         public static void OpenDebugLog()
@@ -1003,7 +1003,7 @@ namespace SonaShare
                     if (taskSettings.GeneralSettings.ShowToastNotificationAfterTaskCompleted)
                     {
                         ShowNotificationTip(string.Format(Strings.TaskHelpers_OpenQuickScreenColorPicker_Copied_to_clipboard___0_, text),
-                            "ShareX - " + Strings.ScreenColorPicker);
+                            "SonaShare - " + Strings.ScreenColorPicker);
                     }
                 }
             }
@@ -1437,7 +1437,7 @@ namespace SonaShare
             }
             else
             {
-                MessageBox.Show(string.Format(Strings.TaskHelpers_FileDoesNotExist, filePath), "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(string.Format(Strings.TaskHelpers_FileDoesNotExist, filePath), "SonaShare", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -1832,7 +1832,7 @@ namespace SonaShare
             if (providers.Count == 0)
             {
                 MessageBox.Show(Strings.TaskHelpers_RemoteStorageNotConfigured,
-                    "ShareX - " + Strings.MainMenuBuilder_RemoteStorageBrowser.TrimEnd('.', '…'),
+                    "SonaShare - " + Strings.MainMenuBuilder_RemoteStorageBrowser.TrimEnd('.', '…'),
                     MessageBoxButtons.OK, MessageBoxIcon.Information);
                 return;
             }
@@ -2296,7 +2296,7 @@ namespace SonaShare
             }
             else
             {
-                MessageBox.Show(Strings.ClipboardDoesNotContainAnImage, "ShareX - " + Strings.PinToScreen, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.ClipboardDoesNotContainAnImage, "SonaShare - " + Strings.PinToScreen, MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -2380,7 +2380,7 @@ namespace SonaShare
             if (!Environment.Is64BitOperatingSystem && !taskSettings.CaptureSettings.FFmpegOptions.OverrideCLIPath)
             {
                 MessageBox.Show(Strings.FFmpegOnlySupports64BitOperatingSystems,
-                    "ShareX - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    "SonaShare - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
 
                 return false;
             }
@@ -2390,7 +2390,7 @@ namespace SonaShare
             if (!File.Exists(ffmpegPath))
             {
                 MessageBox.Show(Strings.FFmpegDoesNotExistAtTheFollowingPath + "\r\n" + ffmpegPath,
-                    "ShareX - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                    "SonaShare - " + Strings.FFmpegIsMissing, MessageBoxButtons.OK, MessageBoxIcon.Warning);
 
                 return false;
             }
@@ -2709,7 +2709,7 @@ namespace SonaShare
 
                 if (!ApplicationState.DefaultTaskSettings.AfterCaptureJob.HasFlag(AfterCaptureTasks.AddImageEffects) &&
                     MessageBox.Show(Strings.WouldYouLikeToEnableImageEffects,
-                    "ShareX", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == MessageBoxResult.Yes)
+                    "SonaShare", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == MessageBoxResult.Yes)
                 {
                     ApplicationState.DefaultTaskSettings.AfterCaptureJob = ApplicationState.DefaultTaskSettings.AfterCaptureJob.Add(AfterCaptureTasks.AddImageEffects);
                     MainWindowIntegration.RefreshMenus();
@@ -2817,7 +2817,7 @@ namespace SonaShare
 
         public static async Task DownloadDevBuild()
         {
-            // SonaShare: dev builds are SonaShare pre-releases, never upstream ShareX dev builds.
+            // SonaShare: dev builds are SonaShare pre-releases, never upstream SonaShare dev builds.
             GitHubUpdateChecker updateChecker = new GitHubUpdateChecker(Links.GitHubOwner, Links.GitHubRepo)
             {
                 IsDev = true,
@@ -2833,7 +2833,7 @@ namespace SonaShare
             }
             else if (updateChecker.Status == UpdateStatus.UpToDate)
             {
-                MessageBox.Show(Strings.SonaShareIsUpToDate, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.SonaShareIsUpToDate, "SonaShare", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 
@@ -2927,7 +2927,7 @@ namespace SonaShare
             return !string.IsNullOrEmpty(content) && Encoding.UTF8.GetByteCount(content) <= 2952;
         }
 
-        public static void ShowNotificationTip(string text, string title = "ShareX", int duration = -1)
+        public static void ShowNotificationTip(string text, string title = "SonaShare", int duration = -1)
         {
             if (duration < 0)
             {
@@ -2960,14 +2960,14 @@ namespace SonaShare
         {
             if (SystemOptions.DisableUpload)
             {
-                MessageBox.Show(Strings.YourSystemAdminDisabledTheUploadFeature, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.YourSystemAdminDisabledTheUploadFeature, "SonaShare", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 return false;
             }
 
             if (ApplicationState.Settings.DisableUpload)
             {
-                MessageBox.Show(Strings.ThisFeatureWillNotWorkWhenDisableUploadOptionIsEnabled, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.ThisFeatureWillNotWorkWhenDisableUploadOptionIsEnabled, "SonaShare", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
                 return false;
             }

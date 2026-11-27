@@ -365,7 +365,7 @@
     <value>Standardfärger</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX – Färgväljare</value>
+    <value>SonaShare – Färgväljare</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Gul %</value>
@@ -431,7 +431,7 @@
     <value>Installera</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Hämta ShareX-uppdateringar och andra nödvändiga filer.</value>
+    <value>Hämta SonaShare-uppdateringar och andra nödvändiga filer.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Hämta</value>
@@ -443,12 +443,12 @@
     <value>Ogiltig digital signatur</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows kunde inte verifiera en giltig digital signatur för det hämtade installationsprogrammet. Filen kan ha ändrats eller är kanske inte ett officiellt ShareX-installationsprogram.
+    <value>Windows kunde inte verifiera en giltig digital signatur för det hämtade installationsprogrammet. Filen kan ha ändrats eller är kanske inte ett officiellt SonaShare-installationsprogram.
 
 Vill du ändå köra det?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX – Filhämtare</value>
+    <value>SonaShare – Filhämtare</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Absolut storlek</value>
@@ -505,7 +505,7 @@ Vill du ändå köra det?</value>
     <value>Skicka felrapport</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX – Fel</value>
+    <value>SonaShare – Fel</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Ett oväntat fel inträffade.</value>
@@ -670,7 +670,7 @@ Vill du ändå köra det?</value>
     <value>Dra-och-släpp-uppladdning</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Avsluta ShareX</value>
+    <value>Avsluta SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Ladda upp fil</value>
@@ -898,7 +898,7 @@ Vill du ändå köra det?</value>
     <value>Öppna bild</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX – Bildvisare</value>
+    <value>SonaShare – Bildvisare</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Stor kvadrat</value>
@@ -922,7 +922,7 @@ Vill du ändå köra det?</value>
     <value>Indata</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX – {0}</value>
+    <value>SonaShare – {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Avbryt</value>
@@ -949,7 +949,7 @@ Vill du ändå köra det?</value>
     <value>Utdata</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX – {0}</value>
+    <value>SonaShare – {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Identifiera automatiskt</value>
@@ -1042,7 +1042,7 @@ Vill du ändå köra det?</value>
     <value>Förhandsgranska...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX – Utskriftsalternativ</value>
+    <value>SonaShare – Utskriftsalternativ</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 dag</value>
@@ -1390,7 +1390,7 @@ Vill du ändå köra det?</value>
     <value>En uppdatering är tillgänglig</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>En ShareX-uppdatering är tillgänglig</value>
+    <value>En SonaShare-uppdatering är tillgänglig</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Visa ändringslogg</value>

@@ -38,7 +38,7 @@ namespace SonaShare.ScreenRecordingLib.Encoding;
 /// <summary>Caches lossless BGRA frames during capture, then encodes an adaptive GIF after stopping.</summary>
 internal sealed unsafe class GifWriter : IDisposable
 {
-    public static VideoEncoderInfo Encoder { get; } = new("ShareX adaptive GIF encoder", false, false);
+    public static VideoEncoderInfo Encoder { get; } = new("SonaShare adaptive GIF encoder", false, false);
     private sealed record CachedFrame(byte[] Pixels, long Timestamp);
     private readonly GraphicsDevice graphics;
     private readonly ID3D11Texture2D staging = null!;

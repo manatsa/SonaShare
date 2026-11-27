@@ -44,7 +44,7 @@ namespace SonaShare
 
                 if (hWnd == IntPtr.Zero)
                 {
-                    MessageBox.Show(Strings.UnableToFindAWindowWithSpecifiedWindowTitle, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show(Strings.UnableToFindAWindowWithSpecifiedWindowTitle, "SonaShare", MessageBoxButtons.OK, MessageBoxIcon.Information);
                 }
                 else
                 {

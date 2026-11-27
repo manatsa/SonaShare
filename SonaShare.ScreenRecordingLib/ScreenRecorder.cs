@@ -75,7 +75,7 @@ public sealed class ScreenRecorder : IDisposable, IAsyncDisposable
             if (worker == null)
             {
                 cancellationToken.ThrowIfCancellationRequested();
-                worker = new Thread(Run) { IsBackground = true, Name = "ShareX native recording" };
+                worker = new Thread(Run) { IsBackground = true, Name = "SonaShare native recording" };
                 worker.Start();
             }
         }

@@ -493,7 +493,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         });
     }
 
-    // Like the ShareX 21 task list, preview the first selected image next to the list.
+    // Like the SonaShare 21 task list, preview the first selected image next to the list.
     private void UpdateImagePreview()
     {
         if (_disposed)
@@ -536,8 +536,8 @@ public partial class MainWindow : Window, INotifyPropertyChanged
 
     private async Task LoadImagePreviewAsync(int version, string filePath)
     {
-        // ShareX 21 played animated GIFs in the preview, so show each frame in turn until another file is selected.
-        // Frames nobody can see aren't decoded while ShareX is in the tray or minimized.
+        // SonaShare 21 played animated GIFs in the preview, so show each frame in turn until another file is selected.
+        // Frames nobody can see aren't decoded while SonaShare is in the tray or minimized.
         if (AnimatedImagePreview.CanBeAnimated(filePath) && await AnimatedImagePreview.PlayAsync(filePath, MaxAnimatedImagePreviewSize,
             () => version == _imagePreviewVersion && !_disposed,
             SetImagePreview,
@@ -1735,7 +1735,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
     private void OnThumbnailPointerReleased(object? sender, PointerReleasedEventArgs e) =>
         HandleTaskPointerReleased(sender, e, allowClickAction: true);
 
-    // List rows select on click and open on double-click, like the ShareX 21 task list.
+    // List rows select on click and open on double-click, like the SonaShare 21 task list.
     private void OnTaskRowPointerReleased(object? sender, PointerReleasedEventArgs e) =>
         HandleTaskPointerReleased(sender, e, allowClickAction: false);
 
@@ -2114,7 +2114,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
         }
 
         if (MessageBox.Show(Strings.MainWindow_DeleteItemRemotelyConfirmation,
-            "ShareX - " + Strings.MainWindow_RemoteDeletion,
+            "SonaShare - " + Strings.MainWindow_RemoteDeletion,
             MessageBoxButtons.YesNo) != MessageBoxResult.Yes)
         {
             return;
@@ -2138,7 +2138,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
 
         TaskHelpers.ShowNotificationTip(
             isSuccess ? Strings.MainWindow_RemoteDeleteSucceeded : Strings.MainWindow_RemoteDeleteFailed,
-            "ShareX - " + Strings.MainWindow_RemoteDeletion);
+            "SonaShare - " + Strings.MainWindow_RemoteDeletion);
     }
 
     private void ClearTasks()
@@ -2571,7 +2571,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
 
             if (ApplicationState.Settings.FirstTimeMinimizeToTray)
             {
-                TaskHelpers.ShowNotificationTip(Strings.SonaShareIsMinimizedToTheSystemTray, "ShareX", 8000);
+                TaskHelpers.ShowNotificationTip(Strings.SonaShareIsMinimizedToTheSystemTray, "SonaShare", 8000);
                 ApplicationState.Settings.FirstTimeMinimizeToTray = false;
             }
 

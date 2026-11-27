@@ -83,12 +83,12 @@ internal static class ApplicationLifecycle
             return;
         }
 
-        DebugHelper.WriteLine("ShareX closing.");
+        DebugHelper.WriteLine("SonaShare closing.");
         ApplicationState.WatchFolderManager?.Dispose();
         ApplicationState.WatchFolderManager = null;
         SettingManager.HistoryClose();
         SettingManager.SaveAllSettings();
-        DebugHelper.WriteLine("ShareX closed.");
+        DebugHelper.WriteLine("SonaShare closed.");
     }
 
     internal static void Restart(bool asAdmin = false)
@@ -105,9 +105,9 @@ internal static class ApplicationLifecycle
             return;
         }
 
-        DebugHelper.WriteLine("ShareX restarting.");
+        DebugHelper.WriteLine("SonaShare restarting.");
         string executablePath = Environment.ProcessPath ??
-            throw new InvalidOperationException("Unable to determine the ShareX executable path.");
+            throw new InvalidOperationException("Unable to determine the SonaShare executable path.");
 
         ProcessStartInfo startInfo = new()
         {

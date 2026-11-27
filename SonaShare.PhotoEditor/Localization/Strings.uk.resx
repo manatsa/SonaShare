@@ -1300,7 +1300,7 @@
     <value>Віддзеркалити по вертикалі</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>«{0}» не підтримує шари. Зберегти зведену копію в цьому форматі чи зберегти як проєкт ShareX Photo Editor, щоб зберегти шари?</value>
+    <value>«{0}» не підтримує шари. Зберегти зведену копію в цьому форматі чи зберегти як проєкт SonaShare Photo Editor, щоб зберегти шари?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Вільне трансформування</value>
@@ -1909,7 +1909,7 @@
     <value>На задній план</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Надіслати до ShareX (завдання після захоплення)</value>
+    <value>Надіслати до SonaShare (завдання після захоплення)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Задати розмір шрифту</value>
@@ -1927,7 +1927,7 @@
     <value>Фігура {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Поділитися через ShareX</value>
+    <value>Поділитися через SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Показати</value>
@@ -2047,7 +2047,7 @@
     <value>Роз’єднати шари</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Вивантажити з ShareX</value>
+    <value>Вивантажити з SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Вертикальний</value>
@@ -2830,10 +2830,10 @@
     <value>Файл не існує.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>Не вдалося відкрити «{0}», оскільки це не дійсний проєкт ShareX Photo Editor або файл пошкоджено.</value>
+    <value>Не вдалося відкрити «{0}», оскільки це не дійсний проєкт SonaShare Photo Editor або файл пошкоджено.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>Проєкт ShareX Photo Editor</value>
+    <value>Проєкт SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>Для експорту в TIFF потрібна Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} пкс ({2:0} ppi)   Док: {3:0.0} МБ</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Фоторедактор - ShareX</value>
+    <value>{0} - Фоторедактор - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Не зберігати</value>
@@ -3385,7 +3385,7 @@
     <value>Вигляд: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Фоторедактор</value>
+    <value>SonaShare - Фоторедактор</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Поділки:</value>

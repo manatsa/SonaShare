@@ -65,7 +65,7 @@
     <value>Перевірка оновлень...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Авторські права © 2007–2026 Команда ShareX</value>
+    <value>Авторські права © 2007–2026 Команда SonaShare</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Пожертвувати</value>
@@ -77,7 +77,7 @@
     <value>Версія Microsoft Store</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>Доступна новіша версія ShareX</value>
+    <value>Доступна новіша версія SonaShare</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>Політика конфіденційності</value>
@@ -92,10 +92,10 @@
     <value>Команда</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - Про програму</value>
+    <value>SonaShare - Про програму</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>Установлено останню версію ShareX.</value>
+    <value>Установлено останню версію SonaShare.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>Не вдалося перевірити оновлення.</value>
@@ -128,7 +128,7 @@
     <value>Роздільник</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Редагування панелі дій</value>
+    <value>SonaShare - Редагування панелі дій</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Закрити</value>
@@ -143,7 +143,7 @@
     <value>Зафіксувати положення</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>Відкривати під час запуску ShareX</value>
+    <value>Відкривати під час запуску SonaShare</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>Поверх інших вікон</value>
@@ -152,7 +152,7 @@
     <value>Перетягніть для переміщення; клацніть правою кнопкою для меню</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - Панель дій</value>
+    <value>SonaShare - Панель дій</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>Після завантаження</value>
@@ -230,7 +230,7 @@
     <value>Перегляньте захоплений вміст і виберіть подальшу дію.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Після захоплення</value>
+    <value>SonaShare - Після захоплення</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>Формати буфера обміну</value>
@@ -272,13 +272,13 @@
     <value>Відкрити посилання</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Після завантаження</value>
+    <value>SonaShare - Після завантаження</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Завантаження завершено</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>Чи бажаєте Ви скинути налаштування ShareX?</value>
+    <value>Чи бажаєте Ви скинути налаштування SonaShare?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>Автозапуск вимкнено Вашою організацією</value>
@@ -290,10 +290,10 @@
     <value>Автозапуск увімкнено Вашою організацією</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>Запустити ShareX під час запуску Windows</value>
+    <value>Запустити SonaShare під час запуску Windows</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>Для застосування змін ShareX треба перевідкрити зі Steam.</value>
+    <value>Для застосування змін SonaShare треба перевідкрити зі Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>Колір акценту</value>
@@ -395,7 +395,7 @@
     <value>Виберіть шлях до папки знімків екрана</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>Виберіть шлях до особистої папки ShareX</value>
+    <value>Виберіть шлях до особистої папки SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Розширення Chrome</value>
@@ -494,7 +494,7 @@
     <value>Експорт та імпорт</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>Експортувати резервну копію ShareX</value>
+    <value>Експортувати резервну копію SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>Експорт резервної копії...</value>
@@ -551,7 +551,7 @@
     <value>Імпорт...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>Імпортувати резервну копію ShareX</value>
+    <value>Імпортувати резервну копію SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>Імпорт резервної копії...</value>
@@ -563,10 +563,10 @@
     <value>Встановити збірку для розробників...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>Встановити розширення ShareX для Chrome...</value>
+    <value>Встановити розширення SonaShare для Chrome...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>Встановити додаток ShareX для Firefox...</value>
+    <value>Встановити додаток SonaShare для Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>Інтеграція</value>
@@ -662,7 +662,7 @@
     <value>Перезапустити зараз</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>Перезапустіть ShareX, щоб застосувати цю зміну.</value>
+    <value>Перезапустіть SonaShare, щоб застосувати цю зміну.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>Клацніть правою кнопкою миші, щоб вставити змінну.</value>
@@ -695,10 +695,10 @@
     <value>Налаштування скинуто.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>Резервна копія ShareX</value>
+    <value>Резервна копія SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>Особиста папка ShareX</value>
+    <value>Особиста папка SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>Показувати переглядач вмісту буфера обміну</value>
@@ -707,10 +707,10 @@
     <value>Показувати стовпці</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Показувати кнопку „Редагувати в редакторі зображень ShareX“ у контекстному меню Провідника Windows</value>
+    <value>Показувати кнопку „Редагувати в редакторі зображень SonaShare“ у контекстному меню Провідника Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Показувати кнопку „Редагувати у фоторедакторі ShareX“ у контекстному меню Провідника Windows</value>
+    <value>Показувати кнопку „Редагувати у фоторедакторі SonaShare“ у контекстному меню Провідника Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Запитувати підтвердження перед видаленням файлів</value>
@@ -737,7 +737,7 @@
     <value>Показувати останні завдання в меню області сповіщень</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Показати ShareX в меню „Надіслати“</value>
+    <value>Показати SonaShare в меню „Надіслати“</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Показувати заголовок</value>
@@ -746,7 +746,7 @@
     <value>Показувати піктограму в області сповіщень</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Показувати кнопку „Вивантажити із ShareX“ у контекстному меню Провідника Windows</value>
+    <value>Показувати кнопку „Вивантажити із SonaShare“ у контекстному меню Провідника Windows</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Межа одночасних відвантажень:</value>
@@ -860,16 +860,16 @@
     <value>Використовувати конфігурацію сервісів завантаження для цього комп’ютера</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>Використовувати білу піктограму ShareX</value>
+    <value>Використовувати білу піктограму SonaShare</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Ім’я користувача:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>При відкритому ShareX, показувати „У програмі“ у Steam</value>
+    <value>При відкритому SonaShare, показувати „У програмі“ у Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX — Налаштування програми</value>
+    <value>SonaShare — Налаштування програми</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>Зупинити</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Автоматичне захоплення</value>
+    <value>SonaShare - Автоматичне захоплення</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>Чекати завершення завдань</value>
@@ -944,7 +944,7 @@
     <value>Попередній перегляд недоступний</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Перед завантаженням</value>
+    <value>SonaShare - Перед завантаженням</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Завантажити</value>
@@ -1034,13 +1034,13 @@
     <value>Закрити</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX — Підтвердження</value>
+    <value>SonaShare — Підтвердження</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>Створіть користувацький завантажувач або імпортуйте файл .sxcu.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>Користувацький завантажувач ShareX</value>
+    <value>Користувацький завантажувач SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>URL-адреса видалення</value>
@@ -1229,7 +1229,7 @@
     <value>Введення тексту або URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>Тест завантаження тексту ShareX</value>
+    <value>Тест завантаження тексту SonaShare</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Завантажувач тексту</value>
@@ -1238,7 +1238,7 @@
     <value>URL-адреса мініатюри</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - Налаштування користувацьких завантажувачів</value>
+    <value>SonaShare - Налаштування користувацьких завантажувачів</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>Служба поширення URL</value>
@@ -1298,7 +1298,7 @@
     <value>Шлях запуску:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - Журнал налагодження</value>
+    <value>SonaShare - Журнал налагодження</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>Завантажити</value>
@@ -1346,13 +1346,13 @@
     <value>Текстовий файл</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - Діагностика дисплеїв</value>
+    <value>SonaShare - Діагностика дисплеїв</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>Перетягніть сюди</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Завантаження перетягуванням</value>
+    <value>SonaShare - Завантаження перетягуванням</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Помилка</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg відсутній</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>FFmpeg, що постачається з ShareX, підтримує лише 64-розрядні операційні системи.</value>
+    <value>FFmpeg, що постачається з SonaShare, підтримує лише 64-розрядні операційні системи.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>Помилка FFmpeg</value>
@@ -1385,7 +1385,7 @@
     <value>Файл із таким ім’ям уже існує</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Виберіть нове ім’я файлу або вкажіть, як ShareX має продовжити.</value>
+    <value>Виберіть нове ім’я файлу або вкажіть, як SonaShare має продовжити.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Нове ім’я файлу</value>
@@ -1394,7 +1394,7 @@
     <value>Перезаписати</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - Як зберегти файл?</value>
+    <value>SonaShare - Як зберегти файл?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>Використати нове ім’я</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Будь ласка, виберіть іншу гарячу клавішу чи закрийте конфліктну програму та перевідкрийте ShareX.</value>
+Будь ласка, виберіть іншу гарячу клавішу чи закрийте конфліктну програму та перевідкрийте SonaShare.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>гарячі клавіші</value>
@@ -1470,7 +1470,7 @@
     <value>Скинути</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Усі гарячі клавіші та їхні власні налаштування завдань буде замінено типовими значеннями ShareX.</value>
+    <value>Усі гарячі клавіші та їхні власні налаштування завдань буде замінено типовими значеннями SonaShare.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>Скинути гарячі клавіші?</value>
@@ -1485,7 +1485,7 @@
     <value>Це завдання має власні налаштування</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Налаштування гарячих клавіш</value>
+    <value>SonaShare - Налаштування гарячих клавіш</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>Це можна будь-коли змінити в налаштуваннях програми.</value>
@@ -1497,7 +1497,7 @@
     <value>Акуратні контурні значки в кольорах вашої теми.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>У ShareX з'явилися нові значки. Виберіть вигляд, який вам до вподоби.</value>
+    <value>У SonaShare з'явилися нові значки. Виберіть вигляд, який вам до вподоби.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>Виберіть значки</value>
@@ -1506,13 +1506,13 @@
     <value>Не вдалося записати зображення до шляху:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>Редагувати в редакторі зображень ShareX</value>
+    <value>Редагувати в редакторі зображень SonaShare</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>Редагувати у фоторедакторі ShareX</value>
+    <value>Редагувати у фоторедакторі SonaShare</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>Вивантажити з ShareX</value>
+    <value>Вивантажити з SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Скасувати</value>
@@ -1527,7 +1527,7 @@
     <value>Ви намагаєтеся завантажити великий файл.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - Завантаження великого файлу</value>
+    <value>SonaShare - Завантаження великого файлу</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>Журнал налагодження може містити конфіденційну інформацію. Ви впевнені, що хочете продовжити?</value>
@@ -1632,7 +1632,7 @@
     <value>Зроблено</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>Стежити за ShareX...</value>
+    <value>Стежити за SonaShare...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>Повноекранний</value>
@@ -1782,7 +1782,7 @@
     <value>Показати журнал налагодження...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>Показати ShareX</value>
+    <value>Показати SonaShare</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Статистика...</value>
@@ -1926,7 +1926,7 @@
     <value>Шлях до файлу</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>Перетягнуті сюди файли буде завантажено за допомогою ShareX.</value>
+    <value>Перетягнуті сюди файли буде завантажено за допомогою SonaShare.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Папка</value>
@@ -2019,7 +2019,7 @@
     <value>Поділитися вибраною URL-адресою</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>Гарячі клавіші ShareX</value>
+    <value>Гарячі клавіші SonaShare</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Скоротити вибрану URL-адресу</value>
@@ -2049,7 +2049,7 @@
     <value>Текст</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>Перетягнутий сюди текст буде завантажено за допомогою ShareX.</value>
+    <value>Перетягнутий сюди текст буде завантажено за допомогою SonaShare.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>Файл мініатюри</value>
@@ -2091,7 +2091,7 @@
     <value>Завантажити файли ({0})?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Завантаження файлів</value>
+    <value>SonaShare - Завантаження файлів</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Завантажити</value>
@@ -2104,7 +2104,7 @@
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>Немає доступу до файла „{0}“.
-Будь ласка, запустіть ShareX з правами адміністратора, щоб змінити шлях до особистої теки.</value>
+Будь ласка, запустіть SonaShare з правами адміністратора, щоб змінити шлях до особистої теки.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Додати...</value>
@@ -2173,7 +2173,7 @@
     <value>Завдання без дій після захоплення відображається як роздільник у меню швидких завдань.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Редактор меню швидких завдань</value>
+    <value>SonaShare - Редактор меню швидких завдань</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>Скасувати</value>
@@ -2260,7 +2260,7 @@
     <value>Затримка для знімка: {0}с</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX — Помилка</value>
+    <value>SonaShare — Помилка</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>Помилка під час експорту резервної копії:
@@ -2271,15 +2271,15 @@
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX не можна закрити під час активного запису екрана.
+    <value>SonaShare не можна закрити під час активного запису екрана.
 
 Ви хочете перервати активний запис екрану?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX згорнуто до системного лотка.</value>
+    <value>SonaShare згорнуто до системного лотка.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX актуальний!</value>
+    <value>SonaShare актуальний!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>Скасувати</value>
@@ -2291,7 +2291,7 @@
     <value>Скоротити</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - Скорочення URL</value>
+    <value>SonaShare - Скорочення URL</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@
     <value>Просторий</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>Дякуємо, що завантажили ShareX</value>
+    <value>Дякуємо, що завантажили SonaShare</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>Як у системі</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>Ласкаво просимо до ShareX</value>
+    <value>Ласкаво просимо до SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>Додати користувацький завантажувач «{0}»?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX — Підтвердження завантажувача</value>
+    <value>SonaShare — Підтвердження завантажувача</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>Файл не існує:
@@ -3096,10 +3096,10 @@
     <value>Зміщення тіні:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX — Налаштування завдань</value>
+    <value>SonaShare — Налаштування завдань</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX — Налаштування завдання для {0}</value>
+    <value>SonaShare — Налаштування завдання для {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>Показувати центральний перехрест</value>
@@ -3336,7 +3336,7 @@
     <value>URL для завантаження й передавання</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Завантаження URL</value>
+    <value>SonaShare - Завантаження URL</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@
     <value>Бажаєте повторити спробу завантаження з буфера обміну?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Ваше антивірусне програмне забезпечення або функція контрольованого доступу до папок у Windows може блокувати ShareX.</value>
+    <value>Ваше антивірусне програмне забезпечення або функція контрольованого доступу до папок у Windows може блокувати SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Ваш системний адміністратор вимкнув функцію вивантаження.</value>

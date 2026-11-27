@@ -163,7 +163,7 @@ internal sealed class AnimatedGifTrimmerDocument : IDisposable
         if (!reencode && !CanCopySelection(firstFrame, endFrameExclusive)) return false;
 
         string temporary = Path.Combine(Path.GetDirectoryName(Path.GetFullPath(output))!,
-            $".sharex-gif-trim-{Guid.NewGuid():N}.gif");
+            $".sonashare-gif-trim-{Guid.NewGuid():N}.gif");
         try
         {
             if (reencode) Reencode(temporary, firstFrame, endFrameExclusive, crop, size, progress, token);

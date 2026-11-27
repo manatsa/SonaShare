@@ -325,10 +325,10 @@
     <value>Inställningar</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX – Historik</value>
+    <value>SonaShare – Historik</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX – Bildhistorik</value>
+    <value>SonaShare – Bildhistorik</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>Förkortad URL</value>
@@ -576,7 +576,7 @@
     <value>Tid på dygnet</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX – Statistik</value>
+    <value>SonaShare – Statistik</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Idag</value>

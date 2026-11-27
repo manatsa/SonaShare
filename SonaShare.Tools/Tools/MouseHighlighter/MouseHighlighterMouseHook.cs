@@ -51,7 +51,7 @@ internal sealed class MouseHighlighterMouseHook : IDisposable
         _thread = new Thread(() => Run(initialized))
         {
             IsBackground = true,
-            Name = "ShareX mouse highlighter input",
+            Name = "SonaShare mouse highlighter input",
             Priority = ThreadPriority.AboveNormal
         };
         _thread.Start();

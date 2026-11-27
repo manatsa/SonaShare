@@ -125,7 +125,7 @@
     <value>儲存</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - 影像分析選項</value>
+    <value>SonaShare - 影像分析選項</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>測試連線</value>
@@ -212,7 +212,7 @@
     <value>選擇區域...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - 分析影像</value>
+    <value>SonaShare - 分析影像</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>建立 GIF 失敗：{0}</value>
@@ -335,7 +335,7 @@
     <value>GIF 時間軸與裁剪選取範圍</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - 動畫 GIF 裁剪工具</value>
+    <value>SonaShare - 動畫 GIF 裁剪工具</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>此 GIF 包含純文字圖形區塊，無損裁剪工具無法安全複製該區塊。</value>
@@ -396,7 +396,7 @@
     <value>選擇影像以在此處預覽。</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - 背景移除</value>
+    <value>SonaShare - 背景移除</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>無法切換選取的視窗。{0}</value>
@@ -423,7 +423,7 @@
     <value>選擇視窗</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - 無框線視窗</value>
+    <value>SonaShare - 無框線視窗</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>再次切換以還原原始框線和視窗大小。</value>
@@ -450,7 +450,7 @@
     <value>寬度: {0} px | 高度: {1} px | 面積: {2} px | 周長: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - 尺規</value>
+    <value>SonaShare - 尺規</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>剪貼簿內容</value>
@@ -501,7 +501,7 @@
     <value>重新整理</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - 剪貼簿檢視器</value>
+    <value>SonaShare - 剪貼簿檢視器</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>{0} 的索引</value>
@@ -588,7 +588,7 @@
     <value>選擇要索引的資料夾</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - 目錄索引器</value>
+    <value>SonaShare - 目錄索引器</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>顯示大小</value>
@@ -711,7 +711,7 @@
     <value>第二個檔案</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - 雜湊檢查器</value>
+    <value>SonaShare - 雜湊檢查器</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>停止</value>
@@ -801,7 +801,7 @@
     <value>圖示另存新檔</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - 圖示轉換器</value>
+    <value>SonaShare - 圖示轉換器</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>大小</value>
@@ -879,7 +879,7 @@
     <value>方向</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - 影像合併器</value>
+    <value>SonaShare - 影像合併器</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>間距</value>
@@ -930,7 +930,7 @@
     <value>選擇影像 1 和影像 2 以顯示比較預覽。</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - 影像比較器</value>
+    <value>SonaShare - 影像比較器</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>滑桿</value>
@@ -1056,7 +1056,7 @@
     <value>行</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - 影像分割器</value>
+    <value>SonaShare - 影像分割器</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>分割影像</value>
@@ -1113,7 +1113,7 @@
     <value>輸出</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - 影像縮圖產生器</value>
+    <value>SonaShare - 影像縮圖產生器</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>縮圖大小</value>
@@ -1170,7 +1170,7 @@
     <value>{0:n0} 個資料夾</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>由 ShareX Directory Indexer 於 {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'} 產生。可從此處下載最新版本：{1}</value>
+    <value>由 SonaShare Directory Indexer 於 {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'} 產生。可從此處下載最新版本：{1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>單击控制項進行檢查  |  按 Esc 取消</value>
@@ -1251,7 +1251,7 @@
     <value>選擇視窗</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - 檢查視窗</value>
+    <value>SonaShare - 檢查視窗</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>視窗資訊</value>
@@ -1355,10 +1355,10 @@
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - 中繼資料</value>
+    <value>SonaShare - 中繼資料</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - 中繼資料 - {0}</value>
+    <value>SonaShare - 中繼資料 - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>取消</value>
@@ -1439,7 +1439,7 @@
     <value>紅色</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - 顯示器測試</value>
+    <value>SonaShare - 顯示器測試</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>速度</value>
@@ -1451,7 +1451,7 @@
     <value>使用透明顏色禁用持續突出顯示。</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>ShareX 啟動時會自動啟動</value>
+    <value>SonaShare 啟動時會自動啟動</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>圓圈突出顯示</value>
@@ -1616,7 +1616,7 @@
     <value>範圍</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - 網路監控器</value>
+    <value>SonaShare - 網路監控器</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>開始</value>
@@ -1703,7 +1703,7 @@
     <value>分隔段落</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - 光學字元辨識</value>
+    <value>SonaShare - 光學字元辨識</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>單行</value>
@@ -1805,7 +1805,7 @@
     <value>螢幕邊缘偏移</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - 置顶於螢幕選項</value>
+    <value>SonaShare - 置顶於螢幕選項</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>大小和不透明度</value>
@@ -1841,7 +1841,7 @@
     <value>選擇區域...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - 置顶於螢幕</value>
+    <value>SonaShare - 置顶於螢幕</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>關閉</value>
@@ -1928,7 +1928,7 @@
     <value>選擇包含 QR 碼的影像</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - QR 碼</value>
+    <value>SonaShare - QR 碼</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>上傳</value>
@@ -2048,7 +2048,7 @@
     <value>容差：{0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - 測量</value>
+    <value>SonaShare - 測量</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>選擇影片以開始。</value>
@@ -2141,7 +2141,7 @@
     <value>結果</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - 影片轉換器</value>
+    <value>SonaShare - 影片轉換器</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>更小的檔案</value>
@@ -2186,7 +2186,7 @@
     <value>播放位置</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - 影片播放器</value>
+    <value>SonaShare - 影片播放器</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>取消靜音</value>
@@ -2270,7 +2270,7 @@
     <value>選擇影片</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - 影片縮圖產生器</value>
+    <value>SonaShare - 影片縮圖產生器</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>顯示時間戳</value>
@@ -2372,7 +2372,7 @@
     <value>影片時間軸和剪輯選取範圍</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - 影片剪輯</value>
+    <value>SonaShare - 影片剪輯</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>剪輯模式：</value>

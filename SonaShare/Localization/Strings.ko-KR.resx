@@ -65,7 +65,7 @@
     <value>업데이트 확인 중...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>저작권 © 2007–2026 ShareX 팀</value>
+    <value>저작권 © 2007–2026 SonaShare 팀</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>기부</value>
@@ -77,7 +77,7 @@
     <value>Microsoft Store 빌드</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>새 버전의 ShareX를 사용할 수 있습니다</value>
+    <value>새 버전의 SonaShare를 사용할 수 있습니다</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>개인정보 처리방침</value>
@@ -92,10 +92,10 @@
     <value>팀</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - 정보</value>
+    <value>SonaShare - 정보</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>ShareX가 최신 버전입니다.</value>
+    <value>SonaShare가 최신 버전입니다.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>업데이트 확인에 실패했습니다.</value>
@@ -128,7 +128,7 @@
     <value>구분선</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - 작업 도구 모음 편집</value>
+    <value>SonaShare - 작업 도구 모음 편집</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>닫기</value>
@@ -143,7 +143,7 @@
     <value>위치 잠금</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>ShareX 시작 시 열기</value>
+    <value>SonaShare 시작 시 열기</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>항상 위</value>
@@ -152,7 +152,7 @@
     <value>드래그하여 이동하고 마우스 오른쪽 버튼으로 메뉴 열기</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - 작업 도구 모음</value>
+    <value>SonaShare - 작업 도구 모음</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>업로드 후</value>
@@ -230,7 +230,7 @@
     <value>캡처한 내용을 검토하고 다음 작업을 선택하세요.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - 캡처 후</value>
+    <value>SonaShare - 캡처 후</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>클립보드 형식</value>
@@ -272,28 +272,28 @@
     <value>링크 열기</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - 업로드 후</value>
+    <value>SonaShare - 업로드 후</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>업로드 완료</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>ShareX 설정을 재설정하시겠습니까?</value>
+    <value>SonaShare 설정을 재설정하시겠습니까?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>시작up has been disabled by your organization</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByUser_Text" xml:space="preserve">
-    <value>작업 관리자에 의해 ShareX를 시작 프로그램으로 지정할 수 없습니다</value>
+    <value>작업 관리자에 의해 SonaShare를 시작 프로그램으로 지정할 수 없습니다</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_EnabledByPolicy_Text" xml:space="preserve">
     <value>시작up has been enabled by your organization</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>컴퓨터를 켤 때 ShareX도 실행하기</value>
+    <value>컴퓨터를 켤 때 SonaShare도 실행하기</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>설정을 적용하려면 스팀에서 ShareX를 다시 실행해야 합니다.</value>
+    <value>설정을 적용하려면 스팀에서 SonaShare를 다시 실행해야 합니다.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>강조 색</value>
@@ -395,7 +395,7 @@
     <value>스크린샷 폴더 경로 선택</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>ShareX 개인 폴더 경로 선택</value>
+    <value>SonaShare 개인 폴더 경로 선택</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>크롬 확장 기능</value>
@@ -494,7 +494,7 @@
     <value>내보내기 및 가져오기</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>ShareX 백업 내보내기</value>
+    <value>SonaShare 백업 내보내기</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>백업 내보내는 중...</value>
@@ -551,7 +551,7 @@
     <value>불러오기...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>ShareX 백업 가져오기</value>
+    <value>SonaShare 백업 가져오기</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>백업 가져오는 중...</value>
@@ -563,10 +563,10 @@
     <value>dev build 설치...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>ShareX 크롬 확장 기능 설치하기...</value>
+    <value>SonaShare 크롬 확장 기능 설치하기...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>ShareX 파이어폭스 애드온 설치하기...</value>
+    <value>SonaShare 파이어폭스 애드온 설치하기...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>연계 기능</value>
@@ -662,7 +662,7 @@
     <value>지금 다시 시작</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>이 변경 사항을 적용하려면 ShareX를 다시 시작하세요.</value>
+    <value>이 변경 사항을 적용하려면 SonaShare를 다시 시작하세요.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>마우스 오른쪽 버튼을 클릭하여 변수를 삽입하세요.</value>
@@ -695,10 +695,10 @@
     <value>설정이 초기화되었습니다.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>ShareX 백업</value>
+    <value>SonaShare 백업</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>ShareX 개인 폴더</value>
+    <value>SonaShare 개인 폴더</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>클립보드 내용 뷰어 표시</value>
@@ -707,10 +707,10 @@
     <value>열 표시</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Windows 탐색기의 컨택스트 메뉴에 "ShareX 이미지 편집기에서 편집" 버튼 표시</value>
+    <value>Windows 탐색기의 컨택스트 메뉴에 "SonaShare 이미지 편집기에서 편집" 버튼 표시</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Windows 탐색기의 컨택스트 메뉴에 "ShareX 사진 편집기에서 편집" 버튼 표시</value>
+    <value>Windows 탐색기의 컨택스트 메뉴에 "SonaShare 사진 편집기에서 편집" 버튼 표시</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>파일을 삭제하기 전에 확인 요청</value>
@@ -737,7 +737,7 @@
     <value>최근 작업을 트레이 메뉴에 보여주기</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Windows 탐색기의 "보내기" 컨텍스트 메뉴에 ShareX 표시하기</value>
+    <value>Windows 탐색기의 "보내기" 컨텍스트 메뉴에 SonaShare 표시하기</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>제목 표시</value>
@@ -746,7 +746,7 @@
     <value>트레이 아이콘 표시하기</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Windows 탐색기의 컨텍스트 메뉴에 "ShareX로 업로드하기" 표시하기</value>
+    <value>Windows 탐색기의 컨텍스트 메뉴에 "SonaShare로 업로드하기" 표시하기</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>동시 업로드 수:</value>
@@ -860,16 +860,16 @@
     <value>컴퓨터별 업로더 구성 사용</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>하얀색 ShareX 아이콘 사용</value>
+    <value>하얀색 SonaShare 아이콘 사용</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>사용자 ID:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>ShareX가 열려 있을 때 스팀에서 실행 중이라고 띄우기</value>
+    <value>SonaShare가 열려 있을 때 스팀에서 실행 중이라고 띄우기</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - 프로그램 설정</value>
+    <value>SonaShare - 프로그램 설정</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>중지</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - 자동 캡처</value>
+    <value>SonaShare - 자동 캡처</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>작업이 완료될 때까지 대기</value>
@@ -944,7 +944,7 @@
     <value>미리 보기를 사용할 수 없음</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - 업로드 전</value>
+    <value>SonaShare - 업로드 전</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>업로드</value>
@@ -1034,13 +1034,13 @@
     <value>닫기</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX - 확인</value>
+    <value>SonaShare - 확인</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>사용자 지정 업로더를 만들거나 .sxcu 파일을 가져오세요.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>ShareX 사용자 지정 업로더</value>
+    <value>SonaShare 사용자 지정 업로더</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>삭제 URL</value>
@@ -1229,7 +1229,7 @@
     <value>텍스트 또는 URL 입력</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>ShareX 텍스트 업로드 테스트</value>
+    <value>SonaShare 텍스트 업로드 테스트</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>텍스트 업로더</value>
@@ -1238,7 +1238,7 @@
     <value>미리 보기 URL</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - 사용자 지정 업로더 설정</value>
+    <value>SonaShare - 사용자 지정 업로더 설정</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>URL 공유 서비스</value>
@@ -1298,7 +1298,7 @@
     <value>시작 경로:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - 디버그 로그</value>
+    <value>SonaShare - 디버그 로그</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>업로드</value>
@@ -1346,13 +1346,13 @@
     <value>텍스트 파일</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - 디스플레이 진단</value>
+    <value>SonaShare - 디스플레이 진단</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>여기에 놓기</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - 끌어서 놓기로 업로드</value>
+    <value>SonaShare - 끌어서 놓기로 업로드</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>오류</value>
@@ -1364,7 +1364,7 @@
     <value>FFmpeg가 없습니다</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>ShareX에 포함된 FFmpeg는 64비트 운영 체제만 지원합니다.</value>
+    <value>SonaShare에 포함된 FFmpeg는 64비트 운영 체제만 지원합니다.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>FFmpeg 오류</value>
@@ -1385,7 +1385,7 @@
     <value>이 이름의 파일이 이미 있습니다</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>새 파일 이름을 선택하거나 ShareX가 계속할 방법을 선택하세요.</value>
+    <value>새 파일 이름을 선택하거나 SonaShare가 계속할 방법을 선택하세요.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>새 파일 이름</value>
@@ -1394,7 +1394,7 @@
     <value>덮어쓰기</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - 파일을 어떻게 저장할까요?</value>
+    <value>SonaShare - 파일을 어떻게 저장할까요?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>새 이름 사용</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-다른 단축키를 사용하거나 충돌하는 어플리케이션을 종료한 뒤 ShareX를 다시 실행해 주세요.</value>
+다른 단축키를 사용하거나 충돌하는 어플리케이션을 종료한 뒤 SonaShare를 다시 실행해 주세요.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>단축키</value>
@@ -1470,7 +1470,7 @@
     <value>초기화</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>모든 단축키와 사용자 지정 작업 설정이 ShareX 기본값으로 대체됩니다.</value>
+    <value>모든 단축키와 사용자 지정 작업 설정이 SonaShare 기본값으로 대체됩니다.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>단축키를 초기화할까요?</value>
@@ -1485,7 +1485,7 @@
     <value>이 작업에는 사용자 지정 설정이 있습니다</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - 단축키 설정</value>
+    <value>SonaShare - 단축키 설정</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>이 설정은 응용 프로그램 설정에서 언제든지 변경할 수 있습니다.</value>
@@ -1497,7 +1497,7 @@
     <value>테마 색상을 따르는 깔끔한 선 아이콘입니다.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>ShareX에 새 아이콘이 추가되었습니다. 원하는 모양을 선택하세요.</value>
+    <value>SonaShare에 새 아이콘이 추가되었습니다. 원하는 모양을 선택하세요.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>아이콘 선택</value>
@@ -1506,13 +1506,13 @@
     <value>Could not write 이미지 to 경로:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>ShareX 이미지 편집기에서 편집</value>
+    <value>SonaShare 이미지 편집기에서 편집</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>ShareX 사진 편집기에서 편집</value>
+    <value>SonaShare 사진 편집기에서 편집</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>ShareX로 업로드</value>
+    <value>SonaShare로 업로드</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>취소</value>
@@ -1527,7 +1527,7 @@
     <value>대용량 파일을 업로드하려고 합니다.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - 대용량 파일 업로드</value>
+    <value>SonaShare - 대용량 파일 업로드</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>디버그 로그에 민감한 정보가 포함될 수 있습니다. 계속하시겠습니까?</value>
@@ -1632,7 +1632,7 @@
     <value>완료</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>ShareX 팔로우...</value>
+    <value>SonaShare 팔로우...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>전체화면</value>
@@ -1782,7 +1782,7 @@
     <value>디버그 로그 표시...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>ShareX 표시</value>
+    <value>SonaShare 표시</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>통계...</value>
@@ -1926,7 +1926,7 @@
     <value>파일 경로</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>여기에 놓은 파일은 ShareX에서 업로드합니다.</value>
+    <value>여기에 놓은 파일은 SonaShare에서 업로드합니다.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>폴더</value>
@@ -2019,7 +2019,7 @@
     <value>선택한 URL 공유</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>ShareX 단축키</value>
+    <value>SonaShare 단축키</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>선택한 URL 단축</value>
@@ -2049,7 +2049,7 @@
     <value>텍스트</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>여기에 놓은 텍스트는 ShareX에서 업로드합니다.</value>
+    <value>여기에 놓은 텍스트는 SonaShare에서 업로드합니다.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>축소판 파일</value>
@@ -2091,7 +2091,7 @@
     <value>파일 {0}개를 업로드할까요?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - 파일 업로드</value>
+    <value>SonaShare - 파일 업로드</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>업로드</value>
@@ -2104,7 +2104,7 @@
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>"{0}" 파일에 접근할 수 없습니다.
-개인 폴더를 변경하려면 ShareX를 관리자 권한으로 실행해 주세요.</value>
+개인 폴더를 변경하려면 SonaShare를 관리자 권한으로 실행해 주세요.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>추가...</value>
@@ -2173,7 +2173,7 @@
     <value>캡처 후 작업이 없는 항목은 빠른 작업 메뉴에 구분선으로 표시됩니다.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - 빠른 작업 메뉴 편집기</value>
+    <value>SonaShare - 빠른 작업 메뉴 편집기</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>취소</value>
@@ -2260,7 +2260,7 @@
     <value>스크린샷 delay: {0}s</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX - 오류</value>
+    <value>SonaShare - 오류</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>백업을 내보내는 중 오류 발생:
@@ -2271,15 +2271,15 @@
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX cannot be closed while 화면 녹화 is active.
+    <value>SonaShare cannot be closed while 화면 녹화 is active.
 
 Do you want to abort the active 화면 녹화?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>ShareX가 시스템 트레이로 최소화되었습니다.</value>
+    <value>SonaShare가 시스템 트레이로 최소화되었습니다.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>ShareX가 최신 상태입니다!</value>
+    <value>SonaShare가 최신 상태입니다!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>취소</value>
@@ -2291,7 +2291,7 @@ Do you want to abort the active 화면 녹화?</value>
     <value>단축</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - URL 단축</value>
+    <value>SonaShare - URL 단축</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@ Do you want to abort the active 화면 녹화?</value>
     <value>넓게</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>ShareX를 다운로드해 주셔서 감사합니다</value>
+    <value>SonaShare를 다운로드해 주셔서 감사합니다</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>시스템 설정 사용</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>ShareX에 오신 것을 환영합니다</value>
+    <value>SonaShare에 오신 것을 환영합니다</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>사용자 지정 업로더 "{0}"을(를) 추가하시겠습니까?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX - 사용자 지정 업로더 확인</value>
+    <value>SonaShare - 사용자 지정 업로더 확인</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>파일이 없습니다:
@@ -3096,10 +3096,10 @@ Do you want to abort the active 화면 녹화?</value>
     <value>그림자 오프셋:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - 작업 설정</value>
+    <value>SonaShare - 작업 설정</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - {0} 작업 설정</value>
+    <value>SonaShare - {0} 작업 설정</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>가운데 십자선 표시</value>
@@ -3336,7 +3336,7 @@ Do you want to abort the active 화면 녹화?</value>
     <value>다운로드하여 업로드할 URL</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - URL 업로드</value>
+    <value>SonaShare - URL 업로드</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@ You can later disable it from "After 캡처 tasks" 메뉴.</value>
     <value>Would you like to retry 클립보드 업로드?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Your anti-virus software or the controlled 폴더 access feature in 창s could be blocking ShareX.</value>
+    <value>Your anti-virus software or the controlled 폴더 access feature in 창s could be blocking SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Your system admin disabled the 업로드 feature.</value>

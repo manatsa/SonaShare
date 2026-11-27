@@ -365,7 +365,7 @@
     <value>Standart renkler</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Renk seçici</value>
+    <value>SonaShare - Renk seçici</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Sarı %</value>
@@ -431,7 +431,7 @@
     <value>Yükle</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ShareX güncellemelerini ve gereken diğer dosyaları indirin.</value>
+    <value>SonaShare güncellemelerini ve gereken diğer dosyaları indirin.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>İndir</value>
@@ -443,12 +443,12 @@
     <value>Geçersiz dijital imza</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows, indirilen yükleyicide geçerli bir dijital imza olduğunu doğrulayamadı. Dosya değiştirilmiş veya resmi bir ShareX yükleyicisi olmayabilir.
+    <value>Windows, indirilen yükleyicide geçerli bir dijital imza olduğunu doğrulayamadı. Dosya değiştirilmiş veya resmi bir SonaShare yükleyicisi olmayabilir.
 
 Yine de çalıştırmak istiyor musunuz?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Dosya indirici</value>
+    <value>SonaShare - Dosya indirici</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Mutlak boyut</value>
@@ -505,7 +505,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Hata raporu gönder</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Hata</value>
+    <value>SonaShare - Hata</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Beklenmeyen bir hata oluştu.</value>
@@ -670,7 +670,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Sürükle bırak ile yükle</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>ShareX kapat</value>
+    <value>SonaShare kapat</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Dosya yükle</value>
@@ -898,7 +898,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Görüntü aç</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Görüntüleyici</value>
+    <value>SonaShare - Görüntüleyici</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Büyük kare</value>
@@ -922,7 +922,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Girdi</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>İptal</value>
@@ -949,7 +949,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Çıktı</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Otomatik olarak tespit et</value>
@@ -1042,7 +1042,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Önizleme...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Yazdırma seçenekleri</value>
+    <value>SonaShare - Yazdırma seçenekleri</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 Gün</value>
@@ -1390,7 +1390,7 @@ Yine de çalıştırmak istiyor musunuz?</value>
     <value>Güncelleştirme mevcut</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX güncelleştirmesi mevcut</value>
+    <value>SonaShare güncelleştirmesi mevcut</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Değişiklik günlüğünü görüntüle</value>

@@ -957,7 +957,7 @@ public sealed class ApplicationSettingsViewModel : INotifyPropertyChanged, IDisp
     {
         bool confirmed = InvokeOnMainThread(() => MessageBox.Show(
             Strings.ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings,
-            "ShareX - " + Strings.Confirmation,
+            "SonaShare - " + Strings.Confirmation,
             MessageBoxButtons.YesNo,
             MessageBoxIcon.Exclamation) == MessageBoxResult.Yes);
 

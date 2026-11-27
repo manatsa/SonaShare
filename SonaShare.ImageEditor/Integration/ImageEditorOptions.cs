@@ -64,12 +64,12 @@ namespace SonaShare.ImageEditor.Integration
         // How far the user dragged the top toolbar from its default top center position, in DIPs.
         public double TopToolbarOffsetX { get; set; }
         public double TopToolbarOffsetY { get; set; }
-        // Uses the smaller, denser toolbar layout of ShareX 21, like the compact region capture toolbar.
+        // Uses the smaller, denser toolbar layout of SonaShare 21, like the compact region capture toolbar.
         public bool CompactToolbar { get; set; } = false;
         public bool ShowExitConfirmation { get; set; } = true;
         public bool ZoomToFitOnOpen { get; set; } = false;
         public bool QuickCrop { get; set; } = true;
-        // Like ShareX 21 and region capture: right-clicking a shape deletes it instead of opening the context menu.
+        // Like SonaShare 21 and region capture: right-clicking a shape deletes it instead of opening the context menu.
         public bool RightClickDeletesShape { get; set; } = false;
         public bool AutoCloseEditorOnTask { get; set; } = false;
         public bool AutoCopyImageToClipboard { get; set; } = false;

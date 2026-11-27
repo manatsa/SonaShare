@@ -820,7 +820,7 @@
     <value>Paletas</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>Sprite del editor de píxeles de ShareX</value>
+    <value>Sprite del editor de píxeles de SonaShare</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>Modo de fusión</value>
@@ -1795,9 +1795,9 @@
     <value>Editor de píxeles</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - Editor de píxeles</value>
+    <value>SonaShare - Editor de píxeles</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - Editor de píxeles</value>
+    <value>{0} - SonaShare - Editor de píxeles</value>
   </data>
 </root>

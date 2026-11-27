@@ -206,7 +206,7 @@
     <value>قالب درخواست پشتیبانی نمی‌شود: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX - تنظیمات مقصد</value>
+    <value>SonaShare - تنظیمات مقصد</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>کلید API:</value>
@@ -863,7 +863,7 @@
     <value>ارسال</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX - ارسال ایمیل</value>
+    <value>SonaShare - ارسال ایمیل</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>موضوع</value>
@@ -1079,7 +1079,7 @@
     <value>انصراف</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX - مجوز</value>
+    <value>SonaShare - مجوز</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>در انتظار تکمیل مجوز در مرورگر شما...</value>
@@ -1117,7 +1117,7 @@
     <value>میزبان ownCloud خالی است.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX - انتخاب</value>
+    <value>SonaShare - انتخاب</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>نتیجه</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX - پاسخ</value>
+    <value>SonaShare - پاسخ</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>URL کوتاه‌شده</value>
@@ -1370,7 +1370,7 @@
     <value>متن موردنظر برای بارگذاری را وارد یا جای‌گذاری کنید.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX - بارگذاری متن</value>
+    <value>SonaShare - بارگذاری متن</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>بارگذاری متن</value>
@@ -1493,7 +1493,7 @@
     <value>تأیید</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX - گزینه‌های ویدیوی YouTube</value>
+    <value>SonaShare - گزینه‌های ویدیوی YouTube</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>عنوان</value>

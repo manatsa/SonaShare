@@ -101,13 +101,13 @@ public partial class ErrorWindow : Window
 
     private void OnContinueClick(object? sender, RoutedEventArgs e)
     {
-        DebugHelper.WriteLine("ShareX continue.");
+        DebugHelper.WriteLine("SonaShare continue.");
         Close();
     }
 
     private void OnQuitClick(object? sender, RoutedEventArgs e)
     {
-        DebugHelper.WriteLine("ShareX closing. Reason: Unhandled exception.");
+        DebugHelper.WriteLine("SonaShare closing. Reason: Unhandled exception.");
         Close();
         AvaloniaBootstrapper.Shutdown();
     }

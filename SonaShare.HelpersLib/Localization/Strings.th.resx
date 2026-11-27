@@ -365,7 +365,7 @@
     <value>มาตรฐาน สี</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวเลือกสี</value>
+    <value>SonaShare - ตัวเลือกสี</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>เหลือง %</value>
@@ -431,7 +431,7 @@
     <value>ติดตั้ง</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ดาวน์โหลดการอัปเดต ShareX และไฟล์ที่จำเป็นอื่นๆ</value>
+    <value>ดาวน์โหลดการอัปเดต SonaShare และไฟล์ที่จำเป็นอื่นๆ</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>ดาวน์โหลด</value>
@@ -443,12 +443,12 @@
     <value>ลายเซ็นดิจิทัลไม่ถูกต้อง</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows ไม่สามารถตรวจสอบลายเซ็นดิจิทัลที่ถูกต้องสำหรับโปรแกรมติดตั้งที่ดาวน์โหลดมาได้ ไฟล์อาจถูกแก้ไขหรืออาจไม่ใช่โปรแกรมติดตั้ง ShareX อย่างเป็นทางการ
+    <value>Windows ไม่สามารถตรวจสอบลายเซ็นดิจิทัลที่ถูกต้องสำหรับโปรแกรมติดตั้งที่ดาวน์โหลดมาได้ ไฟล์อาจถูกแก้ไขหรืออาจไม่ใช่โปรแกรมติดตั้ง SonaShare อย่างเป็นทางการ
 
 คุณยังต้องการเรียกใช้หรือไม่?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวดาวน์โหลดไฟล์</value>
+    <value>SonaShare - ตัวดาวน์โหลดไฟล์</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>ขนาดสัมบูรณ์</value>
@@ -505,7 +505,7 @@
     <value>ส่ง ข้อบกพร่อง รายงาน</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - ข้อผิดพลาด</value>
+    <value>SonaShare - ข้อผิดพลาด</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>ไม่คาดคิด เกิดข้อผิดพลาด.</value>
@@ -670,7 +670,7 @@
     <value>ลากแล้ววาง อัปโหลด</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>ออกจาก ShareX</value>
+    <value>ออกจาก SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>อัปโหลด ไฟล์</value>
@@ -898,7 +898,7 @@
     <value>เปิดรูปภาพ</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวแสดงรูปภาพ</value>
+    <value>SonaShare - ตัวแสดงรูปภาพ</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>สี่เหลี่ยมขนาดใหญ่</value>
@@ -922,7 +922,7 @@
     <value>อินพุต</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
@@ -949,7 +949,7 @@
     <value>ผลลัพธ์</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>โดยอัตโนมัติ ตรวจจับ</value>
@@ -1042,7 +1042,7 @@
     <value>ตัวอย่าง...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - ตัวเลือกการพิมพ์</value>
+    <value>SonaShare - ตัวเลือกการพิมพ์</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 วัน</value>
@@ -1390,7 +1390,7 @@
     <value>อัปเดต พร้อมใช้งาน</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>มีอัปเดต ShareX</value>
+    <value>มีอัปเดต SonaShare</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>มุมมอง บันทึกการเปลี่ยนแปลง</value>

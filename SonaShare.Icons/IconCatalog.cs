@@ -25,7 +25,7 @@
 
 namespace SonaShare.Icons;
 
-/// <summary>Finds a ShareX icon by its key, a constant of one of the icon sets, such as <see cref="AppIcons"/>.</summary>
+/// <summary>Finds a SonaShare icon by its key, a constant of one of the icon sets, such as <see cref="AppIcons"/>.</summary>
 public static class IconCatalog
 {
     private static readonly Lock LegacyLock = new();
@@ -49,10 +49,10 @@ public static class IconCatalog
         }
     }
 
-    /// <summary>Returns the icon for <paramref name="key"/>, or null if it is not a ShareX icon key, such as a font glyph.</summary>
+    /// <summary>Returns the icon for <paramref name="key"/>, or null if it is not a SonaShare icon key, such as a font glyph.</summary>
     public static VectorIcon? Find(string? key) => Find(key, _pack);
 
-    /// <summary>Returns the icon for <paramref name="key"/> in <paramref name="pack"/>, or null if it is not a ShareX icon key.</summary>
+    /// <summary>Returns the icon for <paramref name="key"/> in <paramref name="pack"/>, or null if it is not a SonaShare icon key.</summary>
     public static VectorIcon? Find(string? key, IconPack pack)
     {
         if (string.IsNullOrEmpty(key))

@@ -31,7 +31,7 @@ using Avalonia.Media;
 namespace SonaShare.Icons;
 
 /// <summary>
-/// Shows a ShareX icon in the Foreground. Without a set Width and Height it takes the size of the icon's grid,
+/// Shows a SonaShare icon in the Foreground. Without a set Width and Height it takes the size of the icon's grid,
 /// where it is sharpest.
 /// </summary>
 public class IconView : Control

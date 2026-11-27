@@ -325,10 +325,10 @@
     <value>الإعدادات</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - السجل</value>
+    <value>SonaShare - السجل</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - سجل الصور</value>
+    <value>SonaShare - سجل الصور</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>عنوان URL المختصر</value>
@@ -576,7 +576,7 @@
     <value>أوقات اليوم</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - الإحصاءات</value>
+    <value>SonaShare - الإحصاءات</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>اليوم</value>

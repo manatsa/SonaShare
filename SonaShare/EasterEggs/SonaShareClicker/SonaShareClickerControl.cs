@@ -268,7 +268,7 @@ public sealed class SonaShareClickerControl : IDisposable
                         {
                             Orientation = Orientation.Horizontal,
                             Spacing = 7,
-                            Children = { Icon(AppIcons.Landmark, 18), AccentText(new TextBlock { Text = "ShareX Clicker", FontSize = 18 }) }
+                            Children = { Icon(AppIcons.Landmark, 18), AccentText(new TextBlock { Text = "SonaShare Clicker", FontSize = 18 }) }
                         },
                         new TextBlock { Text = "Build a tiny screenshot empire.", FontSize = 12, Opacity = 0.7 }
                     }

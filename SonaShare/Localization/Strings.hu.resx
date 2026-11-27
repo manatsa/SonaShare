@@ -65,7 +65,7 @@
     <value>Frissítések keresése...</value>
   </data>
   <data name="AboutWindow_Copyright" xml:space="preserve">
-    <value>Szerzői jog © 2007–2026 ShareX csapat</value>
+    <value>Szerzői jog © 2007–2026 SonaShare csapat</value>
   </data>
   <data name="AboutWindow_Donate" xml:space="preserve">
     <value>Adományozás</value>
@@ -77,7 +77,7 @@
     <value>Microsoft Store-változat</value>
   </data>
   <data name="AboutWindow_NewVersionAvailable" xml:space="preserve">
-    <value>A ShareX újabb verziója érhető el</value>
+    <value>A SonaShare újabb verziója érhető el</value>
   </data>
   <data name="AboutWindow_PrivacyPolicy" xml:space="preserve">
     <value>Adatvédelmi szabályzat</value>
@@ -92,10 +92,10 @@
     <value>Csapat</value>
   </data>
   <data name="AboutWindow_Title" xml:space="preserve">
-    <value>ShareX - Névjegy</value>
+    <value>SonaShare - Névjegy</value>
   </data>
   <data name="AboutWindow_UpToDate" xml:space="preserve">
-    <value>A ShareX naprakész.</value>
+    <value>A SonaShare naprakész.</value>
   </data>
   <data name="AboutWindow_UpdateCheckFailed" xml:space="preserve">
     <value>A frissítések keresése sikertelen.</value>
@@ -128,7 +128,7 @@
     <value>Elválasztó</value>
   </data>
   <data name="ActionsToolbarEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Műveleti eszköztár szerkesztése</value>
+    <value>SonaShare - Műveleti eszköztár szerkesztése</value>
   </data>
   <data name="ActionsToolbarWindow_Close" xml:space="preserve">
     <value>Bezárás</value>
@@ -143,7 +143,7 @@
     <value>Pozíció zárolása</value>
   </data>
   <data name="ActionsToolbarWindow_OpenAtStartup" xml:space="preserve">
-    <value>Megnyitás a ShareX indításakor</value>
+    <value>Megnyitás a SonaShare indításakor</value>
   </data>
   <data name="ActionsToolbarWindow_StayOnTop" xml:space="preserve">
     <value>Mindig felül</value>
@@ -152,7 +152,7 @@
     <value>Húzással mozgatható; jobb kattintással nyitható meg a menü</value>
   </data>
   <data name="ActionsToolbarWindow_Title" xml:space="preserve">
-    <value>ShareX - Műveleti eszköztár</value>
+    <value>SonaShare - Műveleti eszköztár</value>
   </data>
   <data name="AfterCaptureWindow_AfterUpload" xml:space="preserve">
     <value>Feltöltés után</value>
@@ -230,7 +230,7 @@
     <value>Tekintse át a rögzített tartalmat, és válassza ki a következő lépést.</value>
   </data>
   <data name="AfterCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Rögzítés után</value>
+    <value>SonaShare - Rögzítés után</value>
   </data>
   <data name="AfterUploadWindow_ClipboardFormats" xml:space="preserve">
     <value>Vágólapformátumok</value>
@@ -272,13 +272,13 @@
     <value>Hivatkozás megnyitása</value>
   </data>
   <data name="AfterUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Feltöltés után</value>
+    <value>SonaShare - Feltöltés után</value>
   </data>
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Feltöltés kész</value>
   </data>
   <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
-    <value>Would you like to visszaállítás ShareX beállítások?</value>
+    <value>Would you like to visszaállítás SonaShare beállítások?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
     <value>Indításup has been letiltva by your organization</value>
@@ -290,10 +290,10 @@
     <value>Indításup has been engedélyezve by your organization</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
-    <value>A ShareX futtatása a Windows indításakor</value>
+    <value>A SonaShare futtatása a Windows indításakor</value>
   </data>
   <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
-    <value>For beállítások to take effektus ShareX needs to be remegnyitásed from Steam.</value>
+    <value>For beállítások to take effektus SonaShare needs to be remegnyitásed from Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
     <value>Kiemelőszín</value>
@@ -395,7 +395,7 @@
     <value>Képernyőképek mappaútvonalának kiválasztása</value>
   </data>
   <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
-    <value>ShareX személyes mappa útvonalának kiválasztása</value>
+    <value>SonaShare személyes mappa útvonalának kiválasztása</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
     <value>Chrome kiterjesztés</value>
@@ -494,7 +494,7 @@
     <value>Exportálás és importálás</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
-    <value>ShareX biztonsági mentés exportálása</value>
+    <value>SonaShare biztonsági mentés exportálása</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
     <value>Biztonsági mentés exportálása...</value>
@@ -551,7 +551,7 @@
     <value>Importálás...</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
-    <value>ShareX biztonsági mentés importálása</value>
+    <value>SonaShare biztonsági mentés importálása</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
     <value>Biztonsági mentés importálása...</value>
@@ -563,10 +563,10 @@
     <value>Fejlesztői build telepítése...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
-    <value>Install ShareX Chrome kiterjesztés...</value>
+    <value>Install SonaShare Chrome kiterjesztés...</value>
   </data>
   <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
-    <value>Install ShareX Firefox hozzáadáson...</value>
+    <value>Install SonaShare Firefox hozzáadáson...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
     <value>Integráció</value>
@@ -662,7 +662,7 @@
     <value>Újraindítás most</value>
   </data>
   <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
-    <value>A módosítás alkalmazásához indítsa újra a ShareX-et.</value>
+    <value>A módosítás alkalmazásához indítsa újra a SonaShare-et.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
     <value>Kattintson jobb gombbal egy változó beszúrásához.</value>
@@ -695,10 +695,10 @@
     <value>A beállítások visszaállítva.</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
-    <value>ShareX biztonsági mentés</value>
+    <value>SonaShare biztonsági mentés</value>
   </data>
   <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
-    <value>ShareX személyes mappa</value>
+    <value>SonaShare személyes mappa</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
     <value>A vágólap tartalommegjelenítőjének megjelenítése</value>
@@ -707,10 +707,10 @@
     <value>Oszlopok megjelenítése</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>"Szerkesztés a ShareX képszerkesztőben" gomb megjelenítése a Windows Intéző helyi menüjében</value>
+    <value>"Szerkesztés a SonaShare képszerkesztőben" gomb megjelenítése a Windows Intéző helyi menüjében</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>"Szerkesztés a ShareX fotószerkesztőben" gomb megjelenítése a Windows Intéző helyi menüjében</value>
+    <value>"Szerkesztés a SonaShare fotószerkesztőben" gomb megjelenítése a Windows Intéző helyi menüjében</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
     <value>Megerősítés kérése fájlok törlése előtt</value>
@@ -737,7 +737,7 @@
     <value>Legutóbbi feladatok megjelenítése a tálcamenüben</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
-    <value>Mutassa a ShareX-et a "Küldés" gyorsmenüben</value>
+    <value>Mutassa a SonaShare-et a "Küldés" gyorsmenüben</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
     <value>Cím megjelenítése</value>
@@ -746,7 +746,7 @@
     <value>Tálca ikon mutatása</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
-    <value>Mutassa a "Feltöltés ShareX használatával" gombot a kontextus menüben</value>
+    <value>Mutassa a "Feltöltés SonaShare használatával" gombot a kontextus menüben</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
     <value>Egyidejű feltöltési limit:</value>
@@ -860,16 +860,16 @@
     <value>Gépspecifikus feltöltőkonfiguráció használata</value>
   </data>
   <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
-    <value>Fehér ShareX ikon használata</value>
+    <value>Fehér SonaShare ikon használata</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Felhasználónév:</value>
   </data>
   <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
-    <value>While ShareX is megnyitás, show "In-App" in Steam</value>
+    <value>While SonaShare is megnyitás, show "In-App" in Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Alkalmazás beállítások</value>
+    <value>SonaShare - Alkalmazás beállítások</value>
   </data>
   <data name="ApplicationSettingsWindow_Windows" xml:space="preserve">
     <value>Windows</value>
@@ -917,7 +917,7 @@
     <value>Leállítás</value>
   </data>
   <data name="AutoCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Automatikus rögzítés</value>
+    <value>SonaShare - Automatikus rögzítés</value>
   </data>
   <data name="AutoCaptureWindow_WaitTasks" xml:space="preserve">
     <value>Várakozás a feladatok befejezésére</value>
@@ -944,7 +944,7 @@
     <value>Nincs elérhető előnézet</value>
   </data>
   <data name="BeforeUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Feltöltés előtt</value>
+    <value>SonaShare - Feltöltés előtt</value>
   </data>
   <data name="BeforeUploadWindow_Upload" xml:space="preserve">
     <value>Feltöltés</value>
@@ -1034,13 +1034,13 @@
     <value>Bezárás</value>
   </data>
   <data name="CustomUploaderSettingsWindow_ConfirmationTitle" xml:space="preserve">
-    <value>ShareX – Megerősítés</value>
+    <value>SonaShare – Megerősítés</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CreateOrImport" xml:space="preserve">
     <value>Hozzon létre egyéni feltöltőt, vagy importáljon .sxcu-fájlt.</value>
   </data>
   <data name="CustomUploaderSettingsWindow_CustomUploaderFileType" xml:space="preserve">
-    <value>ShareX egyéni feltöltő</value>
+    <value>SonaShare egyéni feltöltő</value>
   </data>
   <data name="CustomUploaderSettingsWindow_DeletionURL" xml:space="preserve">
     <value>Törlési URL</value>
@@ -1229,7 +1229,7 @@
     <value>Szöveg- vagy URL-bemenet</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploadSample" xml:space="preserve">
-    <value>ShareX szövegfeltöltési teszt</value>
+    <value>SonaShare szövegfeltöltési teszt</value>
   </data>
   <data name="CustomUploaderSettingsWindow_TextUploader" xml:space="preserve">
     <value>Szövegfeltöltő</value>
@@ -1238,7 +1238,7 @@
     <value>Bélyegkép URL-je</value>
   </data>
   <data name="CustomUploaderSettingsWindow_Title" xml:space="preserve">
-    <value>ShareX - Egyéni feltöltők beállításai</value>
+    <value>SonaShare - Egyéni feltöltők beállításai</value>
   </data>
   <data name="CustomUploaderSettingsWindow_URLSharingService" xml:space="preserve">
     <value>URL-megosztó szolgáltatás</value>
@@ -1298,7 +1298,7 @@
     <value>Indítási útvonal:</value>
   </data>
   <data name="DebugLogWindow_Title" xml:space="preserve">
-    <value>ShareX - Hibakeresési napló</value>
+    <value>SonaShare - Hibakeresési napló</value>
   </data>
   <data name="DebugLogWindow_Upload" xml:space="preserve">
     <value>Feltöltés</value>
@@ -1346,13 +1346,13 @@
     <value>Szövegfájl</value>
   </data>
   <data name="DisplayDiagnosticsWindow_Title" xml:space="preserve">
-    <value>ShareX - Kijelződiagnosztika</value>
+    <value>SonaShare - Kijelződiagnosztika</value>
   </data>
   <data name="DragDropUploadWindow_DropHere" xml:space="preserve">
     <value>Húzza ide</value>
   </data>
   <data name="DragDropUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - Feltöltés húzással</value>
+    <value>SonaShare - Feltöltés húzással</value>
   </data>
   <data name="Error" xml:space="preserve">
     <value>Hiba</value>
@@ -1364,7 +1364,7 @@
     <value>Az FFmpeg hiányzik</value>
   </data>
   <data name="FFmpegOnlySupports64BitOperatingSystems" xml:space="preserve">
-    <value>A ShareX-hez mellékelt FFmpeg csak 64 bites operációs rendszereket támogat.</value>
+    <value>A SonaShare-hez mellékelt FFmpeg csak 64 bites operációs rendszereket támogat.</value>
   </data>
   <data name="FFmpeg_FFmpeg_error" xml:space="preserve">
     <value>FFmpeg hiba</value>
@@ -1385,7 +1385,7 @@
     <value>Már létezik ilyen nevű fájl</value>
   </data>
   <data name="FileExistWindow_Instruction" xml:space="preserve">
-    <value>Válasszon új fájlnevet, vagy adja meg, hogyan folytassa a ShareX.</value>
+    <value>Válasszon új fájlnevet, vagy adja meg, hogyan folytassa a SonaShare.</value>
   </data>
   <data name="FileExistWindow_NewFileName" xml:space="preserve">
     <value>Új fájlnév</value>
@@ -1394,7 +1394,7 @@
     <value>Felülírás</value>
   </data>
   <data name="FileExistWindow_Title" xml:space="preserve">
-    <value>ShareX - Hogyan legyen mentve a fájl?</value>
+    <value>SonaShare - Hogyan legyen mentve a fájl?</value>
   </data>
   <data name="FileExistWindow_UseNewName" xml:space="preserve">
     <value>Új név használata</value>
@@ -1410,7 +1410,7 @@
 
 {1}
 
-Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó akalmazást, majd indítsd újra a ShareX-et.</value>
+Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó akalmazást, majd indítsd újra a SonaShare-et.</value>
   </data>
   <data name="HotkeyManager_ShowFailedHotkeys_hotkey" xml:space="preserve">
     <value>gyorsbillentyű</value>
@@ -1470,7 +1470,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Visszaállítás</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysDescription" xml:space="preserve">
-    <value>Minden gyorsbillentyűt és egyéni feladatbeállítást a ShareX alapértelmezett értékei váltanak fel.</value>
+    <value>Minden gyorsbillentyűt és egyéni feladatbeállítást a SonaShare alapértelmezett értékei váltanak fel.</value>
   </data>
   <data name="HotkeySettingsWindow_ResetHotkeysQuestion" xml:space="preserve">
     <value>Visszaállítja a gyorsbillentyűket?</value>
@@ -1485,7 +1485,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Ez a feladat egyéni beállításokat használ</value>
   </data>
   <data name="HotkeySettingsWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Gyorsbillentyű-beállítások</value>
+    <value>SonaShare - Gyorsbillentyű-beállítások</value>
   </data>
   <data name="IconPackPrompt_ChangeLater" xml:space="preserve">
     <value>Ezt bármikor módosíthatja az alkalmazás beállításaiban.</value>
@@ -1497,7 +1497,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Letisztult vonalas ikonok, amelyek a téma színeit követik.</value>
   </data>
   <data name="IconPackPrompt_Subtitle" xml:space="preserve">
-    <value>A ShareX új ikonokat kapott. Válassza ki az Önnek tetsző megjelenést.</value>
+    <value>A SonaShare új ikonokat kapott. Válassza ki az Önnek tetsző megjelenést.</value>
   </data>
   <data name="IconPackPrompt_Title" xml:space="preserve">
     <value>Válassza ki az ikonokat</value>
@@ -1506,13 +1506,13 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Could not write kép to elérési út:</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
-    <value>Szerkesztés a ShareX képszerkesztőben</value>
+    <value>Szerkesztés a SonaShare képszerkesztőben</value>
   </data>
   <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
-    <value>Szerkesztés a ShareX fotószerkesztőben</value>
+    <value>Szerkesztés a SonaShare fotószerkesztőben</value>
   </data>
   <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
-    <value>Feltöltés with ShareX</value>
+    <value>Feltöltés with SonaShare</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
     <value>Mégse</value>
@@ -1527,7 +1527,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Nagy méretű fájlt készül feltölteni.</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Title" xml:space="preserve">
-    <value>ShareX - Nagy fájl feltöltése</value>
+    <value>SonaShare - Nagy fájl feltöltése</value>
   </data>
   <data name="MainForm_UploadDebugLogWarning" xml:space="preserve">
     <value>The debug log can contain sensitive informátumion. Are you sure you want to proceed?</value>
@@ -1632,7 +1632,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Kész</value>
   </data>
   <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
-    <value>ShareX követése...</value>
+    <value>SonaShare követése...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
     <value>Fullképernyő</value>
@@ -1782,7 +1782,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Hibakeresési napló megjelenítése...</value>
   </data>
   <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
-    <value>ShareX megjelenítése</value>
+    <value>SonaShare megjelenítése</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
     <value>Statisztika...</value>
@@ -1926,7 +1926,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Fájl elérési út</value>
   </data>
   <data name="MainWindow_FilesDroppedUploadDescription" xml:space="preserve">
-    <value>Az ide ejtett fájlokat a ShareX feltölti.</value>
+    <value>Az ide ejtett fájlokat a SonaShare feltölti.</value>
   </data>
   <data name="MainWindow_Folder" xml:space="preserve">
     <value>Mappa</value>
@@ -2019,7 +2019,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Kijelölt URL megosztása</value>
   </data>
   <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
-    <value>ShareX gyorsbillentyűk</value>
+    <value>SonaShare gyorsbillentyűk</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
     <value>Kijelölt URL rövidítése</value>
@@ -2049,7 +2049,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Szöveg</value>
   </data>
   <data name="MainWindow_TextDroppedUploadDescription" xml:space="preserve">
-    <value>Az ide ejtett szöveget a ShareX feltölti.</value>
+    <value>Az ide ejtett szöveget a SonaShare feltölti.</value>
   </data>
   <data name="MainWindow_ThumbnailFile" xml:space="preserve">
     <value>Miniatűrfájl</value>
@@ -2091,7 +2091,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
     <value>Biztosan feltölt {0} fájlt?</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Fájlok feltöltése</value>
+    <value>SonaShare - Fájlok feltöltése</value>
   </data>
   <data name="MultiUploadConfirmationWindow_Upload" xml:space="preserve">
     <value>Feltöltés</value>
@@ -2104,7 +2104,7 @@ Kérlek, válassz egy másik gyorsbillentyűt vagy zárd be a problémát okozó
   </data>
   <data name="Program_WritePersonalPathConfig_Cant_access_to_file" xml:space="preserve">
     <value>Nem sikerült a(z) "{0}" fájl elérése.
-Kérlek futtasd a ShareX-et adminisztrátori jogosultságokkal a személyes mappa megváltoztatásához.</value>
+Kérlek futtasd a SonaShare-et adminisztrátori jogosultságokkal a személyes mappa megváltoztatásához.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Add" xml:space="preserve">
     <value>Hozzáadás...</value>
@@ -2173,7 +2173,7 @@ Kérlek futtasd a ShareX-et adminisztrátori jogosultságokkal a személyes mapp
     <value>A rögzítés utáni műveletek nélküli feladat elválasztóként jelenik meg a Gyorsfeladat menüben.</value>
   </data>
   <data name="QuickTaskMenuEditorWindow_Title" xml:space="preserve">
-    <value>ShareX - Gyorsfeladat-menü szerkesztése</value>
+    <value>SonaShare - Gyorsfeladat-menü szerkesztése</value>
   </data>
   <data name="QuickTaskMenu_ShowMenu_Cancel" xml:space="preserve">
     <value>Mégse</value>
@@ -2260,7 +2260,7 @@ Kérlek futtasd a ShareX-et adminisztrátori jogosultságokkal a személyes mapp
     <value>Képernyőkép delay: {0}s</value>
   </data>
   <data name="SettingManager_ErrorTitle" xml:space="preserve">
-    <value>ShareX – Hiba</value>
+    <value>SonaShare – Hiba</value>
   </data>
   <data name="SettingManager_ExportBackupError" xml:space="preserve">
     <value>Hiba a biztonsági mentés exportálásakor:
@@ -2271,15 +2271,15 @@ Kérlek futtasd a ShareX-et adminisztrátori jogosultságokkal a személyes mapp
 {0}</value>
   </data>
   <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
-    <value>ShareX cannot be closed while képernyőfelvétel is active.
+    <value>SonaShare cannot be closed while képernyőfelvétel is active.
 
 Do you want to megszakítás the active képernyőfelvétel?</value>
   </data>
   <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
-    <value>A ShareX a rendszertálcára van kicsinyítve.</value>
+    <value>A SonaShare a rendszertálcára van kicsinyítve.</value>
   </data>
   <data name="SonaShareIsUpToDate" xml:space="preserve">
-    <value>A ShareX naprakész!</value>
+    <value>A SonaShare naprakész!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
     <value>Mégse</value>
@@ -2291,7 +2291,7 @@ Do you want to megszakítás the active képernyőfelvétel?</value>
     <value>Rövidítés</value>
   </data>
   <data name="ShortenURLWindow_Title" xml:space="preserve">
-    <value>ShareX - URL rövidítése</value>
+    <value>SonaShare - URL rövidítése</value>
   </data>
   <data name="ShortenURLWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -2309,19 +2309,19 @@ Do you want to megszakítás the active képernyőfelvétel?</value>
     <value>Tágas</value>
   </data>
   <data name="StartScreen_ThankYou" xml:space="preserve">
-    <value>Köszönjük, hogy letöltötted a ShareX-et</value>
+    <value>Köszönjük, hogy letöltötted a SonaShare-et</value>
   </data>
   <data name="StartScreen_UseSystemSetting" xml:space="preserve">
     <value>Rendszerbeállítás használata</value>
   </data>
   <data name="StartScreen_Welcome" xml:space="preserve">
-    <value>Üdvözli a ShareX</value>
+    <value>Üdvözli a SonaShare</value>
   </data>
   <data name="TaskHelpers_AddCustomUploaderConfirmation" xml:space="preserve">
     <value>Hozzáadja a(z) „{0}” egyéni feltöltőt?</value>
   </data>
   <data name="TaskHelpers_CustomUploaderConfirmationTitle" xml:space="preserve">
-    <value>ShareX – Egyéni feltöltő megerősítése</value>
+    <value>SonaShare – Egyéni feltöltő megerősítése</value>
   </data>
   <data name="TaskHelpers_FileDoesNotExist" xml:space="preserve">
     <value>A fájl nem létezik:
@@ -3096,10 +3096,10 @@ Do you want to megszakítás the active képernyőfelvétel?</value>
     <value>Árnyék eltolása:</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
-    <value>ShareX - Feladatbeállítások</value>
+    <value>SonaShare - Feladatbeállítások</value>
   </data>
   <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
-    <value>ShareX - {0} feladatbeállításai</value>
+    <value>SonaShare - {0} feladatbeállításai</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
     <value>Középső célkereszt megjelenítése</value>
@@ -3336,7 +3336,7 @@ Do you want to megszakítás the active képernyőfelvétel?</value>
     <value>Letöltendő és feltöltendő URL</value>
   </data>
   <data name="URLUploadWindow_Title" xml:space="preserve">
-    <value>ShareX - URL feltöltése</value>
+    <value>SonaShare - URL feltöltése</value>
   </data>
   <data name="URLUploadWindow_URL" xml:space="preserve">
     <value>URL</value>
@@ -3414,7 +3414,7 @@ You can later disable it from "Rögzítés után tasks" menü.</value>
     <value>Would you like to újrapróbálás vágólap feltöltés?</value>
   </data>
   <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
-    <value>Your anti-virus software or the controlled mappa access feature in Ablaks could be blocking ShareX.</value>
+    <value>Your anti-virus software or the controlled mappa access feature in Ablaks could be blocking SonaShare.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">
     <value>Your system admin letiltva the feltöltés feature.</value>

@@ -122,7 +122,7 @@
     <value>Az ffmpeg.exe megkeresése</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Az alacsonyabb értékek javítják a minőséget és növelik a fájlméretet. A 0 veszteségmentes; a ShareX alapértéke 28.</value>
+    <value>Az alacsonyabb értékek javítják a minőséget és növelik a fájlméretet. A 0 veszteségmentes; a SonaShare alapértéke 28.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Mégse</value>
@@ -395,7 +395,7 @@
     <value>Cél bitráta (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - Képernyőfelvételi beállítások</value>
+    <value>SonaShare - Képernyőfelvételi beállítások</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Hangolás</value>
@@ -482,7 +482,7 @@
     <value>Indítás</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - Képernyőfelvétel</value>
+    <value>SonaShare - Képernyőfelvétel</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Alsó szél automatikus figyelmen kívül hagyása</value>
@@ -560,7 +560,7 @@
     <value>alkalom</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Görgetéses rögzítés</value>
+    <value>SonaShare - Görgetéses rögzítés</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Feltöltés / Mentés</value>

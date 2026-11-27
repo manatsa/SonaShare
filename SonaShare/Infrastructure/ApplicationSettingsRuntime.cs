@@ -73,7 +73,7 @@ internal static class ApplicationSettingsRuntime
         HelpersOptions.RotateImageByExifOrientationData = settings.RotateImageByExifOrientationData;
         HelpersOptions.BrowserPath = settings.BrowserPath;
         HelpersOptions.RecentColors = settings.RecentColors;
-        // The same list, so the image editor's recent colors match the color picker window, as in ShareX 21.
+        // The same list, so the image editor's recent colors match the color picker window, as in SonaShare 21.
         EditorRecentColors.Colors = settings.RecentColors;
         HelpersOptions.DevMode = settings.DevMode;
         HelpersOptions.SonaShareSpecialFolders = new Dictionary<string, string>

@@ -365,7 +365,7 @@
     <value>Standardní barvy</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX – Výběr barvy</value>
+    <value>SonaShare – Výběr barvy</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Žlutá %</value>
@@ -431,7 +431,7 @@
     <value>Nainstalovat</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>Stahování aktualizací ShareX a dalších potřebných souborů.</value>
+    <value>Stahování aktualizací SonaShare a dalších potřebných souborů.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Stáhnout</value>
@@ -443,12 +443,12 @@
     <value>Neplatný digitální podpis</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Systému Windows se nepodařilo ověřit platný digitální podpis staženého instalačního programu. Soubor mohl být změněn nebo se nemusí jednat o oficiální instalační program ShareX.
+    <value>Systému Windows se nepodařilo ověřit platný digitální podpis staženého instalačního programu. Soubor mohl být změněn nebo se nemusí jednat o oficiální instalační program SonaShare.
 
 Chcete jej přesto spustit?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX – Stahování souborů</value>
+    <value>SonaShare – Stahování souborů</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Absolutní velikost</value>
@@ -505,7 +505,7 @@ Chcete jej přesto spustit?</value>
     <value>Odeslat hlášení o chybě</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX – Chyba</value>
+    <value>SonaShare – Chyba</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Došlo k neočekávané chybě.</value>
@@ -670,7 +670,7 @@ Chcete jej přesto spustit?</value>
     <value>Nahrání přetažením</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Ukončit ShareX</value>
+    <value>Ukončit SonaShare</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Nahrát soubor</value>
@@ -898,7 +898,7 @@ Chcete jej přesto spustit?</value>
     <value>Otevřít obrázek</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX – Prohlížeč obrázků</value>
+    <value>SonaShare – Prohlížeč obrázků</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Velký čtverec</value>
@@ -922,7 +922,7 @@ Chcete jej přesto spustit?</value>
     <value>Vstup</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Zrušit</value>
@@ -949,7 +949,7 @@ Chcete jej přesto spustit?</value>
     <value>Výstup</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Automaticky zjistit</value>
@@ -1042,7 +1042,7 @@ Chcete jej přesto spustit?</value>
     <value>Náhled...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX – Možnosti tisku</value>
+    <value>SonaShare – Možnosti tisku</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 den</value>
@@ -1390,7 +1390,7 @@ Chcete jej přesto spustit?</value>
     <value>Je dostupná aktualizace</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>Je dostupná aktualizace ShareX</value>
+    <value>Je dostupná aktualizace SonaShare</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Zobrazit seznam změn</value>

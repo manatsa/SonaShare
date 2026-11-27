@@ -67,7 +67,7 @@ namespace SonaShare.UploadersLib.Properties {
         ///&lt;head&gt;
         ///    &lt;meta charset=&quot;utf-8&quot;&gt;
         ///    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
-        ///    &lt;title&gt;Authorization - ShareX&lt;/title&gt;
+        ///    &lt;title&gt;Authorization - SonaShare&lt;/title&gt;
         ///    &lt;style&gt;
         ///        body {
         ///            background-color: #242424;

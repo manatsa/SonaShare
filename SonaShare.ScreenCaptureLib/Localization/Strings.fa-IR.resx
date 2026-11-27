@@ -122,7 +122,7 @@
     <value>مرور برای ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>مقادیر کمتر کیفیت و اندازه فایل را افزایش می‌دهند. 0 بدون اتلاف است؛ مقدار پیش‌فرض ShareX برابر 28 است.</value>
+    <value>مقادیر کمتر کیفیت و اندازه فایل را افزایش می‌دهند. 0 بدون اتلاف است؛ مقدار پیش‌فرض SonaShare برابر 28 است.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>لغو</value>
@@ -395,7 +395,7 @@
     <value>نرخ بیت هدف (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - گزینه‌های ضبط صفحه</value>
+    <value>SonaShare - گزینه‌های ضبط صفحه</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>تنظیم دقیق</value>
@@ -482,7 +482,7 @@
     <value>شروع</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - ضبط صفحه</value>
+    <value>SonaShare - ضبط صفحه</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>نادیده گرفتن خودکار لبه پایین</value>
@@ -560,7 +560,7 @@
     <value>بار</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - ضبط پیمایشی</value>
+    <value>SonaShare - ضبط پیمایشی</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>بارگذاری / ذخیره</value>

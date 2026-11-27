@@ -59,7 +59,7 @@ namespace SonaShare.UploadersLib.FileUploaders
             Dictionary<string, string> args = new Dictionary<string, string>();
             args.Add("wizard", "true");
             args.Add("key", APIKey);
-            args.Add("client", "sharex-native");
+            args.Add("client", "sonashare-native");
 
             string url = "https://s-ul.eu";
             string upload_url = URLHelpers.CombineURL(url, "api/v1/upload");

@@ -122,7 +122,7 @@
     <value>Bläddra efter ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Lägre värden ger högre kvalitet och större filer. 0 är förlustfritt; ShareX standardvärde är 28.</value>
+    <value>Lägre värden ger högre kvalitet och större filer. 0 är förlustfritt; SonaShare standardvärde är 28.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Avbryt</value>
@@ -395,7 +395,7 @@
     <value>Målbithastighet (kbit/s)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX – Alternativ för skärminspelning</value>
+    <value>SonaShare – Alternativ för skärminspelning</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Finjustering</value>
@@ -486,7 +486,7 @@
     <value>Starta</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX – Skärminspelning</value>
+    <value>SonaShare – Skärminspelning</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Ignorera nedre kanten automatiskt</value>
@@ -564,7 +564,7 @@
     <value>gånger</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX – Rullande bildtagning</value>
+    <value>SonaShare – Rullande bildtagning</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Ladda upp/spara</value>

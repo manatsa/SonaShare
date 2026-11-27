@@ -1308,7 +1308,7 @@ Clipboard does not contain an image.</value>
     <value>Size: {0}x{1}</value>
   </data>
   <data name="MainViewModel_WindowTitle" xml:space="preserve">
-    <value>ShareX - Image Editor</value>
+    <value>SonaShare - Image Editor</value>
   </data>
   <data name="NewImageDialogView_Background" xml:space="preserve">
     <value>Background:</value>

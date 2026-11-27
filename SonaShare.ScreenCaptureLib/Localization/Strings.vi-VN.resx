@@ -122,7 +122,7 @@
     <value>Duyệt tìm ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Giá trị thấp hơn cải thiện chất lượng và tăng kích thước tệp. 0 là không mất dữ liệu; 28 là mặc định của ShareX.</value>
+    <value>Giá trị thấp hơn cải thiện chất lượng và tăng kích thước tệp. 0 là không mất dữ liệu; 28 là mặc định của SonaShare.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Hủy</value>
@@ -395,7 +395,7 @@
     <value>Tốc độ bit đích (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - Tùy chọn quay màn hình</value>
+    <value>SonaShare - Tùy chọn quay màn hình</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Tinh chỉnh</value>
@@ -482,7 +482,7 @@
     <value>Bắt đầu</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - Quay màn hình</value>
+    <value>SonaShare - Quay màn hình</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Tự động bỏ qua cạnh dưới</value>
@@ -560,7 +560,7 @@
     <value>lần</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Chụp cuộn</value>
+    <value>SonaShare - Chụp cuộn</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Tải lên / Lưu</value>

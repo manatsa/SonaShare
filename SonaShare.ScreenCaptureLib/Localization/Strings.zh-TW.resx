@@ -122,7 +122,7 @@
     <value>瀏覽 ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>較低的值會提高品質並增大檔案。0 為無損；ShareX 預設值為 28。</value>
+    <value>較低的值會提高品質並增大檔案。0 為無損；SonaShare 預設值為 28。</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>取消</value>
@@ -395,7 +395,7 @@
     <value>目標位元率 (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - 螢幕錄製選項</value>
+    <value>SonaShare - 螢幕錄製選項</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>調校</value>
@@ -482,7 +482,7 @@
     <value>開始</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - 螢幕錄製</value>
+    <value>SonaShare - 螢幕錄製</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>自動忽略底部邊緣</value>
@@ -560,7 +560,7 @@
     <value>次</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - 捲動擷取</value>
+    <value>SonaShare - 捲動擷取</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>上傳 / 儲存</value>

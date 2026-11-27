@@ -1300,7 +1300,7 @@
     <value>Отразить по вертикали</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>«{0}» не поддерживает слои. Сохранить сведённую копию в этом формате или сохранить как проект ShareX Photo Editor, чтобы сохранить слои?</value>
+    <value>«{0}» не поддерживает слои. Сохранить сведённую копию в этом формате или сохранить как проект SonaShare Photo Editor, чтобы сохранить слои?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Свободное трансформирование</value>
@@ -1909,7 +1909,7 @@
     <value>На задний план</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Отправить в ShareX (задачи после захвата)</value>
+    <value>Отправить в SonaShare (задачи после захвата)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Задать кегль</value>
@@ -1927,7 +1927,7 @@
     <value>Фигура {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Поделиться через ShareX</value>
+    <value>Поделиться через SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Показать</value>
@@ -2047,7 +2047,7 @@
     <value>Разъединить слои</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Загрузить с помощью ShareX</value>
+    <value>Загрузить с помощью SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Вертикальный</value>
@@ -2830,10 +2830,10 @@
     <value>Файл не существует.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>Не удалось открыть «{0}», так как это не допустимый проект ShareX Photo Editor или файл повреждён.</value>
+    <value>Не удалось открыть «{0}», так как это не допустимый проект SonaShare Photo Editor или файл повреждён.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>Проект ShareX Photo Editor</value>
+    <value>Проект SonaShare Photo Editor</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>Для экспорта в TIFF требуется Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} пикс. ({2:0} пикс./дюйм)   Док: {3:0.0} МБ</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Фоторедактор - ShareX</value>
+    <value>{0} - Фоторедактор - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Не сохранять</value>
@@ -3385,7 +3385,7 @@
     <value>Вид: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Фоторедактор</value>
+    <value>SonaShare - Фоторедактор</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Внутреннее деление:</value>

@@ -64,7 +64,7 @@ public sealed class WindowsHotkeyHost : IHotkeyHost
         {
             // Keep a hidden top-level window so Explorer restart and Windows session
             // broadcasts reach the host. Message-only windows miss those broadcasts.
-            window = new WindowsNativeWindow("ShareX - Hotkey host", Rectangle.Empty,
+            window = new WindowsNativeWindow("SonaShare - Hotkey host", Rectangle.Empty,
                 WindowStyles.WS_EX_TOOLWINDOW | WindowStyles.WS_EX_NOACTIVATE);
             window.MessageReceived += OnNativeMessage;
         }

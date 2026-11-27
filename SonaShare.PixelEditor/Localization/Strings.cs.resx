@@ -820,7 +820,7 @@
     <value>Palety</value>
   </data>
   <data name="File_Project" xml:space="preserve">
-    <value>Sprite pixelového editoru ShareX</value>
+    <value>Sprite pixelového editoru SonaShare</value>
   </data>
   <data name="History_BlendMode" xml:space="preserve">
     <value>Režim prolnutí</value>
@@ -1795,9 +1795,9 @@
     <value>Pixelový editor</value>
   </data>
   <data name="Window_Title" xml:space="preserve">
-    <value>ShareX - Pixelový editor</value>
+    <value>SonaShare - Pixelový editor</value>
   </data>
   <data name="Window_TitleWithSprite" xml:space="preserve">
-    <value>{0} - ShareX - Pixelový editor</value>
+    <value>{0} - SonaShare - Pixelový editor</value>
   </data>
 </root>

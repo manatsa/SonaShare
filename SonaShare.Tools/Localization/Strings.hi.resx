@@ -125,7 +125,7 @@
     <value>सहेजें</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - छवि विश्लेषण विकल्प</value>
+    <value>SonaShare - छवि विश्लेषण विकल्प</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>कनेक्शन जाँचें</value>
@@ -212,7 +212,7 @@
     <value>क्षेत्र चुनें...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - छवि विश्लेषण</value>
+    <value>SonaShare - छवि विश्लेषण</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>GIF नहीं बनाया जा सका: {0}</value>
@@ -335,7 +335,7 @@
     <value>GIF टाइमलाइन और ट्रिम चयन</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - एनिमेटेड GIF ट्रिमर</value>
+    <value>SonaShare - एनिमेटेड GIF ट्रिमर</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>इस GIF में सादा टेक्स्ट ग्राफ़िक ब्लॉक है जिसे हानिरहित ट्रिमर सुरक्षित रूप से कॉपी नहीं कर सकता।</value>
@@ -396,7 +396,7 @@
     <value>यहाँ पूर्वावलोकन के लिए कोई छवि चुनें।</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - पृष्ठभूमि हटाने वाला</value>
+    <value>SonaShare - पृष्ठभूमि हटाने वाला</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>चुनी गई विंडो को बदलना संभव नहीं। {0}</value>
@@ -423,7 +423,7 @@
     <value>विंडो चुनें</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - किनारारहित विंडो</value>
+    <value>SonaShare - किनारारहित विंडो</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>मूल किनारा और विंडो आकार पुनर्स्थापित करने के लिए फिर से बदलें।</value>
@@ -450,7 +450,7 @@
     <value>चौड़ाई: {0} px | ऊँचाई: {1} px | क्षेत्रफल: {2} px | परिधि: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - मापनी</value>
+    <value>SonaShare - मापनी</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>क्लिपबोर्ड सामग्री</value>
@@ -501,7 +501,7 @@
     <value>ताज़ा करें</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - क्लिपबोर्ड दर्शक</value>
+    <value>SonaShare - क्लिपबोर्ड दर्शक</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>{0} की अनुक्रमणिका</value>
@@ -588,7 +588,7 @@
     <value>अनुक्रमित करने के लिए फ़ोल्डर चुनें</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - निर्देशिका अनुक्रमक</value>
+    <value>SonaShare - निर्देशिका अनुक्रमक</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>आकार दिखाएँ</value>
@@ -711,7 +711,7 @@
     <value>दूसरी फ़ाइल</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - हैश जाँचकर्ता</value>
+    <value>SonaShare - हैश जाँचकर्ता</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>रोकें</value>
@@ -801,7 +801,7 @@
     <value>आइकन इस रूप में सहेजें</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - आइकन रूपांतरक</value>
+    <value>SonaShare - आइकन रूपांतरक</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>आकार</value>
@@ -879,7 +879,7 @@
     <value>दिशा</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - छवि संयोजक</value>
+    <value>SonaShare - छवि संयोजक</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>अंतर</value>
@@ -930,7 +930,7 @@
     <value>तुलना पूर्वावलोकन दिखाने के लिए छवि 1 और छवि 2 चुनें।</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - छवि तुलनाकर्ता</value>
+    <value>SonaShare - छवि तुलनाकर्ता</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>स्लाइडर</value>
@@ -1056,7 +1056,7 @@
     <value>पंक्तियाँ</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - छवि विभाजक</value>
+    <value>SonaShare - छवि विभाजक</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>छवि विभाजित करें</value>
@@ -1113,7 +1113,7 @@
     <value>आउटपुट</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - छवि थंबनेल निर्माता</value>
+    <value>SonaShare - छवि थंबनेल निर्माता</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>थंबनेल आकार</value>
@@ -1170,7 +1170,7 @@
     <value>{0:n0} फ़ोल्डर</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>{0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'} को ShareX निर्देशिका अनुक्रमक द्वारा बनाया गया। नवीनतम संस्करण यहाँ से डाउनलोड किया जा सकता है: {1}</value>
+    <value>{0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'} को SonaShare निर्देशिका अनुक्रमक द्वारा बनाया गया। नवीनतम संस्करण यहाँ से डाउनलोड किया जा सकता है: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>जाँचने के लिए नियंत्रण क्लिक करें  |  रद्द करने के लिए Esc</value>
@@ -1251,7 +1251,7 @@
     <value>विंडो चुनें</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - विंडो जाँच</value>
+    <value>SonaShare - विंडो जाँच</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>विंडो जानकारी</value>
@@ -1355,10 +1355,10 @@
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - मेटाडेटा</value>
+    <value>SonaShare - मेटाडेटा</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - मेटाडेटा - {0}</value>
+    <value>SonaShare - मेटाडेटा - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
@@ -1439,7 +1439,7 @@
     <value>लाल</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - मॉनिटर परीक्षण</value>
+    <value>SonaShare - मॉनिटर परीक्षण</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>गति</value>
@@ -1451,7 +1451,7 @@
     <value>लगातार हाइलाइट को अक्षम करने के लिए पारदर्शी रंग का उपयोग करें।</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>ShareX प्रारंभ होने पर स्वचालित रूप से सक्रिय हो जाता है</value>
+    <value>SonaShare प्रारंभ होने पर स्वचालित रूप से सक्रिय हो जाता है</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>वृत्त हाइलाइट</value>
@@ -1616,7 +1616,7 @@
     <value>समय सीमा</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - नेटवर्क मॉनिटर</value>
+    <value>SonaShare - नेटवर्क मॉनिटर</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>शुरू करें</value>
@@ -1703,7 +1703,7 @@
     <value>अनुच्छेद अलग करें</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - ऑप्टिकल वर्ण पहचान</value>
+    <value>SonaShare - ऑप्टिकल वर्ण पहचान</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>एक पंक्ति</value>
@@ -1805,7 +1805,7 @@
     <value>स्क्रीन किनारा ऑफ़सेट</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - स्क्रीन पर पिन विकल्प</value>
+    <value>SonaShare - स्क्रीन पर पिन विकल्प</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>आकार और अपारदर्शिता</value>
@@ -1841,7 +1841,7 @@
     <value>क्षेत्र चुनें...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - स्क्रीन पर पिन करें</value>
+    <value>SonaShare - स्क्रीन पर पिन करें</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>बंद करें</value>
@@ -1928,7 +1928,7 @@
     <value>QR कोड वाली छवि चुनें</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - QR कोड</value>
+    <value>SonaShare - QR कोड</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>अपलोड करें</value>
@@ -2048,7 +2048,7 @@
     <value>सहनशीलता: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - मापन</value>
+    <value>SonaShare - मापन</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>आरंभ करने के लिए वीडियो चुनें।</value>
@@ -2141,7 +2141,7 @@
     <value>परिणाम</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - वीडियो रूपांतरक</value>
+    <value>SonaShare - वीडियो रूपांतरक</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>छोटी फ़ाइल</value>
@@ -2186,7 +2186,7 @@
     <value>प्लेबैक की स्थिति</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - वीडियो प्लेयर</value>
+    <value>SonaShare - वीडियो प्लेयर</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>आवाज़ चालू करें</value>
@@ -2270,7 +2270,7 @@
     <value>वीडियो चुनें</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - वीडियो थंबनेल निर्माता</value>
+    <value>SonaShare - वीडियो थंबनेल निर्माता</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>समय-मुद्राएँ दिखाएँ</value>
@@ -2372,7 +2372,7 @@
     <value>वीडियो टाइमलाइन और ट्रिम चयन</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - वीडियो ट्रिमर</value>
+    <value>SonaShare - वीडियो ट्रिमर</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>ट्रिम मोड:</value>

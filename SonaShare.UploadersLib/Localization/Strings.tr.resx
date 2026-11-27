@@ -206,7 +206,7 @@
     <value>Desteklenmeyen istek biçimi: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX - Hedef ayarları</value>
+    <value>SonaShare - Hedef ayarları</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>API anahtarı:</value>
@@ -863,7 +863,7 @@
     <value>Gönder</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX - E-posta gönder</value>
+    <value>SonaShare - E-posta gönder</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Konu</value>
@@ -1079,7 +1079,7 @@
     <value>İptal</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX - Yetkilendirme</value>
+    <value>SonaShare - Yetkilendirme</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Tarayıcınızdaki yetkilendirmenin tamamlanması bekleniyor...</value>
@@ -1117,7 +1117,7 @@ Durum kodu: {1}
     <value>ownCloud sunucusu boş.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX - Seç</value>
+    <value>SonaShare - Seç</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@ Durum kodu: {1}
     <value>Sonuç</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX - Yanıt</value>
+    <value>SonaShare - Yanıt</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>Kısaltılmış adres</value>
@@ -1370,7 +1370,7 @@ Metin: {2}</value>
     <value>Yüklemek istediğiniz metni girin veya yapıştırın.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX - Metin yükleme</value>
+    <value>SonaShare - Metin yükleme</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Metin yükleme</value>
@@ -1493,7 +1493,7 @@ Metin: {2}</value>
     <value>Tamam</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX - YouTube video seçenekleri</value>
+    <value>SonaShare - YouTube video seçenekleri</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Başlık</value>

@@ -122,7 +122,7 @@
     <value>Căutați ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>Valorile mai mici îmbunătățesc calitatea și măresc dimensiunea fișierului. 0 este fără pierderi; 28 este valoarea implicită ShareX.</value>
+    <value>Valorile mai mici îmbunătățesc calitatea și măresc dimensiunea fișierului. 0 este fără pierderi; 28 este valoarea implicită SonaShare.</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>Anulare</value>
@@ -395,7 +395,7 @@
     <value>Rată de biți țintă (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - Opțiuni de înregistrare a ecranului</value>
+    <value>SonaShare - Opțiuni de înregistrare a ecranului</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>Ajustare</value>
@@ -482,7 +482,7 @@
     <value>Pornire</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - Înregistrare ecran</value>
+    <value>SonaShare - Înregistrare ecran</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>Ignoră automat marginea de jos</value>
@@ -560,7 +560,7 @@
     <value>ori</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - Captură cu derulare</value>
+    <value>SonaShare - Captură cu derulare</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>Încărcare / Salvare</value>

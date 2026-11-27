@@ -314,7 +314,7 @@
     <value>תיקיית משאבים</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>תיקיית המשאבים חייבת להיות בתוך תיקיית אפקטי התמונות של ShareX.</value>
+    <value>תיקיית המשאבים חייבת להיות בתוך תיקיית אפקטי התמונות של SonaShare.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>עיון...</value>
@@ -332,7 +332,7 @@
     <value>החבילה נוצרה בהצלחה.</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>אפקט תמונה של ShareX</value>
+    <value>אפקט תמונה של SonaShare</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>פתח אפקטים תיקייה</value>
@@ -353,7 +353,7 @@
     <value>בחירת תיקיית משאבי האפקט</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - אריזת אפקט תמונה</value>
+    <value>SonaShare - אריזת אפקט תמונה</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>אלפא של פיקסל = אלפא של פיקסל + תוספת
@@ -1014,7 +1014,7 @@
     <value>לא</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - אישור</value>
+    <value>SonaShare - אישור</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>כן</value>
@@ -1095,7 +1095,7 @@
     <value>שמירת תמונה...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - אפקטי תמונה</value>
+    <value>SonaShare - אפקטי תמונה</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} אלפיות השנייה</value>

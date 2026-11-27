@@ -141,7 +141,7 @@ public partial class AnnotationToolbar : UserControl
     }
 
     /// <summary>
-    /// Uses the dense layout of the ShareX 21 region capture toolbar:
+    /// Uses the dense layout of the SonaShare 21 region capture toolbar:
     /// small flat buttons, square corners and tight spacing.
     /// </summary>
     public bool IsCompact
@@ -152,7 +152,7 @@ public partial class AnnotationToolbar : UserControl
 
     /// <summary>
     /// Shows the tool options at the end of the main toolbar row instead of in a second row below it,
-    /// like the single toolbar strip of the ShareX 21 image editor. When they do not fit, a button at the
+    /// like the single toolbar strip of the SonaShare 21 image editor. When they do not fit, a button at the
     /// end of the row opens them in a popup, so the toolbar stays one row high.
     /// </summary>
     public bool InlineToolOptions

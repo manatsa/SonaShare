@@ -159,7 +159,7 @@ namespace SonaShare.Tools
 
         private string GetFooter()
         {
-            return string.Format(Localization.Strings.IndexerHtml_Generated_by_on, $"<a href=\"{Links.Website}\">ShareX Directory Indexer</a>", DateTime.UtcNow);
+            return string.Format(Localization.Strings.IndexerHtml_Generated_by_on, $"<a href=\"{Links.Website}\">SonaShare Directory Indexer</a>", DateTime.UtcNow);
         }
 
         private string GetCssStyle()

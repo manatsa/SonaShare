@@ -39,7 +39,7 @@ namespace SonaShare.ImageEditor.Integration
         public bool IsVisible { get; set; } = true;
         public string Hotkey { get; set; } = "";
 
-        /// <summary>Alternate shortcut. Null means the item's default, so older settings pick up the ShareX 21 numpad keys.</summary>
+        /// <summary>Alternate shortcut. Null means the item's default, so older settings pick up the SonaShare 21 numpad keys.</summary>
         public string? SecondaryHotkey { get; set; }
     }
 }

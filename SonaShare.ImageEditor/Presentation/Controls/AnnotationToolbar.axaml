@@ -92,7 +92,7 @@
             <Setter Property="HorizontalAlignment" Value="Center"/>
         </Style>
 
-        <!-- Compact density modelled on the ShareX 21 region capture toolbar:
+        <!-- Compact density modelled on the SonaShare 21 region capture toolbar:
              small flat buttons, slightly rounded corners and tight spacing. -->
         <Style Selector="controls|AnnotationToolbar:compact">
             <Style Selector="^ Border#MainToolbarBorder">

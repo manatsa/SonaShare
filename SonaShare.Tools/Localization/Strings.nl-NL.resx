@@ -125,7 +125,7 @@
     <value>Opslaan</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - Opties voor afbeeldingsanalyse</value>
+    <value>SonaShare - Opties voor afbeeldingsanalyse</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Verbinding testen</value>
@@ -212,7 +212,7 @@
     <value>Gebied selecteren...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - Afbeelding analyseren</value>
+    <value>SonaShare - Afbeelding analyseren</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>GIF maken mislukt: {0}</value>
@@ -335,7 +335,7 @@
     <value>GIF-tijdlijn en bijsnijdselectie</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Geanimeerde GIF bijsnijden</value>
+    <value>SonaShare - Geanimeerde GIF bijsnijden</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>Deze GIF bevat een grafisch blok met platte tekst dat het gereedschap voor verliesvrij bijsnijden niet veilig kan kopiëren.</value>
@@ -396,7 +396,7 @@ Bestandspad: {0}</value>
     <value>Selecteer een afbeelding om hier een voorbeeld weer te geven.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - Achtergrondverwijderaar</value>
+    <value>SonaShare - Achtergrondverwijderaar</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Kan het geselecteerde venster niet omschakelen. {0}</value>
@@ -423,7 +423,7 @@ Bestandspad: {0}</value>
     <value>Venster selecteren</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - Randloos venster</value>
+    <value>SonaShare - Randloos venster</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Schakel opnieuw om de oorspronkelijke rand en venstergrootte te herstellen.</value>
@@ -450,7 +450,7 @@ Bestandspad: {0}</value>
     <value>Breedte: {0} px | Hoogte: {1} px | Oppervlakte: {2} px | Omtrek: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - Liniaal</value>
+    <value>SonaShare - Liniaal</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Klembordinhoud</value>
@@ -501,7 +501,7 @@ Bestandspad: {0}</value>
     <value>Vernieuwen</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - Klembordviewer</value>
+    <value>SonaShare - Klembordviewer</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>Index van {0}</value>
@@ -588,7 +588,7 @@ Bestandspad: {0}</value>
     <value>Map selecteren voor indexering</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - Mapindexeerder</value>
+    <value>SonaShare - Mapindexeerder</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Grootten weergeven</value>
@@ -711,7 +711,7 @@ Bestandspad: {0}</value>
     <value>Tweede bestand</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - Hashcontrole</value>
+    <value>SonaShare - Hashcontrole</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Stoppen</value>
@@ -801,7 +801,7 @@ Bestandspad: {0}</value>
     <value>Pictogram opslaan als</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - Pictogramconverter</value>
+    <value>SonaShare - Pictogramconverter</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Grootten</value>
@@ -879,7 +879,7 @@ Bestandspad: {0}</value>
     <value>Oriëntatie</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - Afbeeldingscombinator</value>
+    <value>SonaShare - Afbeeldingscombinator</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Afstand</value>
@@ -930,7 +930,7 @@ Bestandspad: {0}</value>
     <value>Selecteer Afbeelding 1 en Afbeelding 2 om het vergelijkingsvoorbeeld weer te geven.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - Afbeeldingsvergelijker</value>
+    <value>SonaShare - Afbeeldingsvergelijker</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Schuifregelaar</value>
@@ -1056,7 +1056,7 @@ Bestandspad: {0}</value>
     <value>Rijen</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - Afbeeldingssplitser</value>
+    <value>SonaShare - Afbeeldingssplitser</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Afbeelding splitsen</value>
@@ -1113,7 +1113,7 @@ Bestandspad: {0}</value>
     <value>Uitvoer</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Miniatuurgenerator</value>
+    <value>SonaShare - Miniatuurgenerator</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Miniatuurgrootte</value>
@@ -1170,7 +1170,7 @@ Bestandspad: {0}</value>
     <value>{0:n0} map</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Gegenereerd door ShareX Directory Indexer op {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. De nieuwste versie kan hier worden gedownload: {1}</value>
+    <value>Gegenereerd door SonaShare Directory Indexer op {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. De nieuwste versie kan hier worden gedownload: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Klik op een besturingselement om het te inspecteren  |  Esc om te annuleren</value>
@@ -1251,7 +1251,7 @@ Bestandspad: {0}</value>
     <value>Venster selecteren</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - Venster inspecteren</value>
+    <value>SonaShare - Venster inspecteren</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Vensterinformatie</value>
@@ -1355,10 +1355,10 @@ Bestandspad: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - Metagegevens</value>
+    <value>SonaShare - Metagegevens</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - Metagegevens - {0}</value>
+    <value>SonaShare - Metagegevens - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Annuleren</value>
@@ -1439,7 +1439,7 @@ Bestandspad: {0}</value>
     <value>Rood</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - Monitortest</value>
+    <value>SonaShare - Monitortest</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Snelheid</value>
@@ -1451,7 +1451,7 @@ Bestandspad: {0}</value>
     <value>Gebruik een transparante kleur om de aanhoudende markering uit te schakelen.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Automatisch activeren wanneer ShareX start</value>
+    <value>Automatisch activeren wanneer SonaShare start</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Cirkel hoogtepunt</value>
@@ -1616,7 +1616,7 @@ Bestandspad: {0}</value>
     <value>Bereik</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Netwerkmonitor</value>
+    <value>SonaShare - Netwerkmonitor</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Starten</value>
@@ -1703,7 +1703,7 @@ Bestandspad: {0}</value>
     <value>Alinea's scheiden</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - Optische tekenherkenning</value>
+    <value>SonaShare - Optische tekenherkenning</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>Enkele regel</value>
@@ -1805,7 +1805,7 @@ Bestandspad: {0}</value>
     <value>Afstand tot schermrand</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - Opties voor Vastmaken aan scherm</value>
+    <value>SonaShare - Opties voor Vastmaken aan scherm</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Grootte en opaciteit</value>
@@ -1841,7 +1841,7 @@ Bestandspad: {0}</value>
     <value>Gebied selecteren...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - Vastmaken aan scherm</value>
+    <value>SonaShare - Vastmaken aan scherm</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Sluiten</value>
@@ -1928,7 +1928,7 @@ Bestandspad: {0}</value>
     <value>Selecteer een afbeelding met een QR-code</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - QR-code</value>
+    <value>SonaShare - QR-code</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Uploaden</value>
@@ -2048,7 +2048,7 @@ Bestandspad: {0}</value>
     <value>Tolerantie: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - Meten</value>
+    <value>SonaShare - Meten</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Kies een video om te beginnen.</value>
@@ -2141,7 +2141,7 @@ Bestandspad: {0}</value>
     <value>Resultaat</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - Videoconverter</value>
+    <value>SonaShare - Videoconverter</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Kleiner bestand</value>
@@ -2186,7 +2186,7 @@ Bestandspad: {0}</value>
     <value>Afspeelpositie</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Videospeler</value>
+    <value>SonaShare - Videospeler</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Dempen opheffen</value>
@@ -2270,7 +2270,7 @@ Bestandspad: {0}</value>
     <value>Video selecteren</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Video-miniatuurgenerator</value>
+    <value>SonaShare - Video-miniatuurgenerator</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Tijdstempels tonen</value>
@@ -2372,7 +2372,7 @@ Bestandspad: {0}</value>
     <value>Videotijdlijn en bijsnijdselectie</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Video bijsnijden</value>
+    <value>SonaShare - Video bijsnijden</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Bijsnijdmodus:</value>

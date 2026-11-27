@@ -314,7 +314,7 @@
     <value>Ressourcenordner</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>Der Ressourcenordner muss sich im ShareX-Bildeffektordner befinden.</value>
+    <value>Der Ressourcenordner muss sich im SonaShare-Bildeffektordner befinden.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Durchsuchen...</value>
@@ -332,7 +332,7 @@
     <value>Paket erfolgreich erstellt.</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>ShareX-Bildeffekt</value>
+    <value>SonaShare-Bildeffekt</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>Öffnen Effekte Ordner</value>
@@ -353,7 +353,7 @@
     <value>Ordner mit Effektressourcen auswählen</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Bildeffekt paketieren</value>
+    <value>SonaShare - Bildeffekt paketieren</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Pixel-Alpha = Pixel-Alpha + Addition
@@ -1014,7 +1014,7 @@ Der Wert muss zwischen 1 und 100 liegen.</value>
     <value>Nein</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX – Bestätigung</value>
+    <value>SonaShare – Bestätigung</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Ja</value>
@@ -1095,7 +1095,7 @@ Der Wert muss zwischen 1 und 100 liegen.</value>
     <value>Bild speichern...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Bildeffekte</value>
+    <value>SonaShare - Bildeffekte</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

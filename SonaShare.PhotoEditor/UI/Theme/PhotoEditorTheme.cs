@@ -38,7 +38,7 @@ public static class PhotoEditorTheme
     private static readonly Uri BaseUri = new("avares://SonaShare.PhotoEditor/");
     private static readonly Uri ThemeUri = new("avares://SonaShare.PhotoEditor/UI/Theme/PhotoEditorTheme.axaml");
 
-    /// <summary>The configured ShareX accent color for code that draws without resources; follows accent changes.</summary>
+    /// <summary>The configured SonaShare accent color for code that draws without resources; follows accent changes.</summary>
     public static SolidColorBrush AccentBrush { get; } = CreateAccentBrush();
 
     private static SolidColorBrush CreateAccentBrush()

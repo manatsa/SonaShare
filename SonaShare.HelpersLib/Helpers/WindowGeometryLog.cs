@@ -36,7 +36,7 @@ namespace SonaShare.HelpersLib;
 
 /// <summary>
 /// Remembers where the last few capture overlays actually opened, so display diagnostics can compare the window Windows
-/// created with the one ShareX asked for. Mixed scaling, app bars and odd monitor arrangements show up as a difference.
+/// created with the one SonaShare asked for. Mixed scaling, app bars and odd monitor arrangements show up as a difference.
 /// </summary>
 public static class WindowGeometryLog
 {
@@ -232,7 +232,7 @@ public sealed class WindowGeometryEntry
 {
     public DateTime Time { get; init; }
     public string Source { get; init; } = string.Empty;
-    /// <summary>The window rectangle ShareX asked for, in physical pixels.</summary>
+    /// <summary>The window rectangle SonaShare asked for, in physical pixels.</summary>
     public Rectangle ExpectedBounds { get; init; }
     /// <summary>GetWindowRect after layout settled, in physical pixels.</summary>
     public Rectangle ActualBounds { get; init; }
@@ -267,7 +267,7 @@ public sealed class WindowDpiChanges
     public int Received { get; private set; }
     public int Suppressed { get; private set; }
 
-    /// <summary>The DPI values in the order they arrived, marked when ShareX dropped them.</summary>
+    /// <summary>The DPI values in the order they arrived, marked when SonaShare dropped them.</summary>
     public string History
     {
         get

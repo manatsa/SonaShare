@@ -192,7 +192,7 @@ public partial class EditorSelectionController
         // Check if clicked on an existing shape (Select or Drag)
         // If we are in Select tool OR user holds Ctrl (multi-select not impl yet) or just clicking existing shapes to move
         // BUT: If active tool is a drawing tool, we usually prioritize drawing NEW shapes unless we click ON a selected shape?
-        // ShareX logic: If in Select Tool, selecting works. If in other tools, usually drawing takes precedence unless we click a handle.
+        // SonaShare logic: If in Select Tool, selecting works. If in other tools, usually drawing takes precedence unless we click a handle.
         // But logic in EditorView.axaml.cs had:
         // if (vm.ActiveTool == EditorTool.Select ...) -> Try select.
 
@@ -727,7 +727,7 @@ public partial class EditorSelectionController
         }
     }
 
-    // Like ShareX 21, holding Shift while dragging a corner handle keeps the proportions, with the opposite corner staying in place.
+    // Like SonaShare 21, holding Shift while dragging a corner handle keeps the proportions, with the opposite corner staying in place.
     // Images keep the proportions of the image itself, other shapes the ones they had when Shift resizing started.
     private bool TryGetProportionalResizeRect(Point currentPoint, string handleTag, out Rect resized)
     {

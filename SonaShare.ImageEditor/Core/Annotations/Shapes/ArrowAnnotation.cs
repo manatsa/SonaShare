@@ -34,7 +34,7 @@ public partial class ArrowAnnotation : Annotation, ICurvedSegmentAnnotation
 {
     public override AnnotationCategory Category => AnnotationCategory.Shapes;
     /// <summary>
-    /// Half-width of the classic ShareX arrow cap, proportional to stroke width.
+    /// Half-width of the classic SonaShare arrow cap, proportional to stroke width.
     /// </summary>
     public const double ClassicArrowHeadWidthMultiplier = 2.0;
     public const double ModernArrowHeadWidthMultiplier = 3.0;

@@ -365,7 +365,7 @@
     <value>मानक रंग</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - रंग चयनकर्ता</value>
+    <value>SonaShare - रंग चयनकर्ता</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>पीला %</value>
@@ -431,7 +431,7 @@
     <value>स्थापित करें</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ShareX अपडेट और अन्य आवश्यक फ़ाइलें डाउनलोड करें।</value>
+    <value>SonaShare अपडेट और अन्य आवश्यक फ़ाइलें डाउनलोड करें।</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>डाउनलोड करें</value>
@@ -443,12 +443,12 @@
     <value>अमान्य डिजिटल हस्ताक्षर</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>Windows डाउनलोड किए गए इंस्टॉलर के लिए मान्य डिजिटल हस्ताक्षर सत्यापित नहीं कर सका। हो सकता है कि फ़ाइल में बदलाव किया गया हो या यह आधिकारिक ShareX इंस्टॉलर न हो।
+    <value>Windows डाउनलोड किए गए इंस्टॉलर के लिए मान्य डिजिटल हस्ताक्षर सत्यापित नहीं कर सका। हो सकता है कि फ़ाइल में बदलाव किया गया हो या यह आधिकारिक SonaShare इंस्टॉलर न हो।
 
 क्या आप फिर भी इसे चलाना चाहते हैं?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - फ़ाइल डाउनलोडर</value>
+    <value>SonaShare - फ़ाइल डाउनलोडर</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>निरपेक्ष आकार</value>
@@ -505,7 +505,7 @@
     <value>बग रिपोर्ट भेजें</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - त्रुटि</value>
+    <value>SonaShare - त्रुटि</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>एक अनपेक्षित त्रुटि हुई।</value>
@@ -670,7 +670,7 @@
     <value>खींचकर छोड़ने वाला अपलोड</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>ShareX से बाहर निकलें</value>
+    <value>SonaShare से बाहर निकलें</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>फ़ाइल अपलोड करें</value>
@@ -898,7 +898,7 @@
     <value>छवि खोलें</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - छवि दर्शक</value>
+    <value>SonaShare - छवि दर्शक</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>बड़ा वर्ग</value>
@@ -922,7 +922,7 @@
     <value>इनपुट</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
@@ -949,7 +949,7 @@
     <value>आउटपुट</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>स्वतः पहचानें</value>
@@ -1042,7 +1042,7 @@
     <value>पूर्वावलोकन...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - मुद्रण विकल्प</value>
+    <value>SonaShare - मुद्रण विकल्प</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 दिन</value>
@@ -1390,7 +1390,7 @@
     <value>अपडेट उपलब्ध है</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX अपडेट उपलब्ध है</value>
+    <value>SonaShare अपडेट उपलब्ध है</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>परिवर्तन सूची देखें</value>

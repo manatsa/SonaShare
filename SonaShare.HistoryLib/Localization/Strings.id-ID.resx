@@ -325,10 +325,10 @@
     <value>Pengaturan</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - Riwayat</value>
+    <value>SonaShare - Riwayat</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - Riwayat Gambar</value>
+    <value>SonaShare - Riwayat Gambar</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>URL yang dipersingkat</value>
@@ -576,7 +576,7 @@
     <value>Waktu dalam sehari</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Statistik</value>
+    <value>SonaShare - Statistik</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Hari ini</value>

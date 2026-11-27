@@ -221,7 +221,7 @@ public partial class ScreenRecordWindow : Window, IDisposable
         _trayIcon = new TrayIcon
         {
             Menu = _trayMenu,
-            ToolTipText = "ShareX",
+            ToolTipText = "SonaShare",
             IsVisible = false
         };
         _trayIcon.Clicked += OnTrayIconMouseClick;
@@ -379,7 +379,7 @@ public partial class ScreenRecordWindow : Window, IDisposable
             switch (state)
             {
                 case ScreenRecordState.Waiting:
-                    SetTrayText("ShareX - " + Strings.ScreenRecordForm_StartRecording_Waiting___);
+                    SetTrayText("SonaShare - " + Strings.ScreenRecordForm_StartRecording_Waiting___);
                     SetTrayIcon(TrayIconImage.CreateIconBytes(AppIcons.VideoOff, DrawingColor.Gold));
                     SetTrayMenuEnabled(false);
                     _trayIcon.IsVisible = true;
@@ -405,7 +405,7 @@ public partial class ScreenRecordWindow : Window, IDisposable
                 case ScreenRecordState.Encoding:
                     Hide();
                     SetTrayMenuEnabled(false);
-                    SetTrayText("ShareX - " + Strings.ScreenRecordForm_StartRecording_Encoding___);
+                    SetTrayText("SonaShare - " + Strings.ScreenRecordForm_StartRecording_Encoding___);
                     SetTrayIcon(TrayIconImage.CreateIconBytes(AppIcons.FileVideo));
                     break;
             }
@@ -416,7 +416,7 @@ public partial class ScreenRecordWindow : Window, IDisposable
     {
         InvokeSafe(() =>
         {
-            SetTrayText($"ShareX - {Strings.ScreenRecordForm_StartRecording_Encoding___} {progress}%");
+            SetTrayText($"SonaShare - {Strings.ScreenRecordForm_StartRecording_Encoding___} {progress}%");
 
             if (!_trayIcon.IsVisible || _lastIconStatus == progress)
             {
@@ -516,7 +516,7 @@ public partial class ScreenRecordWindow : Window, IDisposable
         switch (Status)
         {
             case ScreenRecordingStatus.Working:
-                SetTrayText("ShareX - " + Strings.ScreenRecordForm_StartRecording_Click_tray_icon_to_stop_recording_);
+                SetTrayText("SonaShare - " + Strings.ScreenRecordForm_StartRecording_Click_tray_icon_to_stop_recording_);
                 SetTrayIcon(TrayIconImage.CreateIconBytes(AppIcons.Video, DrawingColor.Red));
                 StartText.Text = Strings.ScreenRecordForm_Stop;
                 StartIcon.Icon = AppIcons.Stop;
@@ -531,7 +531,7 @@ public partial class ScreenRecordWindow : Window, IDisposable
             case ScreenRecordingStatus.Waiting:
             case ScreenRecordingStatus.Paused:
                 bool paused = Status == ScreenRecordingStatus.Paused;
-                SetTrayText("ShareX - " + (paused
+                SetTrayText("SonaShare - " + (paused
                     ? Strings.ScreenRecordForm_StartRecording_Click_tray_icon_to_stop_recording_
                     : Strings.ScreenRecordForm_StartRecording_Click_tray_icon_to_start_recording_));
                 SetTrayIcon(TrayIconImage.CreateIconBytes(AppIcons.VideoOff, DrawingColor.Gold));

@@ -33,7 +33,7 @@ namespace SonaShare;
 
 internal static class ApplicationInfo
 {
-    internal const string Name = "ShareX";
+    internal const string Name = "SonaShare";
     internal const string MutexName = "72CDA689-5D78-4B77-AC34-9C3A40FA6469";
     internal static readonly string PipeName = $"{Environment.MachineName}-{Environment.UserName}-{Name}";
 

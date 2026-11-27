@@ -325,10 +325,10 @@
     <value>Instellingen</value>
   </data>
   <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
-    <value>ShareX - Geschiedenis</value>
+    <value>SonaShare - Geschiedenis</value>
   </data>
   <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
-    <value>ShareX - Afbeeldingsgeschiedenis</value>
+    <value>SonaShare - Afbeeldingsgeschiedenis</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">
     <value>Verkorte URL</value>
@@ -576,7 +576,7 @@
     <value>Tijd van de dag</value>
   </data>
   <data name="StatsWindow_Title" xml:space="preserve">
-    <value>ShareX - Statistieken</value>
+    <value>SonaShare - Statistieken</value>
   </data>
   <data name="StatsWindow_Today" xml:space="preserve">
     <value>Vandaag</value>

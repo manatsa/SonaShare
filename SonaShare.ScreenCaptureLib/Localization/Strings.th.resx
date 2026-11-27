@@ -122,7 +122,7 @@
     <value>เรียกดู สำหรับ ffmpeg.exe</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>ค่าที่ต่ำกว่าจะเพิ่มคุณภาพและขนาดไฟล์ ค่า 0 ไม่สูญเสียคุณภาพ และ 28 คือค่าเริ่มต้นของ ShareX</value>
+    <value>ค่าที่ต่ำกว่าจะเพิ่มคุณภาพและขนาดไฟล์ ค่า 0 ไม่สูญเสียคุณภาพ และ 28 คือค่าเริ่มต้นของ SonaShare</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>ยกเลิก</value>
@@ -395,7 +395,7 @@
     <value>เป้าหมาย อัตราบิต (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - บันทึกหน้าจอ ตัวเลือก</value>
+    <value>SonaShare - บันทึกหน้าจอ ตัวเลือก</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>ปรับแต่ง</value>
@@ -486,7 +486,7 @@
     <value>เริ่ม</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - บันทึกหน้าจอ</value>
+    <value>SonaShare - บันทึกหน้าจอ</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>ละเว้นขอบล่างอัตโนมัติ</value>
@@ -564,7 +564,7 @@
     <value>ครั้ง</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - จับภาพแบบเลื่อน</value>
+    <value>SonaShare - จับภาพแบบเลื่อน</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>อัปโหลด / บันทึก</value>

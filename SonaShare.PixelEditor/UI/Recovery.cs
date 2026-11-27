@@ -65,7 +65,7 @@ internal sealed class Recovery : IDisposable
     public Recovery(string? settingsFilePath)
     {
         string? folder = string.IsNullOrEmpty(settingsFilePath) ? null : Path.GetDirectoryName(settingsFilePath);
-        _root = Path.Combine(folder ?? Path.Combine(Path.GetTempPath(), "ShareX"), "PixelEditorRecovery");
+        _root = Path.Combine(folder ?? Path.Combine(Path.GetTempPath(), "SonaShare"), "PixelEditorRecovery");
     }
 
     /// <summary>

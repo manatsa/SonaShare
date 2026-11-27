@@ -206,7 +206,7 @@
     <value>Непідтримуваний формат запиту: {0}</value>
   </data>
   <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
-    <value>ShareX — Налаштування призначень</value>
+    <value>SonaShare — Налаштування призначень</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
     <value>Ключ API:</value>
@@ -863,7 +863,7 @@
     <value>Надіслати</value>
   </data>
   <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
-    <value>ShareX — Надсилання пошти</value>
+    <value>SonaShare — Надсилання пошти</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
     <value>Тема</value>
@@ -1079,7 +1079,7 @@
     <value>Скасувати</value>
   </data>
   <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
-    <value>ShareX — Авторизація</value>
+    <value>SonaShare — Авторизація</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
     <value>Очікування завершення авторизації в браузері...</value>
@@ -1117,7 +1117,7 @@
     <value>Сервер ownCloud не вказано.</value>
   </data>
   <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
-    <value>ShareX — Вибір</value>
+    <value>SonaShare — Вибір</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
     <value>D1</value>
@@ -1267,7 +1267,7 @@
     <value>Результат</value>
   </data>
   <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
-    <value>ShareX — Відповідь</value>
+    <value>SonaShare — Відповідь</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
     <value>Скорочена URL-адреса</value>
@@ -1370,7 +1370,7 @@
     <value>Введіть або вставте текст для передавання.</value>
   </data>
   <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
-    <value>ShareX — Передавання тексту</value>
+    <value>SonaShare — Передавання тексту</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
     <value>Передавання тексту</value>
@@ -1493,7 +1493,7 @@
     <value>Гаразд</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
-    <value>ShareX — Параметри відео YouTube</value>
+    <value>SonaShare — Параметри відео YouTube</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">
     <value>Заголовок</value>

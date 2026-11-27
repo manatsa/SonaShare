@@ -314,7 +314,7 @@
     <value>Cartella risorse</value>
   </data>
   <data name="ImageEffectPackagerWindow_Assets_must_be_inside" xml:space="preserve">
-    <value>La cartella delle risorse deve trovarsi all’interno della cartella degli effetti immagine di ShareX.</value>
+    <value>La cartella delle risorse deve trovarsi all’interno della cartella degli effetti immagine di SonaShare.</value>
   </data>
   <data name="ImageEffectPackagerWindow_Browse" xml:space="preserve">
     <value>Sfoglia...</value>
@@ -332,7 +332,7 @@
     <value>Pacchetto creato correttamente.</value>
   </data>
   <data name="ImageEffectPackagerWindow_File_type" xml:space="preserve">
-    <value>Effetto immagine ShareX</value>
+    <value>Effetto immagine SonaShare</value>
   </data>
   <data name="ImageEffectPackagerWindow_Open_effects_folder" xml:space="preserve">
     <value>Apri Effetti Cartella</value>
@@ -353,7 +353,7 @@
     <value>Seleziona la cartella delle risorse dell’effetto</value>
   </data>
   <data name="ImageEffectPackagerWindow_Title" xml:space="preserve">
-    <value>ShareX - Crea pacchetto effetto immagine</value>
+    <value>SonaShare - Crea pacchetto effetto immagine</value>
   </data>
   <data name="ImageEffectPropertyDescription_Alpha_Addition" xml:space="preserve">
     <value>Alfa pixel = Alfa pixel + Addizione
@@ -1014,7 +1014,7 @@ Il valore deve essere compreso tra 1 e 100.</value>
     <value>No</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Title" xml:space="preserve">
-    <value>ShareX - Conferma</value>
+    <value>SonaShare - Conferma</value>
   </data>
   <data name="ImageEffectsConfirmationWindow_Yes" xml:space="preserve">
     <value>Sì</value>
@@ -1095,7 +1095,7 @@ Il valore deve essere compreso tra 1 e 100.</value>
     <value>Salva immagine...</value>
   </data>
   <data name="ImageEffectsWindow_Title" xml:space="preserve">
-    <value>ShareX - Effetti immagine</value>
+    <value>SonaShare - Effetti immagine</value>
   </data>
   <data name="ImageEffectsWindow_Title_with_preview" xml:space="preserve">
     <value>{0} - {1} × {2} - {3} ms</value>

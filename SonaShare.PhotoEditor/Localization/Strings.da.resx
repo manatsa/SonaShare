@@ -1300,7 +1300,7 @@
     <value>Spejlvend lodret</value>
   </data>
   <data name="EditorCommands_FormatDoesNotSupportLayers" xml:space="preserve">
-    <value>"{0}" understøtter ikke lag. Vil du gemme en flad kopi i dette format eller gemme som et ShareX Photo Editor-projekt for at bevare lagene?</value>
+    <value>"{0}" understøtter ikke lag. Vil du gemme en flad kopi i dette format eller gemme som et SonaShare Photo Editor-projekt for at bevare lagene?</value>
   </data>
   <data name="EditorCommands_FreeTransform" xml:space="preserve">
     <value>Fri transformering</value>
@@ -1909,7 +1909,7 @@
     <value>Flyt bagerst</value>
   </data>
   <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
-    <value>Send til ShareX (opgaver efter optagelse)</value>
+    <value>Send til SonaShare (opgaver efter optagelse)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
     <value>Angiv skriftstørrelse</value>
@@ -1927,7 +1927,7 @@
     <value>Form {0}</value>
   </data>
   <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
-    <value>Del med ShareX</value>
+    <value>Del med SonaShare</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
     <value>Vis</value>
@@ -2047,7 +2047,7 @@
     <value>Fjern sammenkædning af lag</value>
   </data>
   <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
-    <value>Upload med ShareX</value>
+    <value>Upload med SonaShare</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">
     <value>Lodret</value>
@@ -2830,10 +2830,10 @@
     <value>Filen findes ikke.</value>
   </data>
   <data name="ImageIO_InvalidProject" xml:space="preserve">
-    <value>"{0}" kunne ikke åbnes, fordi det ikke er et gyldigt ShareX Photo Editor-projekt, eller filen er beskadiget.</value>
+    <value>"{0}" kunne ikke åbnes, fordi det ikke er et gyldigt SonaShare Photo Editor-projekt, eller filen er beskadiget.</value>
   </data>
   <data name="ImageIO_ProjectFormat" xml:space="preserve">
-    <value>ShareX Photo Editor-projekt</value>
+    <value>SonaShare Photo Editor-projekt</value>
   </data>
   <data name="ImageIO_TiffRequiresWindows" xml:space="preserve">
     <value>TIFF-eksport kræver Windows.</value>
@@ -3355,7 +3355,7 @@
     <value>{0} × {1} px ({2:0} ppi)   Dok: {3:0.0} MB</value>
   </data>
   <data name="PhotoEditorWindow_DocumentWindowTitle" xml:space="preserve">
-    <value>{0} - Fotoeditor - ShareX</value>
+    <value>{0} - Fotoeditor - SonaShare</value>
   </data>
   <data name="PhotoEditorWindow_DontSave" xml:space="preserve">
     <value>Gem ikke</value>
@@ -3385,7 +3385,7 @@
     <value>Visning: {0:0}°</value>
   </data>
   <data name="PhotoEditorWindow_WindowTitle" xml:space="preserve">
-    <value>ShareX - Fotoeditor</value>
+    <value>SonaShare - Fotoeditor</value>
   </data>
   <data name="PreferencesDialog_GridSubdivisionsColon" xml:space="preserve">
     <value>Underinddelinger:</value>

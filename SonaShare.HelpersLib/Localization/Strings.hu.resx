@@ -365,7 +365,7 @@
     <value>Alapszínek</value>
   </data>
   <data name="ColorPickerWindow_Title" xml:space="preserve">
-    <value>ShareX - Színválasztó</value>
+    <value>SonaShare - Színválasztó</value>
   </data>
   <data name="ColorPickerWindow_Yellow_percent" xml:space="preserve">
     <value>Sárga %</value>
@@ -431,7 +431,7 @@
     <value>Telepítés</value>
   </data>
   <data name="DownloaderWindow_Description" xml:space="preserve">
-    <value>ShareX-frissítések és más szükséges fájlok letöltése.</value>
+    <value>SonaShare-frissítések és más szükséges fájlok letöltése.</value>
   </data>
   <data name="DownloaderWindow_Download" xml:space="preserve">
     <value>Letöltés</value>
@@ -443,12 +443,12 @@
     <value>Érvénytelen digitális aláírás</value>
   </data>
   <data name="DownloaderWindow_InvalidSignatureWarning" xml:space="preserve">
-    <value>A Windows nem tudta ellenőrizni a letöltött telepítő érvényes digitális aláírását. Lehetséges, hogy a fájlt módosították, vagy nem hivatalos ShareX-telepítő.
+    <value>A Windows nem tudta ellenőrizni a letöltött telepítő érvényes digitális aláírását. Lehetséges, hogy a fájlt módosították, vagy nem hivatalos SonaShare-telepítő.
 
 Ennek ellenére szeretné futtatni?</value>
   </data>
   <data name="DownloaderWindow_Title" xml:space="preserve">
-    <value>ShareX - Fájlletöltő</value>
+    <value>SonaShare - Fájlletöltő</value>
   </data>
   <data name="DrawImageSizeMode_AbsoluteSize" xml:space="preserve">
     <value>Abszolút méret</value>
@@ -505,7 +505,7 @@ Ennek ellenére szeretné futtatni?</value>
     <value>Hibajelentés küldése</value>
   </data>
   <data name="ErrorWindow_Title" xml:space="preserve">
-    <value>ShareX - Hiba</value>
+    <value>SonaShare - Hiba</value>
   </data>
   <data name="ErrorWindow_Unexpected_error" xml:space="preserve">
     <value>Váratlan hiba történt.</value>
@@ -670,7 +670,7 @@ Ennek ellenére szeretné futtatni?</value>
     <value>Húzd és vond feltöltés</value>
   </data>
   <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
-    <value>Kilépés a ShareX-ből</value>
+    <value>Kilépés a SonaShare-ből</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">
     <value>Fájl feltöltése</value>
@@ -898,7 +898,7 @@ Ennek ellenére szeretné futtatni?</value>
     <value>Kép megnyitása</value>
   </data>
   <data name="ImageViewerWindow_Title" xml:space="preserve">
-    <value>ShareX - Képnézegető</value>
+    <value>SonaShare - Képnézegető</value>
   </data>
   <data name="ImgurThumbnailType_Big_Square" xml:space="preserve">
     <value>Nagy négyzet</value>
@@ -922,7 +922,7 @@ Ennek ellenére szeretné futtatni?</value>
     <value>Bemenet</value>
   </data>
   <data name="InputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="MyMessageBox_MyMessageBox_Cancel" xml:space="preserve">
     <value>Mégsem</value>
@@ -949,7 +949,7 @@ Ennek ellenére szeretné futtatni?</value>
     <value>Kimenet</value>
   </data>
   <data name="OutputBoxWindow_Title" xml:space="preserve">
-    <value>ShareX - {0}</value>
+    <value>SonaShare - {0}</value>
   </data>
   <data name="PNGBitDepth_Automatic" xml:space="preserve">
     <value>Automatikusally detect</value>
@@ -1042,7 +1042,7 @@ Ennek ellenére szeretné futtatni?</value>
     <value>Előnézet...</value>
   </data>
   <data name="PrintWindow_Title" xml:space="preserve">
-    <value>ShareX - Nyomtatási beállítások</value>
+    <value>SonaShare - Nyomtatási beállítások</value>
   </data>
   <data name="PrivateBinExpiration_D1" xml:space="preserve">
     <value>1 nap</value>
@@ -1390,7 +1390,7 @@ Ennek ellenére szeretné futtatni?</value>
     <value>Frissítés érhető el</value>
   </data>
   <data name="UpdateMessageWindow_Header" xml:space="preserve">
-    <value>ShareX-frissítés érhető el</value>
+    <value>SonaShare-frissítés érhető el</value>
   </data>
   <data name="UpdateMessageWindow_View_changelog" xml:space="preserve">
     <value>Változásnapló megtekintése</value>

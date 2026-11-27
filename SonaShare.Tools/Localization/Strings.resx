@@ -125,7 +125,7 @@
     <value>Save</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options" xml:space="preserve">
-    <value>ShareX - Analyze image options</value>
+    <value>SonaShare - Analyze image options</value>
   </data>
   <data name="AnalyzeImageOptionsWindow_Test_connection" xml:space="preserve">
     <value>Test connection</value>
@@ -212,7 +212,7 @@
     <value>Select region...</value>
   </data>
   <data name="AnalyzeImageWindow_SonaShare_Analyze_image" xml:space="preserve">
-    <value>ShareX - Analyze image</value>
+    <value>SonaShare - Analyze image</value>
   </data>
   <data name="AnimatedGifMakerViewModel_Create_failed" xml:space="preserve">
     <value>Failed to create GIF: {0}</value>
@@ -335,7 +335,7 @@
     <value>GIF timeline and trim selection</value>
   </data>
   <data name="AnimatedGifTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Animated GIF trimmer</value>
+    <value>SonaShare - Animated GIF trimmer</value>
   </data>
   <data name="AnimatedGifTrimmer_UnsupportedGif" xml:space="preserve">
     <value>This GIF contains a plain-text graphic block that the lossless trimmer cannot copy safely.</value>
@@ -396,7 +396,7 @@ File path: {0}</value>
     <value>Select an image to preview it here.</value>
   </data>
   <data name="BackgroundRemoverWindow_SonaShare_Background_Remover" xml:space="preserve">
-    <value>ShareX - Background Remover</value>
+    <value>SonaShare - Background Remover</value>
   </data>
   <data name="BorderlessWindowViewModel_Unable_to_toggle" xml:space="preserve">
     <value>Unable to toggle the selected window. {0}</value>
@@ -423,7 +423,7 @@ File path: {0}</value>
     <value>Select window</value>
   </data>
   <data name="BorderlessWindowWindow_SonaShare_Borderless_Window" xml:space="preserve">
-    <value>ShareX - Borderless Window</value>
+    <value>SonaShare - Borderless Window</value>
   </data>
   <data name="BorderlessWindowWindow_Toggle_again_to_restore_the_original_border_and_window_size" xml:space="preserve">
     <value>Toggle again to restore the original border and window size.</value>
@@ -450,7 +450,7 @@ File path: {0}</value>
     <value>Width: {0} px | Height: {1} px | Area: {2} px | Perimeter: {3} px</value>
   </data>
   <data name="ClassicRulerWindow_Title" xml:space="preserve">
-    <value>ShareX - Ruler</value>
+    <value>SonaShare - Ruler</value>
   </data>
   <data name="ClipboardViewerViewModel_Clipboard_content" xml:space="preserve">
     <value>Clipboard content</value>
@@ -501,7 +501,7 @@ File path: {0}</value>
     <value>Refresh</value>
   </data>
   <data name="ClipboardViewerWindow_SonaShare_Clipboard_Viewer" xml:space="preserve">
-    <value>ShareX - Clipboard Viewer</value>
+    <value>SonaShare - Clipboard Viewer</value>
   </data>
   <data name="DirectoryIndexerViewModel_Index_for" xml:space="preserve">
     <value>Index for {0}</value>
@@ -588,7 +588,7 @@ File path: {0}</value>
     <value>Select folder to index</value>
   </data>
   <data name="DirectoryIndexerWindow_SonaShare_Directory_Indexer" xml:space="preserve">
-    <value>ShareX - Directory Indexer</value>
+    <value>SonaShare - Directory Indexer</value>
   </data>
   <data name="DirectoryIndexerWindow_Show_sizes" xml:space="preserve">
     <value>Show sizes</value>
@@ -711,7 +711,7 @@ File path: {0}</value>
     <value>Second file</value>
   </data>
   <data name="HashCheckerWindow_SonaShare_Hash_Checker" xml:space="preserve">
-    <value>ShareX - Hash Checker</value>
+    <value>SonaShare - Hash Checker</value>
   </data>
   <data name="HashCheckerWindow_Stop" xml:space="preserve">
     <value>Stop</value>
@@ -801,7 +801,7 @@ File path: {0}</value>
     <value>Save icon as</value>
   </data>
   <data name="IconConverterWindow_SonaShare_Icon_Converter" xml:space="preserve">
-    <value>ShareX - Icon Converter</value>
+    <value>SonaShare - Icon Converter</value>
   </data>
   <data name="IconConverterWindow_Sizes" xml:space="preserve">
     <value>Sizes</value>
@@ -879,7 +879,7 @@ File path: {0}</value>
     <value>Orientation</value>
   </data>
   <data name="ImageCombinerWindow_SonaShare_Image_Combiner" xml:space="preserve">
-    <value>ShareX - Image Combiner</value>
+    <value>SonaShare - Image Combiner</value>
   </data>
   <data name="ImageCombinerWindow_Spacing" xml:space="preserve">
     <value>Spacing</value>
@@ -930,7 +930,7 @@ File path: {0}</value>
     <value>Select Image 1 and Image 2 to show the comparison preview.</value>
   </data>
   <data name="ImageComparerWindow_SonaShare_Image_Comparer" xml:space="preserve">
-    <value>ShareX - Image Comparer</value>
+    <value>SonaShare - Image Comparer</value>
   </data>
   <data name="ImageComparerWindow_Slider" xml:space="preserve">
     <value>Slider</value>
@@ -1057,7 +1057,7 @@ File path: {0}</value>
     <value>Rows</value>
   </data>
   <data name="ImageSplitterWindow_SonaShare_Image_Splitter" xml:space="preserve">
-    <value>ShareX - Image Splitter</value>
+    <value>SonaShare - Image Splitter</value>
   </data>
   <data name="ImageSplitterWindow_Split_image" xml:space="preserve">
     <value>Split image</value>
@@ -1114,7 +1114,7 @@ File path: {0}</value>
     <value>Output</value>
   </data>
   <data name="ImageThumbnailerWindow_SonaShare_Image_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Image Thumbnailer</value>
+    <value>SonaShare - Image Thumbnailer</value>
   </data>
   <data name="ImageThumbnailerWindow_Thumbnail_size" xml:space="preserve">
     <value>Thumbnail size</value>
@@ -1171,7 +1171,7 @@ File path: {0}</value>
     <value>{0:n0} folder</value>
   </data>
   <data name="IndexerText_Generated_by" xml:space="preserve">
-    <value>Generated by ShareX Directory Indexer on {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Latest version can be downloaded from: {1}</value>
+    <value>Generated by SonaShare Directory Indexer on {0:yyyy-MM-dd 'at' HH:mm:ss 'UTC'}. Latest version can be downloaded from: {1}</value>
   </data>
   <data name="InspectWindowPickerOverlay_Click_control" xml:space="preserve">
     <value>Click a control to inspect  |  Esc to cancel</value>
@@ -1252,7 +1252,7 @@ File path: {0}</value>
     <value>Select window</value>
   </data>
   <data name="InspectWindowWindow_SonaShare_Inspect_Window" xml:space="preserve">
-    <value>ShareX - Inspect Window</value>
+    <value>SonaShare - Inspect Window</value>
   </data>
   <data name="InspectWindowWindow_Window_information" xml:space="preserve">
     <value>Window information</value>
@@ -1356,10 +1356,10 @@ File path: {0}</value>
 {0}</value>
   </data>
   <data name="MetadataViewModel_Window_title" xml:space="preserve">
-    <value>ShareX - Metadata</value>
+    <value>SonaShare - Metadata</value>
   </data>
   <data name="MetadataViewModel_Window_title_file" xml:space="preserve">
-    <value>ShareX - Metadata - {0}</value>
+    <value>SonaShare - Metadata - {0}</value>
   </data>
   <data name="MetadataWindow_Cancel" xml:space="preserve">
     <value>Cancel</value>
@@ -1440,7 +1440,7 @@ File path: {0}</value>
     <value>Red</value>
   </data>
   <data name="MonitorTestWindow_SonaShare_Monitor_Test" xml:space="preserve">
-    <value>ShareX - Monitor Test</value>
+    <value>SonaShare - Monitor Test</value>
   </data>
   <data name="MonitorTestWindow_Speed" xml:space="preserve">
     <value>Speed</value>
@@ -1452,7 +1452,7 @@ File path: {0}</value>
     <value>Use a transparent color to disable the persistent highlight.</value>
   </data>
   <data name="MouseHighlighter_AutoActivate" xml:space="preserve">
-    <value>Automatically activate when ShareX starts</value>
+    <value>Automatically activate when SonaShare starts</value>
   </data>
   <data name="MouseHighlighter_Circle" xml:space="preserve">
     <value>Circle highlight</value>
@@ -1617,7 +1617,7 @@ File path: {0}</value>
     <value>Range</value>
   </data>
   <data name="NetworkMonitorWindow_SonaShare_Network_Monitor" xml:space="preserve">
-    <value>ShareX - Network Monitor</value>
+    <value>SonaShare - Network Monitor</value>
   </data>
   <data name="NetworkMonitorWindow_Start" xml:space="preserve">
     <value>Start</value>
@@ -1704,7 +1704,7 @@ File path: {0}</value>
     <value>Separate paragraphs</value>
   </data>
   <data name="OCRWindow_SonaShare_Optical_character_recognition" xml:space="preserve">
-    <value>ShareX - Optical character recognition</value>
+    <value>SonaShare - Optical character recognition</value>
   </data>
   <data name="OCRWindow_Single_line" xml:space="preserve">
     <value>Single line</value>
@@ -1806,7 +1806,7 @@ File path: {0}</value>
     <value>Screen edge offset</value>
   </data>
   <data name="PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options" xml:space="preserve">
-    <value>ShareX - Pin to Screen options</value>
+    <value>SonaShare - Pin to Screen options</value>
   </data>
   <data name="PinToScreenOptionsWindow_Size_and_opacity" xml:space="preserve">
     <value>Size and opacity</value>
@@ -1842,7 +1842,7 @@ File path: {0}</value>
     <value>Select region...</value>
   </data>
   <data name="PinToScreenStartupWindow_SonaShare_Pin_to_Screen" xml:space="preserve">
-    <value>ShareX - Pin to Screen</value>
+    <value>SonaShare - Pin to Screen</value>
   </data>
   <data name="PinToScreenWindow_Close" xml:space="preserve">
     <value>Close</value>
@@ -1929,7 +1929,7 @@ File path: {0}</value>
     <value>Select image containing a QR code</value>
   </data>
   <data name="QRCodeWindow_SonaShare_QR_Code" xml:space="preserve">
-    <value>ShareX - QR Code</value>
+    <value>SonaShare - QR Code</value>
   </data>
   <data name="QRCodeWindow_Upload" xml:space="preserve">
     <value>Upload</value>
@@ -2031,7 +2031,7 @@ File path: {0}</value>
     <value>Size</value>
   </data>
   <data name="RemoteStorageBrowser_Title" xml:space="preserve">
-    <value>ShareX - Remote Storage Browser</value>
+    <value>SonaShare - Remote Storage Browser</value>
   </data>
   <data name="RemoteStorageBrowser_Up" xml:space="preserve">
     <value>Up</value>
@@ -2049,7 +2049,7 @@ File path: {0}</value>
     <value>Tolerance: {0}%</value>
   </data>
   <data name="RulerWindow_SonaShare_Ruler" xml:space="preserve">
-    <value>ShareX - Measure</value>
+    <value>SonaShare - Measure</value>
   </data>
   <data name="VideoConverterViewModel_Choose_video" xml:space="preserve">
     <value>Choose a video to get started.</value>
@@ -2142,7 +2142,7 @@ File path: {0}</value>
     <value>Result</value>
   </data>
   <data name="VideoConverterWindow_SonaShare_Video_Converter" xml:space="preserve">
-    <value>ShareX - Video Converter</value>
+    <value>SonaShare - Video Converter</value>
   </data>
   <data name="VideoConverterWindow_Smaller_file" xml:space="preserve">
     <value>Smaller file</value>
@@ -2187,7 +2187,7 @@ File path: {0}</value>
     <value>Playback position</value>
   </data>
   <data name="VideoPlayer_Title" xml:space="preserve">
-    <value>ShareX - Video player</value>
+    <value>SonaShare - Video player</value>
   </data>
   <data name="VideoPlayer_Unmute" xml:space="preserve">
     <value>Unmute</value>
@@ -2271,7 +2271,7 @@ File path: {0}</value>
     <value>Select video</value>
   </data>
   <data name="VideoThumbnailerWindow_SonaShare_Video_Thumbnailer" xml:space="preserve">
-    <value>ShareX - Video Thumbnailer</value>
+    <value>SonaShare - Video Thumbnailer</value>
   </data>
   <data name="VideoThumbnailerWindow_Show_timestamps" xml:space="preserve">
     <value>Show timestamps</value>
@@ -2374,7 +2374,7 @@ File path: {0}</value>
     <value>Video timeline and trim selection</value>
   </data>
   <data name="VideoTrimmer_Title" xml:space="preserve">
-    <value>ShareX - Video trimmer</value>
+    <value>SonaShare - Video trimmer</value>
   </data>
   <data name="VideoTrimmer_TrimMode" xml:space="preserve">
     <value>Trim mode:</value>

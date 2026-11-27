@@ -122,7 +122,7 @@
     <value>ffmpeg.exe ब्राउज़ करें</value>
   </data>
   <data name="FFmpegOptionsWindow_CRF_hint" xml:space="preserve">
-    <value>कम मान गुणवत्ता बढ़ाते और फ़ाइल आकार बड़ा करते हैं। 0 दोषरहित है; ShareX का डिफ़ॉल्ट 28 है।</value>
+    <value>कम मान गुणवत्ता बढ़ाते और फ़ाइल आकार बड़ा करते हैं। 0 दोषरहित है; SonaShare का डिफ़ॉल्ट 28 है।</value>
   </data>
   <data name="FFmpegOptionsWindow_Cancel" xml:space="preserve">
     <value>रद्द करें</value>
@@ -395,7 +395,7 @@
     <value>लक्ष्य बिटरेट (kbps)</value>
   </data>
   <data name="FFmpegOptionsWindow_Title" xml:space="preserve">
-    <value>ShareX - स्क्रीन रिकॉर्डिंग विकल्प</value>
+    <value>SonaShare - स्क्रीन रिकॉर्डिंग विकल्प</value>
   </data>
   <data name="FFmpegOptionsWindow_Tune" xml:space="preserve">
     <value>ट्यून</value>
@@ -486,7 +486,7 @@
     <value>आरंभ करें</value>
   </data>
   <data name="ScreenRecordWindow_Title" xml:space="preserve">
-    <value>ShareX - स्क्रीन रिकॉर्डिंग</value>
+    <value>SonaShare - स्क्रीन रिकॉर्डिंग</value>
   </data>
   <data name="ScrollingCaptureWindow_Auto_ignore_bottom_edge" xml:space="preserve">
     <value>निचला किनारा स्वतः अनदेखा करें</value>
@@ -564,7 +564,7 @@
     <value>बार</value>
   </data>
   <data name="ScrollingCaptureWindow_Title" xml:space="preserve">
-    <value>ShareX - स्क्रॉलिंग कैप्चर</value>
+    <value>SonaShare - स्क्रॉलिंग कैप्चर</value>
   </data>
   <data name="ScrollingCaptureWindow_Upload_Save" xml:space="preserve">
     <value>अपलोड / सहेजें</value>

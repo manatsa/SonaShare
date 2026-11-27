@@ -31,7 +31,7 @@ namespace SonaShare
 {
     public static class SystemOptions
     {
-        private const string RegistryPath = @"SOFTWARE\ShareX";
+        private const string RegistryPath = @"SOFTWARE\SonaShare";
 
         public static bool DisableUpdateCheck { get; private set; }
         public static bool DisableUpload { get; private set; }
