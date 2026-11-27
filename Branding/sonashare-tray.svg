@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SonaShare">
+  <!-- monochrome tray glyph for dark taskbars ("Use white icon") -->
+  <path d="M14 54H37a10 10 0 0 0 0-20H27a10 10 0 0 1 0-20H45"
+        fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 7L47.5 14l-7.5 7"
+        fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
