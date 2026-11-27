@@ -1,0 +1,47 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64;ARM64</Platforms>
+    <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Avalonia.Controls.ColorPicker" />
+    <PackageReference Include="Avalonia.Desktop" />
+    <PackageReference Include="SkiaSharp" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SonaShare.Avalonia\SonaShare.Avalonia.csproj" />
+    <ProjectReference Include="..\SonaShare.HelpersLib\SonaShare.HelpersLib.csproj" />
+    <ProjectReference Include="..\SonaShare.ImageEditor\SonaShare.ImageEditor.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Localization\Strings.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Update="Localization\Strings.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Strings.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="SkiaSharp" />
+    <Using Include="SonaShare.PhotoEditor.Core" />
+    <Using Include="SonaShare.PhotoEditor.Imaging" />
+    <Using Include="SonaShare.PhotoEditor.Localization" />
+    <Using Include="SonaShare.Icons" />
+    <Using Include="SonaShare.PhotoEditor.Imaging.SelectionMode" Alias="SelectionMode" />
+    <Using Include="SonaShare.PhotoEditor.Core.GradientStop" Alias="GradientStop" />
+    <Using Include="SonaShare.PhotoEditor.Core.TextAlignment" Alias="TextAlignment" />
+  </ItemGroup>
+
+</Project>

@@ -3,17 +3,17 @@
 .SYNOPSIS
 Export, find, import, or check ShareX translation strings without loading whole catalogs into an agent's context.
 .EXAMPLE
-pwsh -File Scripts/Resx.ps1 export -Project ShareX.Tools -Prefix AnimatedGifTrimmer_ -Path artifacts/gif.json
+pwsh -File Scripts/Resx.ps1 export -Project SonaShare.Tools -Prefix AnimatedGifTrimmer_ -Path artifacts/gif.json
 .EXAMPLE
 pwsh -File Scripts/Resx.ps1 find -Text 'Pause' -Culture tr,fr
 .EXAMPLE
 pwsh -File Scripts/Resx.ps1 import -Path artifacts/gif.json -WhatIf
 .EXAMPLE
-pwsh -File Scripts/Resx.ps1 check -Project ShareX.Tools -Prefix AnimatedGifTrimmer_
+pwsh -File Scripts/Resx.ps1 check -Project SonaShare.Tools -Prefix AnimatedGifTrimmer_
 .EXAMPLE
-pwsh -File Scripts/Resx.ps1 approve -Project ShareX.Tools -Key AnimatedGifTrimmerWindow_Navigator -Culture de,nl-NL
+pwsh -File Scripts/Resx.ps1 approve -Project SonaShare.Tools -Key AnimatedGifTrimmerWindow_Navigator -Culture de,nl-NL
 .EXAMPLE
-pwsh -File Scripts/Resx.ps1 designer -Project ShareX.Tools
+pwsh -File Scripts/Resx.ps1 designer -Project SonaShare.Tools
 #>
 [CmdletBinding(SupportsShouldProcess)]
 param(

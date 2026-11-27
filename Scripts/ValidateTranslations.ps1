@@ -61,17 +61,17 @@ $localizedScriptPatterns = @{
 $projects = @(
     [pscustomobject]@{
         Name = 'ShareX'
-        ResourceBaseName = 'ShareX.Localization.Strings'
+        ResourceBaseName = 'SonaShare.Localization.Strings'
         DynamicPrefixes = @()
     }
     [pscustomobject]@{
-        Name = 'ShareX.Avalonia'
-        ResourceBaseName = 'ShareX.AvaloniaUI.Localization.Strings'
+        Name = 'SonaShare.Avalonia'
+        ResourceBaseName = 'SonaShare.AvaloniaUI.Localization.Strings'
         DynamicPrefixes = @()
     }
     [pscustomobject]@{
-        Name = 'ShareX.HelpersLib'
-        ResourceBaseName = 'ShareX.HelpersLib.Localization.Strings'
+        Name = 'SonaShare.HelpersLib'
+        ResourceBaseName = 'SonaShare.HelpersLib.Localization.Strings'
         DynamicPrefixes = @(
             'AfterCaptureTasks_'
             'AfterUploadTasks_'
@@ -113,21 +113,21 @@ $projects = @(
         )
     }
     [pscustomobject]@{
-        Name = 'ShareX.HistoryLib'
-        ResourceBaseName = 'ShareX.HistoryLib.Localization.Strings'
+        Name = 'SonaShare.HistoryLib'
+        ResourceBaseName = 'SonaShare.HistoryLib.Localization.Strings'
         DynamicPrefixes = @()
     }
     [pscustomobject]@{
-        Name = 'ShareX.ImageEditor'
-        ResourceBaseName = 'ShareX.ImageEditor.Localization.Strings'
+        Name = 'SonaShare.ImageEditor'
+        ResourceBaseName = 'SonaShare.ImageEditor.Localization.Strings'
         DynamicPrefixes = @(
             'EffectBrowserPanel_Category_'
             'EffectBrowserPanel_Effect_'
         )
     }
     [pscustomobject]@{
-        Name = 'ShareX.ImageEffectsLib'
-        ResourceBaseName = 'ShareX.ImageEffectsLib.Localization.Strings'
+        Name = 'SonaShare.ImageEffectsLib'
+        ResourceBaseName = 'SonaShare.ImageEffectsLib.Localization.Strings'
         DynamicPrefixes = @(
             'ImageEffect_'
             'ImageEffectProperty_'
@@ -136,30 +136,30 @@ $projects = @(
         )
     }
     [pscustomobject]@{
-        Name = 'ShareX.PhotoEditor'
-        ResourceBaseName = 'ShareX.PhotoEditor.Localization.Strings'
+        Name = 'SonaShare.PhotoEditor'
+        ResourceBaseName = 'SonaShare.PhotoEditor.Localization.Strings'
         DynamicPrefixes = @(
             'Enum_'
         )
     }
     [pscustomobject]@{
-        Name = 'ShareX.PixelEditor'
-        ResourceBaseName = 'ShareX.PixelEditor.Localization.Strings'
+        Name = 'SonaShare.PixelEditor'
+        ResourceBaseName = 'SonaShare.PixelEditor.Localization.Strings'
         DynamicPrefixes = @()
     }
     [pscustomobject]@{
-        Name = 'ShareX.ScreenCaptureLib'
-        ResourceBaseName = 'ShareX.ScreenCaptureLib.Localization.Strings'
+        Name = 'SonaShare.ScreenCaptureLib'
+        ResourceBaseName = 'SonaShare.ScreenCaptureLib.Localization.Strings'
         DynamicPrefixes = @()
     }
     [pscustomobject]@{
-        Name = 'ShareX.Tools'
-        ResourceBaseName = 'ShareX.Tools.Localization.Strings'
+        Name = 'SonaShare.Tools'
+        ResourceBaseName = 'SonaShare.Tools.Localization.Strings'
         DynamicPrefixes = @()
     }
     [pscustomobject]@{
-        Name = 'ShareX.UploadersLib'
-        ResourceBaseName = 'ShareX.UploadersLib.Localization.Strings'
+        Name = 'SonaShare.UploadersLib'
+        ResourceBaseName = 'SonaShare.UploadersLib.Localization.Strings'
         DynamicPrefixes = @(
             'AccountType_'
             'AmazonS3StorageClass_'
@@ -412,7 +412,7 @@ else
     }
 }
 
-$languageHelperPath = Join-Path $repositoryDirectory 'ShareX\LanguageHelper.cs'
+$languageHelperPath = Join-Path $repositoryDirectory 'SonaShare\LanguageHelper.cs'
 $languageHelperText = [IO.File]::ReadAllText($languageHelperPath)
 $actualApplicationCultures = @(
     [regex]::Matches($languageHelperText, 'cultureName\s*=\s*"([^"]+)"') |
@@ -632,7 +632,7 @@ foreach ($project in $projects)
             Add-ValidationError "$($project.Name): source contains an L() localization helper."
         }
 
-        if ($project.Name -eq 'ShareX.ImageEditor')
+        if ($project.Name -eq 'SonaShare.ImageEditor')
         {
             foreach ($prefix in $project.DynamicPrefixes)
             {
@@ -683,7 +683,7 @@ foreach ($project in $projects)
                 Add-ValidationError "$($project.Name): effect-browser resources differ from the discovered effect catalog. Missing: $($missingKeys -join ', '); unexpected: $($unexpectedKeys -join ', ')."
             }
         }
-        elseif ($project.Name -eq 'ShareX.ImageEffectsLib')
+        elseif ($project.Name -eq 'SonaShare.ImageEffectsLib')
         {
             foreach ($prefix in $project.DynamicPrefixes)
             {
@@ -697,7 +697,7 @@ foreach ($project in $projects)
                 Add-ValidationError "$($project.Name): data-driven image-effect resource lookup is missing."
             }
         }
-        elseif ($project.Name -eq 'ShareX.HelpersLib')
+        elseif ($project.Name -eq 'SonaShare.HelpersLib')
         {
             if (-not $sourceText.Contains('GetLocalizedDescription(Localization.Strings.ResourceManager)') -or
                 -not $sourceText.Contains('GetLocalizedCategory(Localization.Strings.ResourceManager)'))
@@ -705,7 +705,7 @@ foreach ($project in $projects)
                 Add-ValidationError "$($project.Name): data-driven enum localization lookup is missing."
             }
         }
-        elseif ($project.Name -eq 'ShareX.UploadersLib')
+        elseif ($project.Name -eq 'SonaShare.UploadersLib')
         {
             if (-not $sourceText.Contains('GetLocalizedDescription(Localization.Strings.ResourceManager)'))
             {
@@ -740,7 +740,7 @@ foreach ($project in $projects)
             }
         }
 
-        if ($project.Name -eq 'ShareX.ScreenCaptureLib' -and
+        if ($project.Name -eq 'SonaShare.ScreenCaptureLib' -and
             (Test-Path -LiteralPath (Join-Path $projectDirectory 'Forms') -PathType Container))
         {
             $formDirectory = Join-Path $projectDirectory 'Forms'

@@ -1,0 +1,80 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net11.0-windows10.0.22621.0</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>SonaShare_Icon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Description>Screen capture, file sharing and productivity tool</Description>
+    <SupportedOSPlatformVersion>10.0.22621.0</SupportedOSPlatformVersion>
+    <CETCompat>false</CETCompat>
+    <!--
+      Precompile assemblies when publishing so code does not have to be JIT compiled on first use.
+      Without it, the first region capture and other first-time actions are noticeably slower than later ones.
+    -->
+    <PublishReadyToRun>true</PublishReadyToRun>
+  </PropertyGroup>
+  <!--
+    Precompile only SonaShare assemblies, which CI signs after publishing.
+    Recompiling third party assemblies would replace their files and strip the publishers' signatures.
+  -->
+  <Target Name="ExcludeThirdPartyAssembliesFromReadyToRun"
+          BeforeTargets="_PrepareForReadyToRunCompilation"
+          DependsOnTargets="_ComputeAssembliesToPostprocessOnPublish">
+    <ItemGroup>
+      <_ThirdPartyReadyToRunAssembly Include="@(ResolvedFileToPublish)"
+                                     Condition="'%(ResolvedFileToPublish.PostprocessAssembly)' == 'true' and !$([System.String]::Copy('%(ResolvedFileToPublish.Filename)').StartsWith('SonaShare', StringComparison.OrdinalIgnoreCase))" />
+      <PublishReadyToRunExclude Include="@(_ThirdPartyReadyToRunAssembly->'%(Filename)%(Extension)')" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <PackageReference Include="Avalonia" />
+    <PackageReference Include="Newtonsoft.Json" />
+    <PackageReference Include="SkiaSharp" />
+    <PackageReference Include="ZXing.Net" />
+  </ItemGroup>
+  <ItemGroup>
+    <AvaloniaResource Include="Resources\Flags\*.svg" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Update="Localization\Strings.resx">
+      <Generator>PublicResXFileCodeGenerator</Generator>
+      <LastGenOutput>Strings.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Update="Localization\Strings.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Strings.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SonaShare.Avalonia\SonaShare.Avalonia.csproj" />
+    <ProjectReference Include="..\SonaShare.Tools\SonaShare.Tools.csproj" />
+    <ProjectReference Include="..\SonaShare.HistoryLib\SonaShare.HistoryLib.csproj" />
+    <ProjectReference Include="..\SonaShare.ImageEditor\SonaShare.ImageEditor.csproj" />
+    <ProjectReference Include="..\SonaShare.PhotoEditor\SonaShare.PhotoEditor.csproj" />
+    <ProjectReference Include="..\SonaShare.PixelEditor\SonaShare.PixelEditor.csproj" />
+    <ProjectReference Include="..\SonaShare.ImageEffectsLib\SonaShare.ImageEffectsLib.csproj" />
+    <ProjectReference Include="..\SonaShare.NativeMessagingHost\SonaShare.NativeMessagingHost.csproj">
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <SkipGetTargetFrameworkProperties>true</SkipGetTargetFrameworkProperties>
+    </ProjectReference>
+    <ProjectReference Include="..\SonaShare.ScreenCaptureLib\SonaShare.ScreenCaptureLib.csproj" />
+    <ProjectReference Include="..\SonaShare.ScreenRecordingLib\SonaShare.ScreenRecordingLib.csproj" />
+    <ProjectReference Include="..\SonaShare.HelpersLib\SonaShare.HelpersLib.csproj" />
+    <ProjectReference Include="..\SonaShare.UploadersLib\SonaShare.UploadersLib.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="host-manifest-chrome.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="host-manifest-firefox.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <None Update="SonaShare_File_Icon.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <RuntimeHostConfigurationOption Include="System.Globalization.UseNls" Value="true" />
+  </ItemGroup>
+</Project>

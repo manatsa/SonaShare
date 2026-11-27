@@ -2,12 +2,12 @@
 param()
 
 # Checks that the user's accent color is only used through the brushes meant for each use
-# (see ShareX.Avalonia/Theming/AccentPalette.cs):
-#   ShareX.Brush.Accent / .Start      accent fills (backgrounds), never text, icons or borders
-#   ShareX.Brush.Accent.Foreground    text and icons drawn on an accent fill
-#   ShareX.Brush.Accent.Text          accent colored text drawn on a theme background (contrast enforced)
-#   ShareX.Brush.Accent.Icon          accent colored icons drawn on a theme background (the accent as picked)
-#   ShareX.Brush.Accent.Border        accent colored borders and indicators drawn on a theme background
+# (see SonaShare.Avalonia/Theming/AccentPalette.cs):
+#   SonaShare.Brush.Accent / .Start      accent fills (backgrounds), never text, icons or borders
+#   SonaShare.Brush.Accent.Foreground    text and icons drawn on an accent fill
+#   SonaShare.Brush.Accent.Text          accent colored text drawn on a theme background (contrast enforced)
+#   SonaShare.Brush.Accent.Icon          accent colored icons drawn on a theme background (the accent as picked)
+#   SonaShare.Brush.Accent.Border        accent colored borders and indicators drawn on a theme background
 # The accent can be any color, so the raw accent used as text disappears on some backgrounds, and a fixed color
 # (such as White) on an accent fill disappears on some accents.
 
@@ -18,13 +18,13 @@ $errors = [Collections.Generic.List[string]]::new()
 
 # The theme files define the accent resources and their fills.
 $excludedFiles = @(
-    'ShareX.Avalonia/Theming/ShareXTheme.axaml'
+    'SonaShare.Avalonia/Theming/SonaShareTheme.axaml'
 )
 
-$rawAccent = 'ShareX\.Brush\.Accent(\.Start|\.End)?|SystemAccentColor\w*|SystemControl\w*Accent\w*Brush'
+$rawAccent = 'SonaShare\.Brush\.Accent(\.Start|\.End)?|SystemAccentColor\w*|SystemControl\w*Accent\w*Brush'
 $rawAccentResource = "\{(DynamicResource|StaticResource) ($rawAccent)\}"
 $accentFill = "\{(DynamicResource|StaticResource) ($rawAccent)\}"
-$onFillResource = '{DynamicResource ShareX.Brush.Accent.Foreground}'
+$onFillResource = '{DynamicResource SonaShare.Brush.Accent.Foreground}'
 $textProperties = 'Foreground|BorderBrush|Stroke|CaretBrush|TextElement\.Foreground'
 # Style selectors whose target is an icon: an IconPresenter, or a TextBlock that draws a menu icon glyph.
 $iconSelector = '(IconPresenter|TextBlock\.accent-menu-icon)[\w.:-]*$'
@@ -57,11 +57,11 @@ foreach ($relativePath in $sourceFiles) {
     if ($relativePath.EndsWith('.axaml')) {
         # 1. The raw accent as a text, icon or border color, as an attribute or a style setter.
         foreach ($match in [regex]::Matches($text, "\b($textProperties)=""$rawAccentResource""")) {
-            Add-Error $relativePath (Get-LineNumber $text $match.Index) "$($match.Groups[1].Value) uses the raw accent; use ShareX.Brush.Accent.Text (text), ShareX.Brush.Accent.Icon (icons) or ShareX.Brush.Accent.Border (borders) on a background, or ShareX.Brush.Accent.Foreground on an accent fill."
+            Add-Error $relativePath (Get-LineNumber $text $match.Index) "$($match.Groups[1].Value) uses the raw accent; use SonaShare.Brush.Accent.Text (text), SonaShare.Brush.Accent.Icon (icons) or SonaShare.Brush.Accent.Border (borders) on a background, or SonaShare.Brush.Accent.Foreground on an accent fill."
         }
 
         foreach ($match in [regex]::Matches($text, "<Setter Property=""($textProperties)"" Value=""$rawAccentResource""")) {
-            Add-Error $relativePath (Get-LineNumber $text $match.Index) "$($match.Groups[1].Value) setter uses the raw accent; use ShareX.Brush.Accent.Text, ShareX.Brush.Accent.Icon, ShareX.Brush.Accent.Border or ShareX.Brush.Accent.Foreground."
+            Add-Error $relativePath (Get-LineNumber $text $match.Index) "$($match.Groups[1].Value) setter uses the raw accent; use SonaShare.Brush.Accent.Text, SonaShare.Brush.Accent.Icon, SonaShare.Brush.Accent.Border or SonaShare.Brush.Accent.Foreground."
         }
 
         # 2. A style that fills with the accent and sets a text color other than the on-fill brush.
@@ -80,7 +80,7 @@ foreach ($relativePath in $sourceFiles) {
         }
 
         # 3. Text and icons on a theme background: icons use the icon brush and text uses the contrast-enforced text brush.
-        foreach ($match in [regex]::Matches($text, '\{(DynamicResource|StaticResource) ShareX\.Brush\.Accent\.(?<kind>Text|Icon)\}')) {
+        foreach ($match in [regex]::Matches($text, '\{(DynamicResource|StaticResource) SonaShare\.Brush\.Accent\.(?<kind>Text|Icon)\}')) {
             $tagStart = $text.LastIndexOf('<', $match.Index)
             $tag = [regex]::Match($text.Substring($tagStart), '^<\s*(?<name>[\w:.|]+)').Groups['name'].Value
             if ($tag -eq 'Setter') {
@@ -94,10 +94,10 @@ foreach ($relativePath in $sourceFiles) {
             }
 
             if ($match.Groups['kind'].Value -eq 'Text' -and $isIcon) {
-                Add-Error $relativePath (Get-LineNumber $text $match.Index) "Icon '$target' uses ShareX.Brush.Accent.Text; use ShareX.Brush.Accent.Icon."
+                Add-Error $relativePath (Get-LineNumber $text $match.Index) "Icon '$target' uses SonaShare.Brush.Accent.Text; use SonaShare.Brush.Accent.Icon."
             }
             elseif ($match.Groups['kind'].Value -eq 'Icon' -and -not $isIcon) {
-                Add-Error $relativePath (Get-LineNumber $text $match.Index) "'$target' is not an icon but uses ShareX.Brush.Accent.Icon; use ShareX.Brush.Accent.Text so the text stays readable."
+                Add-Error $relativePath (Get-LineNumber $text $match.Index) "'$target' is not an icon but uses SonaShare.Brush.Accent.Icon; use SonaShare.Brush.Accent.Text so the text stays readable."
             }
         }
 
@@ -130,7 +130,7 @@ foreach ($relativePath in $sourceFiles) {
     else {
         # 5. Code that colors text or icons with the raw accent resource.
         foreach ($match in [regex]::Matches($text, "(Foreground|BorderBrush|CaretBrush)[^;\r\n]*""($rawAccent)""")) {
-            Add-Error $relativePath (Get-LineNumber $text $match.Index) "$($match.Groups[1].Value) uses the raw accent resource '$($match.Groups[2].Value)'; use ShareX.Brush.Accent.Text, ShareX.Brush.Accent.Icon, ShareX.Brush.Accent.Border or ShareX.Brush.Accent.Foreground."
+            Add-Error $relativePath (Get-LineNumber $text $match.Index) "$($match.Groups[1].Value) uses the raw accent resource '$($match.Groups[2].Value)'; use SonaShare.Brush.Accent.Text, SonaShare.Brush.Accent.Icon, SonaShare.Brush.Accent.Border or SonaShare.Brush.Accent.Foreground."
         }
     }
 }
