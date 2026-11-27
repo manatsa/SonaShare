@@ -1908,7 +1908,7 @@
   <data name="EditorCommands_SendToBack" xml:space="preserve">
     <value>맨 뒤로 보내기</value>
   </data>
-  <data name="EditorCommands_SendToShareX" xml:space="preserve">
+  <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
     <value>ShareX로 보내기(캡처 후 작업)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
@@ -1926,7 +1926,7 @@
   <data name="EditorCommands_ShapeNumber" xml:space="preserve">
     <value>모양 {0}</value>
   </data>
-  <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
+  <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
     <value>ShareX로 공유</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
@@ -2046,7 +2046,7 @@
   <data name="EditorCommands_UnlinkLayers" xml:space="preserve">
     <value>레이어 연결 해제</value>
   </data>
-  <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
+  <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
     <value>ShareX로 업로드</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">

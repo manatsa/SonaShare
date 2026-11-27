@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="780" d:DesignHeight="440"
         x:Class="SonaShare.Tools.HashCheckerWindow"
         x:DataType="vm:HashCheckerViewModel"
-        Title="{x:Static localization:Strings.HashCheckerWindow_ShareX_Hash_Checker}"
+        Title="{x:Static localization:Strings.HashCheckerWindow_SonaShare_Hash_Checker}"
         Width="700"
         MinWidth="700"
         SizeToContent="Height"

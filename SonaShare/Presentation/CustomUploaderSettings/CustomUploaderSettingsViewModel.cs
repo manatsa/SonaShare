@@ -432,7 +432,7 @@ public sealed class CustomUploaderSettingsViewModel : CustomUploaderNotifyObject
             switch (type)
             {
                 case CustomUploaderDestinationType.ImageUploader:
-                    using (Stream stream = ShareXResources.Logo.GetStream())
+                    using (Stream stream = SonaShareResources.Logo.GetStream())
                     {
                         CustomImageUploader uploader = new(item);
                         result = await uploader.UploadAsync(stream, "Test.png");
@@ -446,7 +446,7 @@ public sealed class CustomUploaderSettingsViewModel : CustomUploaderNotifyObject
                     result.Errors.Add(textUploader.Errors);
                     break;
                 case CustomUploaderDestinationType.FileUploader:
-                    using (Stream stream = ShareXResources.Logo.GetStream())
+                    using (Stream stream = SonaShareResources.Logo.GetStream())
                     {
                         CustomFileUploader uploader = new(item);
                         result = await uploader.UploadAsync(stream, "Test.png");
@@ -486,7 +486,7 @@ public sealed class CustomUploaderSettingsViewModel : CustomUploaderNotifyObject
         try
         {
             _syntaxTestResponseInfo.ResponseText = SyntaxTestResponseText;
-            ShareXCustomUploaderSyntaxParser parser = new()
+            SonaShareCustomUploaderSyntaxParser parser = new()
             {
                 FileName = "example.png",
                 ResponseInfo = _syntaxTestResponseInfo,

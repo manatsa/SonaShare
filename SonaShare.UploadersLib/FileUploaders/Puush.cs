@@ -73,7 +73,7 @@ namespace SonaShare.UploadersLib.FileUploaders
             Dictionary<string, string> arguments = new Dictionary<string, string>();
             arguments.Add("e", email);
             arguments.Add("p", password);
-            arguments.Add("z", ShareXResources.UserAgent);
+            arguments.Add("z", SonaShareResources.UserAgent);
 
             // Successful: status,apikey,expire,usage
             // Failed: status
@@ -98,7 +98,7 @@ namespace SonaShare.UploadersLib.FileUploaders
             Dictionary<string, string> arguments = new Dictionary<string, string>();
             arguments.Add("k", APIKey);
             arguments.Add("i", id);
-            arguments.Add("z", ShareXResources.UserAgent);
+            arguments.Add("z", SonaShareResources.UserAgent);
 
             // Successful: status\nlist of history items
             // Failed: status
@@ -122,7 +122,7 @@ namespace SonaShare.UploadersLib.FileUploaders
         {
             Dictionary<string, string> arguments = new Dictionary<string, string>();
             arguments.Add("k", APIKey);
-            arguments.Add("z", ShareXResources.UserAgent);
+            arguments.Add("z", SonaShareResources.UserAgent);
 
             // Successful: status,url,id,usage
             // Failed: status

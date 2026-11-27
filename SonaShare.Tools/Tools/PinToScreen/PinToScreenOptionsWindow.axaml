@@ -8,7 +8,7 @@
         mc:Ignorable="d" d:DesignWidth="760" d:DesignHeight="560"
         x:Class="SonaShare.Tools.PinToScreenOptionsWindow"
         x:DataType="vm:PinToScreenOptionsViewModel"
-        Title="{x:Static localization:Strings.PinToScreenOptionsWindow_ShareX_Pin_to_Screen_options}"
+        Title="{x:Static localization:Strings.PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options}"
         Width="760" Height="560" MinWidth="700" MinHeight="520"
         WindowStartupLocation="CenterOwner">
         <Grid Background="{DynamicResource SonaShare.Brush.Background.Main}">

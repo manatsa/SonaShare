@@ -108,7 +108,7 @@ internal static class Program
         ApplicationDiagnostics.InitializeAvalonia();
 
         SettingManager.LoadInitialSettings();
-        ApplicationState.UpdateManager = new ShareXUpdateManager();
+        ApplicationState.UpdateManager = new SonaShareUpdateManager();
         LanguageHelper.ChangeLanguage(ApplicationState.Settings.Language);
         CleanupManager.CleanupAsync();
 

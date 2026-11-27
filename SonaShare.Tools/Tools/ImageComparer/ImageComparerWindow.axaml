@@ -8,7 +8,7 @@
         mc:Ignorable="d" d:DesignWidth="1180" d:DesignHeight="760"
         x:Class="SonaShare.Tools.ImageComparerWindow"
         x:DataType="vm:ImageComparerViewModel"
-        Title="{x:Static localization:Strings.ImageComparerWindow_ShareX_Image_Comparer}"
+        Title="{x:Static localization:Strings.ImageComparerWindow_SonaShare_Image_Comparer}"
         Width="1180"
         Height="760"
         MinWidth="900"

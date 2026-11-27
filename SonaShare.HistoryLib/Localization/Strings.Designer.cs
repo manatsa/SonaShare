@@ -30,9 +30,9 @@ namespace SonaShare.HistoryLib.Localization {
             get { return resourceCulture; }
             set { resourceCulture = value; }
         }
-        public static string HistoryWindows_ShareX_History {
+        public static string HistoryWindows_SonaShare_History {
             get {
-                return ResourceManager.GetString("HistoryWindows_ShareX_History", resourceCulture);
+                return ResourceManager.GetString("HistoryWindows_SonaShare_History", resourceCulture);
             }
         }
         public static string HistoryWindows_Search_file_names_and_tags {
@@ -370,9 +370,9 @@ namespace SonaShare.HistoryLib.Localization {
                 return ResourceManager.GetString("HistoryWindows_OK", resourceCulture);
             }
         }
-        public static string HistoryWindows_ShareX_Image_History {
+        public static string HistoryWindows_SonaShare_Image_History {
             get {
-                return ResourceManager.GetString("HistoryWindows_ShareX_Image_History", resourceCulture);
+                return ResourceManager.GetString("HistoryWindows_SonaShare_Image_History", resourceCulture);
             }
         }
         public static string HistoryWindows_Loading {

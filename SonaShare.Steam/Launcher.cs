@@ -48,7 +48,7 @@ namespace SonaShare.Steam
         {
             if (Helpers.IsCommandExist(args, "-uninstall"))
             {
-                UninstallShareX();
+                UninstallSonaShare();
                 return;
             }
 
@@ -56,7 +56,7 @@ namespace SonaShare.Steam
 
             ShowInApp = File.Exists(ContentSteamFilePath);
 
-            if (!IsShareXRunning())
+            if (!IsSonaShareRunning())
             {
                 // If running on startup and need to show "In-app" then wait for Steam to run.
                 if (IsStartupRun && ShowInApp)
@@ -86,7 +86,7 @@ namespace SonaShare.Steam
 
                 if (IsUpdateRequired())
                 {
-                    UpdateShareX();
+                    UpdateSonaShare();
                 }
 
                 if (IsSteamInit)
@@ -105,7 +105,7 @@ namespace SonaShare.Steam
                     arguments = "-silent";
                 }
 
-                RunShareX(arguments);
+                RunSonaShare(arguments);
 
                 if (IsSteamInit)
                 {
@@ -126,7 +126,7 @@ namespace SonaShare.Steam
             }
         }
 
-        private static bool IsShareXRunning()
+        private static bool IsSonaShareRunning()
         {
             // Check ShareX mutex.
             return Helpers.IsRunning("82E6AC09-0FEF-4390-AD9F-0DD3F5561EFC");
@@ -169,7 +169,7 @@ namespace SonaShare.Steam
             return false;
         }
 
-        private static void UpdateShareX()
+        private static void UpdateSonaShare()
         {
             try
             {
@@ -194,7 +194,7 @@ namespace SonaShare.Steam
             }
         }
 
-        private static void RunShareX(string arguments = "")
+        private static void RunSonaShare(string arguments = "")
         {
             try
             {
@@ -294,11 +294,11 @@ namespace SonaShare.Steam
             }
         }
 
-        private static void UninstallShareX()
+        private static void UninstallSonaShare()
         {
             try
             {
-                while (IsShareXRunning())
+                while (IsSonaShareRunning())
                 {
                     if (!NativeMessageBox.Retry("ShareX is currently running.\r\n\r\nPlease close ShareX and press \"Retry\" button after it is closed.", "ShareX - Uninstaller"))
                     {

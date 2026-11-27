@@ -45,7 +45,7 @@ namespace SonaShare
             get
             {
 #if STEAM
-                return FileHelpers.GetAbsolutePath("../ShareX_Launcher.exe");
+                return FileHelpers.GetAbsolutePath("../SonaShare_Launcher.exe");
 #else
                 return Environment.ProcessPath;
 #endif

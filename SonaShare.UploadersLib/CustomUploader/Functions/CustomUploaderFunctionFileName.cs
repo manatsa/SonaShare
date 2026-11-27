@@ -32,7 +32,7 @@ namespace SonaShare.UploadersLib
     {
         public override string Name { get; } = "filename";
 
-        public override string Call(ShareXCustomUploaderSyntaxParser parser, string[] parameters)
+        public override string Call(SonaShareCustomUploaderSyntaxParser parser, string[] parameters)
         {
             if (parser.URLEncode)
             {

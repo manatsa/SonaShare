@@ -669,7 +669,7 @@
   <data name="HotkeyType_DragDropUpload" xml:space="preserve">
     <value>Загрузка перетаскиванием</value>
   </data>
-  <data name="HotkeyType_ExitShareX" xml:space="preserve">
+  <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
     <value>Выйти из ShareX</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">

@@ -34,7 +34,7 @@ namespace SonaShare.AvaloniaUI.Integration;
 
 using SonaShare.AvaloniaUI.Theming;
 
-public sealed class ShareXAvaloniaApplication : Application
+public sealed class SonaShareAvaloniaApplication : Application
 {
     public override void Initialize()
     {
@@ -180,7 +180,7 @@ public static class AvaloniaBootstrapper
 
     private static AppBuilder BuildAvaloniaApp()
     {
-        AppBuilder builder = AppBuilder.Configure<ShareXAvaloniaApplication>()
+        AppBuilder builder = AppBuilder.Configure<SonaShareAvaloniaApplication>()
             .UsePlatformDetect()
             .WithInterFont();
 

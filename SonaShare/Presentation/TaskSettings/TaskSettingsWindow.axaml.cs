@@ -72,8 +72,8 @@ public partial class TaskSettingsWindow : Window
     public TaskSettingsWindow(TaskSettings settings, bool isDefault) : this()
     {
         Title = isDefault
-            ? Strings.TaskSettingsWindow_ShareXTaskSettings
-            : string.Format(Strings.TaskSettingsWindow_ShareXTaskSettingsFor0, settings);
+            ? Strings.TaskSettingsWindow_SonaShareTaskSettings
+            : string.Format(Strings.TaskSettingsWindow_SonaShareTaskSettingsFor0, settings);
 
         _viewModel = new TaskSettingsViewModel(isDefault);
         DataContext = _viewModel;

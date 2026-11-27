@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="980" d:DesignHeight="650"
         x:Class="SonaShare.Tools.ImageCombinerWindow"
         x:DataType="vm:ImageCombinerViewModel"
-        Title="{x:Static localization:Strings.ImageCombinerWindow_ShareX_Image_Combiner}"
+        Title="{x:Static localization:Strings.ImageCombinerWindow_SonaShare_Image_Combiner}"
         Width="980"
         Height="650"
         MinWidth="820"

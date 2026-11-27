@@ -977,7 +977,7 @@ namespace SonaShare.UploadersLib.FileUploaders
 
             if (Settings.UseCustomCNAME && !string.IsNullOrEmpty(Settings.CustomDomain))
             {
-                ShareXCustomUploaderSyntaxParser parser = new ShareXCustomUploaderSyntaxParser();
+                SonaShareCustomUploaderSyntaxParser parser = new SonaShareCustomUploaderSyntaxParser();
                 url = parser.Parse(Settings.CustomDomain);
             }
             else

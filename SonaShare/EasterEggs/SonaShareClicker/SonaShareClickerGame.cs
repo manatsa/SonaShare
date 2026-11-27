@@ -32,13 +32,13 @@ using System.Linq;
 
 namespace SonaShare;
 
-public sealed class ShareXClickerGame
+public sealed class SonaShareClickerGame
 {
     public const double StoreUnlockAt = 10;
     public const double EmpireGoalAt = 10_000_000;
     public static readonly IReadOnlyList<int> BuildingMilestones = [10, 25, 50, 100];
 
-    public static readonly IReadOnlyList<ShareXClickerBuilding> Buildings =
+    public static readonly IReadOnlyList<SonaShareClickerBuilding> Buildings =
     [
         new("auto-clicker", "Auto Clicker", AppIcons.PointerClick, 15, 1, 10),
         new("sharex-bot", "ShareX Bot", AppIcons.Robot, 100, 6, 100),
@@ -50,7 +50,7 @@ public sealed class ShareXClickerGame
         new("sharex-satellite", "ShareX Satellite", AppIcons.Satellite, 4000000, 100000, 1000000)
     ];
 
-    public static readonly IReadOnlyList<ShareXClickerUpgrade> Upgrades =
+    public static readonly IReadOnlyList<SonaShareClickerUpgrade> Upgrades =
     [
         new("better-click", "Better Click", AppIcons.PointerClick, 50, 25, "+1 base logo per click", 1, 1, 1),
         new("double-click", "Double Click", AppIcons.Mouse, 500, 250, "2x manual click value", 0, 2, 1),
@@ -60,20 +60,20 @@ public sealed class ShareXClickerGame
         new("quantum-compression", "Quantum Compression", AppIcons.Sparkles, 1000000, 500000, "2x all logo production", 0, 2, 2)
     ];
 
-    private readonly ShareXClickerState _state;
-    public ShareXClickerGame(ShareXClickerState state)
+    private readonly SonaShareClickerState _state;
+    public SonaShareClickerGame(SonaShareClickerState state)
     {
         _state = state ?? throw new ArgumentNullException(nameof(state));
         NormalizeState();
     }
 
-    public ShareXClickerState State => _state;
+    public SonaShareClickerState State => _state;
     public double LogosPerSecond => CalculateLogosPerSecond();
     public double ClickValue => (1 + PurchasedUpgrades.Sum(x => x.ClickBonus)) * PurchasedUpgrades.Aggregate(1d, (value, upgrade) => value * upgrade.ClickMultiplier);
     public double ProductionMultiplier => PurchasedUpgrades.Aggregate(1d, (value, upgrade) => value * upgrade.ProductionMultiplier);
     public long TotalBuildings => Buildings.Sum(x => (long)GetOwned(x));
 
-    private IEnumerable<ShareXClickerUpgrade> PurchasedUpgrades => Upgrades.Where(IsPurchased);
+    private IEnumerable<SonaShareClickerUpgrade> PurchasedUpgrades => Upgrades.Where(IsPurchased);
 
     public double Click()
     {
@@ -100,13 +100,13 @@ public sealed class ShareXClickerGame
         return earned;
     }
 
-    public bool CanBuy(ShareXClickerBuilding building, int quantity = 1)
+    public bool CanBuy(SonaShareClickerBuilding building, int quantity = 1)
     {
         int owned = GetOwned(building);
         return Buildings.Contains(building) && quantity > 0 && quantity <= int.MaxValue - owned && IsUnlocked(building) && _state.Logos >= GetBuildingCost(building, quantity);
     }
 
-    public bool BuyBuilding(ShareXClickerBuilding building, int quantity = 1)
+    public bool BuyBuilding(SonaShareClickerBuilding building, int quantity = 1)
     {
         if (!CanBuy(building, quantity))
         {
@@ -119,11 +119,11 @@ public sealed class ShareXClickerGame
         return true;
     }
 
-    public bool IsUnlocked(ShareXClickerBuilding building) => _state.LifetimeLogos >= building.UnlockAt;
+    public bool IsUnlocked(SonaShareClickerBuilding building) => _state.LifetimeLogos >= building.UnlockAt;
 
-    public int GetOwned(ShareXClickerBuilding building) => _state.Buildings.TryGetValue(building.Id, out int owned) ? Math.Max(owned, 0) : 0;
+    public int GetOwned(SonaShareClickerBuilding building) => _state.Buildings.TryGetValue(building.Id, out int owned) ? Math.Max(owned, 0) : 0;
 
-    public double GetBuildingCost(ShareXClickerBuilding building, int quantity = 1)
+    public double GetBuildingCost(SonaShareClickerBuilding building, int quantity = 1)
     {
         if (quantity <= 0)
         {
@@ -151,7 +151,7 @@ public sealed class ShareXClickerGame
         return total;
     }
 
-    public int GetMaxAffordableQuantity(ShareXClickerBuilding building)
+    public int GetMaxAffordableQuantity(SonaShareClickerBuilding building)
     {
         if (!IsUnlocked(building))
         {
@@ -176,21 +176,21 @@ public sealed class ShareXClickerGame
         return quantity;
     }
 
-    public double GetBuildingProductionPerSecond(ShareXClickerBuilding building)
+    public double GetBuildingProductionPerSecond(SonaShareClickerBuilding building)
     {
         return building.ProductionPerSecond * GetBuildingMilestoneMultiplier(building) * ProductionMultiplier;
     }
 
-    public double GetBuildingTotalProductionPerSecond(ShareXClickerBuilding building) => GetOwned(building) * GetBuildingProductionPerSecond(building);
+    public double GetBuildingTotalProductionPerSecond(SonaShareClickerBuilding building) => GetOwned(building) * GetBuildingProductionPerSecond(building);
 
-    public int GetBuildingMilestoneMultiplier(ShareXClickerBuilding building)
+    public int GetBuildingMilestoneMultiplier(SonaShareClickerBuilding building)
     {
         int owned = GetOwned(building);
         int completedMilestones = BuildingMilestones.Count(x => owned >= x);
         return 1 << completedMilestones;
     }
 
-    public int? GetNextBuildingMilestone(ShareXClickerBuilding building)
+    public int? GetNextBuildingMilestone(SonaShareClickerBuilding building)
     {
         int owned = GetOwned(building);
         foreach (int milestone in BuildingMilestones)
@@ -204,13 +204,13 @@ public sealed class ShareXClickerGame
         return null;
     }
 
-    public bool IsUnlocked(ShareXClickerUpgrade upgrade) => _state.LifetimeLogos >= upgrade.UnlockAt;
+    public bool IsUnlocked(SonaShareClickerUpgrade upgrade) => _state.LifetimeLogos >= upgrade.UnlockAt;
 
-    public bool IsPurchased(ShareXClickerUpgrade upgrade) => _state.PurchasedUpgrades.Contains(upgrade.Id);
+    public bool IsPurchased(SonaShareClickerUpgrade upgrade) => _state.PurchasedUpgrades.Contains(upgrade.Id);
 
-    public bool CanBuy(ShareXClickerUpgrade upgrade) => Upgrades.Contains(upgrade) && IsUnlocked(upgrade) && !IsPurchased(upgrade) && _state.Logos >= upgrade.Cost;
+    public bool CanBuy(SonaShareClickerUpgrade upgrade) => Upgrades.Contains(upgrade) && IsUnlocked(upgrade) && !IsPurchased(upgrade) && _state.Logos >= upgrade.Cost;
 
-    public bool BuyUpgrade(ShareXClickerUpgrade upgrade)
+    public bool BuyUpgrade(SonaShareClickerUpgrade upgrade)
     {
         if (!CanBuy(upgrade))
         {
@@ -236,7 +236,7 @@ public sealed class ShareXClickerGame
     private double CalculateLogosPerSecond()
     {
         double total = 0;
-        foreach (ShareXClickerBuilding building in Buildings)
+        foreach (SonaShareClickerBuilding building in Buildings)
         {
             total += GetBuildingTotalProductionPerSecond(building);
         }
@@ -258,11 +258,11 @@ public sealed class ShareXClickerGame
     private static bool IsValidAmount(double value) => !double.IsNaN(value) && !double.IsInfinity(value);
 }
 
-public sealed record ShareXClickerBuilding(string Id, string Name, string Icon, double BaseCost, double ProductionPerSecond, double UnlockAt);
-public sealed record ShareXClickerUpgrade(string Id, string Name, string Icon, double Cost, double UnlockAt, string Effect,
+public sealed record SonaShareClickerBuilding(string Id, string Name, string Icon, double BaseCost, double ProductionPerSecond, double UnlockAt);
+public sealed record SonaShareClickerUpgrade(string Id, string Name, string Icon, double Cost, double UnlockAt, string Effect,
     double ClickBonus, double ClickMultiplier, double ProductionMultiplier);
 
-public static class ShareXClickerNumberFormatter
+public static class SonaShareClickerNumberFormatter
 {
     private static readonly string[] Suffixes = ["", "K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No", "Dc"];
 

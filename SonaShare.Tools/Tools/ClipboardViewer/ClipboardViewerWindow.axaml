@@ -10,7 +10,7 @@
         mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="580"
         x:Class="SonaShare.Tools.ClipboardViewerWindow"
         x:DataType="vm:ClipboardViewerViewModel"
-        Title="{x:Static localization:Strings.ClipboardViewerWindow_ShareX_Clipboard_Viewer}"
+        Title="{x:Static localization:Strings.ClipboardViewerWindow_SonaShare_Clipboard_Viewer}"
         Width="900"
         Height="580"
         MinWidth="720"

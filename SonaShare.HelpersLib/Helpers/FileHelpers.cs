@@ -401,7 +401,7 @@ namespace SonaShare.HelpersLib
                 {
                     if (supportCustomSpecialFolders)
                     {
-                        foreach (KeyValuePair<string, string> specialFolder in HelpersOptions.ShareXSpecialFolders)
+                        foreach (KeyValuePair<string, string> specialFolder in HelpersOptions.SonaShareSpecialFolders)
                         {
                             path = path.Replace(specialFolder.Value, $"%{specialFolder.Key}%", StringComparison.OrdinalIgnoreCase);
                         }
@@ -429,7 +429,7 @@ namespace SonaShare.HelpersLib
                 {
                     if (supportCustomSpecialFolders)
                     {
-                        foreach (KeyValuePair<string, string> specialFolder in HelpersOptions.ShareXSpecialFolders)
+                        foreach (KeyValuePair<string, string> specialFolder in HelpersOptions.SonaShareSpecialFolders)
                         {
                             path = path.Replace($"%{specialFolder.Key}%", specialFolder.Value, StringComparison.OrdinalIgnoreCase);
                         }

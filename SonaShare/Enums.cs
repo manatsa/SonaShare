@@ -33,7 +33,7 @@ using Windows.ApplicationModel;
 
 namespace SonaShare
 {
-    public enum ShareXBuild
+    public enum SonaShareBuild
     {
         Debug,
         Release,
@@ -371,7 +371,7 @@ namespace SonaShare
         [Category(EnumExtensions.HotkeyType_Category_Other)]
         ToggleTrayMenu,
         [Category(EnumExtensions.HotkeyType_Category_Other)]
-        ExitShareX,
+        ExitSonaShare,
         [Category(EnumExtensions.HotkeyType_Category_Tools)]
         AnimatedGifTrimmer
     }

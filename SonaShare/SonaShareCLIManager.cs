@@ -32,9 +32,9 @@ using System.Threading.Tasks;
 
 namespace SonaShare
 {
-    public class ShareXCLIManager : CLIManager
+    public class SonaShareCLIManager : CLIManager
     {
-        public ShareXCLIManager(string[] arguments) : base(arguments)
+        public SonaShareCLIManager(string[] arguments) : base(arguments)
         {
         }
 

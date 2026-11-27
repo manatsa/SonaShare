@@ -669,7 +669,7 @@
   <data name="HotkeyType_DragDropUpload" xml:space="preserve">
     <value>الرفع بالسحب والإفلات</value>
   </data>
-  <data name="HotkeyType_ExitShareX" xml:space="preserve">
+  <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
     <value>خروج من التطبيق</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">

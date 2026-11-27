@@ -553,7 +553,7 @@ namespace SonaShare.UploadersLib.Localization
 
         public static string DestinationSettings_Verification_code => ResourceManager.GetString("DestinationSettings_Verification_code", resourceCulture) ?? string.Empty;
 
-        public static string DestinationSettingsWindow_ShareX_Destination_settings => ResourceManager.GetString("DestinationSettingsWindow_ShareX_Destination_settings", resourceCulture) ?? string.Empty;
+        public static string DestinationSettingsWindow_SonaShare_Destination_settings => ResourceManager.GetString("DestinationSettingsWindow_SonaShare_Destination_settings", resourceCulture) ?? string.Empty;
 
         public static string Dropbox_API_upload_limit => ResourceManager.GetString("Dropbox_API_upload_limit", resourceCulture) ?? string.Empty;
 
@@ -567,7 +567,7 @@ namespace SonaShare.UploadersLib.Localization
 
         public static string EmailWindow_Send => ResourceManager.GetString("EmailWindow_Send", resourceCulture) ?? string.Empty;
 
-        public static string EmailWindow_ShareX_Send_email => ResourceManager.GetString("EmailWindow_ShareX_Send_email", resourceCulture) ?? string.Empty;
+        public static string EmailWindow_SonaShare_Send_email => ResourceManager.GetString("EmailWindow_SonaShare_Send_email", resourceCulture) ?? string.Empty;
 
         public static string EmailWindow_Subject => ResourceManager.GetString("EmailWindow_Subject", resourceCulture) ?? string.Empty;
 
@@ -715,7 +715,7 @@ namespace SonaShare.UploadersLib.Localization
 
         public static string OAuthListenerWindow_Cancel => ResourceManager.GetString("OAuthListenerWindow_Cancel", resourceCulture) ?? string.Empty;
 
-        public static string OAuthListenerWindow_ShareX_Authorization => ResourceManager.GetString("OAuthListenerWindow_ShareX_Authorization", resourceCulture) ?? string.Empty;
+        public static string OAuthListenerWindow_SonaShare_Authorization => ResourceManager.GetString("OAuthListenerWindow_SonaShare_Authorization", resourceCulture) ?? string.Empty;
 
         public static string OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete => ResourceManager.GetString("OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete", resourceCulture) ?? string.Empty;
 
@@ -733,7 +733,7 @@ namespace SonaShare.UploadersLib.Localization
 
         public static string OwnCloud_Host_is_empty => ResourceManager.GetString("OwnCloud_Host_is_empty", resourceCulture) ?? string.Empty;
 
-        public static string ParserSelectWindow_ShareX_Select => ResourceManager.GetString("ParserSelectWindow_ShareX_Select", resourceCulture) ?? string.Empty;
+        public static string ParserSelectWindow_SonaShare_Select => ResourceManager.GetString("ParserSelectWindow_SonaShare_Select", resourceCulture) ?? string.Empty;
 
         public static string Pastebin_Login_failed => ResourceManager.GetString("Pastebin_Login_failed", resourceCulture) ?? string.Empty;
 
@@ -833,7 +833,7 @@ namespace SonaShare.UploadersLib.Localization
 
         public static string ResponseWindow_Result => ResourceManager.GetString("ResponseWindow_Result", resourceCulture) ?? string.Empty;
 
-        public static string ResponseWindow_ShareX_Response => ResourceManager.GetString("ResponseWindow_ShareX_Response", resourceCulture) ?? string.Empty;
+        public static string ResponseWindow_SonaShare_Response => ResourceManager.GetString("ResponseWindow_SonaShare_Response", resourceCulture) ?? string.Empty;
 
         public static string ResponseWindow_Shortened_URL => ResourceManager.GetString("ResponseWindow_Shortened_URL", resourceCulture) ?? string.Empty;
 
@@ -901,7 +901,7 @@ namespace SonaShare.UploadersLib.Localization
 
         public static string TextUploadWindow_Enter_or_paste_the_text_you_want_to_upload => ResourceManager.GetString("TextUploadWindow_Enter_or_paste_the_text_you_want_to_upload", resourceCulture) ?? string.Empty;
 
-        public static string TextUploadWindow_ShareX_Text_upload => ResourceManager.GetString("TextUploadWindow_ShareX_Text_upload", resourceCulture) ?? string.Empty;
+        public static string TextUploadWindow_SonaShare_Text_upload => ResourceManager.GetString("TextUploadWindow_SonaShare_Text_upload", resourceCulture) ?? string.Empty;
 
         public static string TextUploadWindow_Text_upload => ResourceManager.GetString("TextUploadWindow_Text_upload", resourceCulture) ?? string.Empty;
 
@@ -989,7 +989,7 @@ namespace SonaShare.UploadersLib.Localization
 
         public static string YouTubeVideoOptionsWindow_OK => ResourceManager.GetString("YouTubeVideoOptionsWindow_OK", resourceCulture) ?? string.Empty;
 
-        public static string YouTubeVideoOptionsWindow_ShareX_YouTube_video_options => ResourceManager.GetString("YouTubeVideoOptionsWindow_ShareX_YouTube_video_options", resourceCulture) ?? string.Empty;
+        public static string YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options => ResourceManager.GetString("YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options", resourceCulture) ?? string.Empty;
 
         public static string YouTubeVideoOptionsWindow_Title => ResourceManager.GetString("YouTubeVideoOptionsWindow_Title", resourceCulture) ?? string.Empty;
 

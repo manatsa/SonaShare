@@ -11,7 +11,7 @@
         mc:Ignorable="d" d:DesignWidth="1100" d:DesignHeight="680"
         x:Class="SonaShare.Tools.OCRWindow"
         x:DataType="vm:OCRViewModel"
-        Title="{x:Static localization:Strings.OCRWindow_ShareX_Optical_character_recognition}"
+        Title="{x:Static localization:Strings.OCRWindow_SonaShare_Optical_character_recognition}"
         Width="1100"
         Height="680"
         MinWidth="820"
@@ -21,10 +21,10 @@
     <Window.Resources>
         <ResourceDictionary>
             <ResourceDictionary.ThemeDictionaries>
-                <ResourceDictionary x:Key="{x:Static theming:ThemeManager.ShareXDark}">
+                <ResourceDictionary x:Key="{x:Static theming:ThemeManager.SonaShareDark}">
                     <SolidColorBrush x:Key="OCR.Brush.Canvas" Color="#1C1C1C"/>
                 </ResourceDictionary>
-                <ResourceDictionary x:Key="{x:Static theming:ThemeManager.ShareXLight}">
+                <ResourceDictionary x:Key="{x:Static theming:ThemeManager.SonaShareLight}">
                     <SolidColorBrush x:Key="OCR.Brush.Canvas" Color="#E9E9EC"/>
                 </ResourceDictionary>
             </ResourceDictionary.ThemeDictionaries>

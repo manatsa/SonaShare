@@ -179,13 +179,13 @@ public static class MainWindowIntegration
                 DisplayDiagnosticsWindowIntegration.Show();
                 break;
             case MainFormCommand.TestImageUpload:
-                UploadManager.UploadImage(ShareXResources.Logo);
+                UploadManager.UploadImage(SonaShareResources.Logo);
                 break;
             case MainFormCommand.TestTextUpload:
                 UploadManager.UploadText(Strings.MainForm_tsmiTestTextUpload_Click_Text_upload_test);
                 break;
             case MainFormCommand.TestFileUpload:
-                UploadManager.UploadImage(ShareXResources.Logo, ImageDestination.FileUploader, ApplicationState.DefaultTaskSettings.FileDestination);
+                UploadManager.UploadImage(SonaShareResources.Logo, ImageDestination.FileUploader, ApplicationState.DefaultTaskSettings.FileDestination);
                 break;
             case MainFormCommand.TestUrlShortener:
                 UploadManager.ShortenURL(Links.Website);

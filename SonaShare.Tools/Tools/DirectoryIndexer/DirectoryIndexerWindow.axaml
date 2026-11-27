@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="980" d:DesignHeight="680"
         x:Class="SonaShare.Tools.DirectoryIndexerWindow"
         x:DataType="vm:DirectoryIndexerViewModel"
-        Title="{x:Static localization:Strings.DirectoryIndexerWindow_ShareX_Directory_Indexer}"
+        Title="{x:Static localization:Strings.DirectoryIndexerWindow_SonaShare_Directory_Indexer}"
         Width="980"
         Height="680"
         MinWidth="820"

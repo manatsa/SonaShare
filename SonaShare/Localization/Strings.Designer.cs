@@ -327,9 +327,9 @@ namespace SonaShare.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Follow ShareX....
         /// </summary>
-        public static string MainMenuBuilder_FollowShareX {
+        public static string MainMenuBuilder_FollowSonaShare {
             get {
-                return ResourceManager.GetString("MainMenuBuilder_FollowShareX", resourceCulture);
+                return ResourceManager.GetString("MainMenuBuilder_FollowSonaShare", resourceCulture);
             }
         }
         
@@ -740,9 +740,9 @@ namespace SonaShare.Localization {
         /// <summary>
         ///   Looks up a localized string similar to Show ShareX.
         /// </summary>
-        public static string MainMenuBuilder_ShowShareX {
+        public static string MainMenuBuilder_ShowSonaShare {
             get {
-                return ResourceManager.GetString("MainMenuBuilder_ShowShareX", resourceCulture);
+                return ResourceManager.GetString("MainMenuBuilder_ShowSonaShare", resourceCulture);
             }
         }
         
@@ -1388,9 +1388,9 @@ namespace SonaShare.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX hotkeys.
         /// </summary>
-        public static string MainWindow_ShareXHotkeys {
+        public static string MainWindow_SonaShareHotkeys {
             get {
-                return ResourceManager.GetString("MainWindow_ShareXHotkeys", resourceCulture);
+                return ResourceManager.GetString("MainWindow_SonaShareHotkeys", resourceCulture);
             }
         }
         
@@ -1542,9 +1542,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_WindowTitle", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_RestartShareXToApplyThisChange {
+        public static string ApplicationSettingsWindow_RestartSonaShareToApplyThisChange {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_RestartShareXToApplyThisChange", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_RestartSonaShareToApplyThisChange", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_RestartNow {
@@ -1587,9 +1587,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_ShowProgressInTaskbarButton", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_UseWhiteShareXIcon {
+        public static string ApplicationSettingsWindow_UseWhiteSonaShareIcon {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_UseWhiteShareXIcon", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_UseWhiteSonaShareIcon", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_RememberMainWindowPosition {
@@ -1692,24 +1692,24 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_Windows", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu {
+        public static string ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ShowEditWithShareXButtonInWindowsExplorerContextMenu {
+        public static string ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ShowEditWithShareXButtonInWindowsExplorerContextMenu", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ShowEditWithShareXPhotoEditorButtonInWindowsExplorerContextMenu {
+        public static string ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ShowEditWithShareXPhotoEditorButtonInWindowsExplorerContextMenu", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ShowShareXInSendToMenu {
+        public static string ApplicationSettingsWindow_ShowSonaShareInSendToMenu {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ShowShareXInSendToMenu", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_ShowSonaShareInSendToMenu", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_ChromeExtension {
@@ -1722,9 +1722,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_EnableChromeExtensionSupport", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_InstallShareXChromeExtension {
+        public static string ApplicationSettingsWindow_InstallSonaShareChromeExtension {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_InstallShareXChromeExtension", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_InstallSonaShareChromeExtension", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_FirefoxAddon {
@@ -1737,9 +1737,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_EnableFirefoxAddonSupport", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_InstallShareXFirefoxAddon {
+        public static string ApplicationSettingsWindow_InstallSonaShareFirefoxAddon {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_InstallShareXFirefoxAddon", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_InstallSonaShareFirefoxAddon", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_Steam {
@@ -1747,9 +1747,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_Steam", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_WhileShareXIsOpenShowInAppInSteam {
+        public static string ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_WhileShareXIsOpenShowInAppInSteam", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_Paths {
@@ -1757,9 +1757,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_Paths", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ShareXPersonalFolder {
+        public static string ApplicationSettingsWindow_SonaSharePersonalFolder {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ShareXPersonalFolder", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_SonaSharePersonalFolder", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_Browse {
@@ -2072,9 +2072,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_Cancel", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ChooseShareXPersonalFolderPath {
+        public static string ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ChooseShareXPersonalFolderPath", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_ChooseScreenshotsFolderPath {
@@ -2082,19 +2082,19 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("ApplicationSettingsWindow_ChooseScreenshotsFolderPath", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ExportShareXBackup {
+        public static string ApplicationSettingsWindow_ExportSonaShareBackup {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ExportShareXBackup", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_ExportSonaShareBackup", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ShareXBackup {
+        public static string ApplicationSettingsWindow_SonaShareBackup {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ShareXBackup", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_SonaShareBackup", resourceCulture);
             }
         }
-        public static string ApplicationSettingsWindow_ImportShareXBackup {
+        public static string ApplicationSettingsWindow_ImportSonaShareBackup {
             get {
-                return ResourceManager.GetString("ApplicationSettingsWindow_ImportShareXBackup", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsWindow_ImportSonaShareBackup", resourceCulture);
             }
         }
         public static string ApplicationSettingsWindow_EditClipboardFormat {
@@ -2637,14 +2637,14 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("TaskSettingsWindow_NoButtonsConfiguredTheNotificationToolbarWillBeHidden", resourceCulture);
             }
         }
-        public static string TaskSettingsWindow_ShareXTaskSettings {
+        public static string TaskSettingsWindow_SonaShareTaskSettings {
             get {
-                return ResourceManager.GetString("TaskSettingsWindow_ShareXTaskSettings", resourceCulture);
+                return ResourceManager.GetString("TaskSettingsWindow_SonaShareTaskSettings", resourceCulture);
             }
         }
-        public static string TaskSettingsWindow_ShareXTaskSettingsFor0 {
+        public static string TaskSettingsWindow_SonaShareTaskSettingsFor0 {
             get {
-                return ResourceManager.GetString("TaskSettingsWindow_ShareXTaskSettingsFor0", resourceCulture);
+                return ResourceManager.GetString("TaskSettingsWindow_SonaShareTaskSettingsFor0", resourceCulture);
             }
         }
         public static string TaskSettingsWindow_EditAction {
@@ -5240,9 +5240,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("TaskSettingsWindow_ImageNameSample", resourceCulture);
             }
         }
-        public static string ShareXIsMinimizedToTheSystemTray {
+        public static string SonaShareIsMinimizedToTheSystemTray {
             get {
-                return ResourceManager.GetString("ShareXIsMinimizedToTheSystemTray", resourceCulture);
+                return ResourceManager.GetString("SonaShareIsMinimizedToTheSystemTray", resourceCulture);
             }
         }
         public static string ClipboardFormatForm_ClipboardFormatForm_Supported_variables___0__and_other_variables_such_as__1__etc_ {
@@ -5275,9 +5275,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("QuickTaskMenu_ShowMenu_Edit_this_menu___", resourceCulture);
             }
         }
-        public static string ShareXIsUpToDate {
+        public static string SonaShareIsUpToDate {
             get {
-                return ResourceManager.GetString("ShareXIsUpToDate", resourceCulture);
+                return ResourceManager.GetString("SonaShareIsUpToDate", resourceCulture);
             }
         }
         public static string MainForm_UploadDebugLogWarning {
@@ -5325,9 +5325,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("UploadTask_CreateShareURLTask_Share_URL___0__", resourceCulture);
             }
         }
-        public static string ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_ {
+        public static string ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_ {
             get {
-                return ResourceManager.GetString("ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_", resourceCulture);
             }
         }
         public static string ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text {
@@ -5385,14 +5385,14 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("WouldYouLikeToEnableImageEffects", resourceCulture);
             }
         }
-        public static string IntegrationHelpers_EditWithShareX {
+        public static string IntegrationHelpers_EditWithSonaShare {
             get {
-                return ResourceManager.GetString("IntegrationHelpers_EditWithShareX", resourceCulture);
+                return ResourceManager.GetString("IntegrationHelpers_EditWithSonaShare", resourceCulture);
             }
         }
-        public static string IntegrationHelpers_EditWithShareXPhotoEditor {
+        public static string IntegrationHelpers_EditWithSonaSharePhotoEditor {
             get {
-                return ResourceManager.GetString("IntegrationHelpers_EditWithShareXPhotoEditor", resourceCulture);
+                return ResourceManager.GetString("IntegrationHelpers_EditWithSonaSharePhotoEditor", resourceCulture);
             }
         }
         public static string ClipboardDoesNotContainAnImage {
@@ -5405,14 +5405,14 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("TaskManager_task_UploadCompleted_Error", resourceCulture);
             }
         }
-        public static string YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX {
+        public static string YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare {
             get {
-                return ResourceManager.GetString("YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX", resourceCulture);
+                return ResourceManager.GetString("YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare", resourceCulture);
             }
         }
-        public static string TaskManager_task_UploadCompleted_ShareX___Task_completed {
+        public static string TaskManager_task_UploadCompleted_SonaShare___Task_completed {
             get {
-                return ResourceManager.GetString("TaskManager_task_UploadCompleted_ShareX___Task_completed", resourceCulture);
+                return ResourceManager.GetString("TaskManager_task_UploadCompleted_SonaShare___Task_completed", resourceCulture);
             }
         }
         public static string HotkeyManager_ShowFailedHotkeys_hotkeys {
@@ -5485,14 +5485,14 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("FFmpeg_FFmpeg_video_and_audio_source_both_can_t_be__None__", resourceCulture);
             }
         }
-        public static string ShareXCannotBeClosedWhileScreenRecordingIsActive {
+        public static string SonaShareCannotBeClosedWhileScreenRecordingIsActive {
             get {
-                return ResourceManager.GetString("ShareXCannotBeClosedWhileScreenRecordingIsActive", resourceCulture);
+                return ResourceManager.GetString("SonaShareCannotBeClosedWhileScreenRecordingIsActive", resourceCulture);
             }
         }
-        public static string IntegrationHelpers_UploadWithShareX {
+        public static string IntegrationHelpers_UploadWithSonaShare {
             get {
-                return ResourceManager.GetString("IntegrationHelpers_UploadWithShareX", resourceCulture);
+                return ResourceManager.GetString("IntegrationHelpers_UploadWithSonaShare", resourceCulture);
             }
         }
         public static string TaskHelpers_ToggleHotkeys_Hotkeys_disabled_ {
@@ -5520,9 +5520,9 @@ namespace SonaShare.Localization {
                 return ResourceManager.GetString("UnableToFindAWindowWithSpecifiedWindowTitle", resourceCulture);
             }
         }
-        public static string ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings {
+        public static string ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings {
             get {
-                return ResourceManager.GetString("ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings", resourceCulture);
+                return ResourceManager.GetString("ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings", resourceCulture);
             }
         }
         public static string FailedToSaveSettings {

@@ -669,7 +669,7 @@ Möchten Sie es dennoch ausführen?</value>
   <data name="HotkeyType_DragDropUpload" xml:space="preserve">
     <value>Drag-and-drop hochladen</value>
   </data>
-  <data name="HotkeyType_ExitShareX" xml:space="preserve">
+  <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
     <value>ShareX beenden</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">

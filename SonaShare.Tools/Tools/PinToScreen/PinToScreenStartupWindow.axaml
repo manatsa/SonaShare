@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="560" d:DesignHeight="300"
         x:Class="SonaShare.Tools.PinToScreenStartupWindow"
         x:DataType="vm:PinToScreenStartupViewModel"
-        Title="{x:Static localization:Strings.PinToScreenStartupWindow_ShareX_Pin_to_Screen}"
+        Title="{x:Static localization:Strings.PinToScreenStartupWindow_SonaShare_Pin_to_Screen}"
         Width="560"
         SizeToContent="Height"
         CanResize="False"

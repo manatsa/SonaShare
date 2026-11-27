@@ -669,7 +669,7 @@
   <data name="HotkeyType_DragDropUpload" xml:space="preserve">
     <value>拖放上传</value>
   </data>
-  <data name="HotkeyType_ExitShareX" xml:space="preserve">
+  <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
     <value>退出 ShareX</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">

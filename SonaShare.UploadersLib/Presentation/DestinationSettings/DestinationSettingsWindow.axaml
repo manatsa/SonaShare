@@ -10,7 +10,7 @@
         d:DesignHeight="760"
         x:Class="SonaShare.UploadersLib.DestinationSettingsWindow"
         x:DataType="local:DestinationSettingsViewModel"
-        Title="{x:Static localization:Strings.DestinationSettingsWindow_ShareX_Destination_settings}"
+        Title="{x:Static localization:Strings.DestinationSettingsWindow_SonaShare_Destination_settings}"
         Width="1100"
         Height="760"
         MinWidth="880"

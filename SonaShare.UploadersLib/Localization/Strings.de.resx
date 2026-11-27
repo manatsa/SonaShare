@@ -205,7 +205,7 @@
   <data name="CustomUploader_Unsupported_request_format" xml:space="preserve">
     <value>Nicht unterstütztes Anfrageformat: {0}</value>
   </data>
-  <data name="DestinationSettingsWindow_ShareX_Destination_settings" xml:space="preserve">
+  <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
     <value>ShareX – Zieleinstellungen</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
@@ -862,7 +862,7 @@
   <data name="EmailWindow_Send" xml:space="preserve">
     <value>Senden</value>
   </data>
-  <data name="EmailWindow_ShareX_Send_email" xml:space="preserve">
+  <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
     <value>ShareX – E-Mail senden</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
@@ -1078,7 +1078,7 @@
   <data name="OAuthListenerWindow_Cancel" xml:space="preserve">
     <value>Abbrechen</value>
   </data>
-  <data name="OAuthListenerWindow_ShareX_Authorization" xml:space="preserve">
+  <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
     <value>ShareX – Autorisierung</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
@@ -1116,7 +1116,7 @@ Nachricht: {2}</value>
   <data name="OwnCloud_Host_is_empty" xml:space="preserve">
     <value>Der ownCloud-Host ist leer.</value>
   </data>
-  <data name="ParserSelectWindow_ShareX_Select" xml:space="preserve">
+  <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
     <value>ShareX – Auswählen</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
@@ -1266,7 +1266,7 @@ Nachricht: {2}</value>
   <data name="ResponseWindow_Result" xml:space="preserve">
     <value>Ergebnis</value>
   </data>
-  <data name="ResponseWindow_ShareX_Response" xml:space="preserve">
+  <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
     <value>ShareX – Antwort</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
@@ -1369,7 +1369,7 @@ Text: {2}</value>
   <data name="TextUploadWindow_Enter_or_paste_the_text_you_want_to_upload" xml:space="preserve">
     <value>Geben Sie den hochzuladenden Text ein oder fügen Sie ihn ein.</value>
   </data>
-  <data name="TextUploadWindow_ShareX_Text_upload" xml:space="preserve">
+  <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
     <value>ShareX – Text-Upload</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
@@ -1492,7 +1492,7 @@ Text: {2}</value>
   <data name="YouTubeVideoOptionsWindow_OK" xml:space="preserve">
     <value>OK</value>
   </data>
-  <data name="YouTubeVideoOptionsWindow_ShareX_YouTube_video_options" xml:space="preserve">
+  <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
     <value>ShareX – YouTube-Videooptionen</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">

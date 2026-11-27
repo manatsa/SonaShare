@@ -49,7 +49,7 @@ public partial class StartScreenWindow : Window
         InitializeComponent();
         RequestedThemeVariant = ThemeManager.GetCurrentTheme();
 
-        using DrawingBitmap logo = ShareXResources.Logo;
+        using DrawingBitmap logo = SonaShareResources.Logo;
         using Stream logoStream = logo.GetStream();
         logoStream.Position = 0;
         _logoBitmap = new AvaloniaBitmap(logoStream);

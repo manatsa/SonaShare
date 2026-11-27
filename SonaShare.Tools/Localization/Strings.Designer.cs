@@ -322,9 +322,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Analyze image options.
         /// </summary>
-        public static string AnalyzeImageOptionsWindow_ShareX_Analyze_image_options {
+        public static string AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options {
             get {
-                return ResourceManager.GetString("AnalyzeImageOptionsWindow_ShareX_Analyze_image_options", resourceCulture);
+                return ResourceManager.GetString("AnalyzeImageOptionsWindow_SonaShare_Analyze_image_options", resourceCulture);
             }
         }
         
@@ -574,9 +574,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Analyze image.
         /// </summary>
-        public static string AnalyzeImageWindow_ShareX_Analyze_image {
+        public static string AnalyzeImageWindow_SonaShare_Analyze_image {
             get {
-                return ResourceManager.GetString("AnalyzeImageWindow_ShareX_Analyze_image", resourceCulture);
+                return ResourceManager.GetString("AnalyzeImageWindow_SonaShare_Analyze_image", resourceCulture);
             }
         }
         
@@ -736,9 +736,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Background Remover.
         /// </summary>
-        public static string BackgroundRemoverWindow_ShareX_Background_Remover {
+        public static string BackgroundRemoverWindow_SonaShare_Background_Remover {
             get {
-                return ResourceManager.GetString("BackgroundRemoverWindow_ShareX_Background_Remover", resourceCulture);
+                return ResourceManager.GetString("BackgroundRemoverWindow_SonaShare_Background_Remover", resourceCulture);
             }
         }
         
@@ -817,9 +817,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Borderless Window.
         /// </summary>
-        public static string BorderlessWindowWindow_ShareX_Borderless_Window {
+        public static string BorderlessWindowWindow_SonaShare_Borderless_Window {
             get {
-                return ResourceManager.GetString("BorderlessWindowWindow_ShareX_Borderless_Window", resourceCulture);
+                return ResourceManager.GetString("BorderlessWindowWindow_SonaShare_Borderless_Window", resourceCulture);
             }
         }
         
@@ -1007,9 +1007,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Clipboard Viewer.
         /// </summary>
-        public static string ClipboardViewerWindow_ShareX_Clipboard_Viewer {
+        public static string ClipboardViewerWindow_SonaShare_Clipboard_Viewer {
             get {
-                return ResourceManager.GetString("ClipboardViewerWindow_ShareX_Clipboard_Viewer", resourceCulture);
+                return ResourceManager.GetString("ClipboardViewerWindow_SonaShare_Clipboard_Viewer", resourceCulture);
             }
         }
         
@@ -1269,9 +1269,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Directory Indexer.
         /// </summary>
-        public static string DirectoryIndexerWindow_ShareX_Directory_Indexer {
+        public static string DirectoryIndexerWindow_SonaShare_Directory_Indexer {
             get {
-                return ResourceManager.GetString("DirectoryIndexerWindow_ShareX_Directory_Indexer", resourceCulture);
+                return ResourceManager.GetString("DirectoryIndexerWindow_SonaShare_Directory_Indexer", resourceCulture);
             }
         }
         
@@ -1639,9 +1639,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Hash Checker.
         /// </summary>
-        public static string HashCheckerWindow_ShareX_Hash_Checker {
+        public static string HashCheckerWindow_SonaShare_Hash_Checker {
             get {
-                return ResourceManager.GetString("HashCheckerWindow_ShareX_Hash_Checker", resourceCulture);
+                return ResourceManager.GetString("HashCheckerWindow_SonaShare_Hash_Checker", resourceCulture);
             }
         }
         
@@ -1918,9 +1918,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Icon Converter.
         /// </summary>
-        public static string IconConverterWindow_ShareX_Icon_Converter {
+        public static string IconConverterWindow_SonaShare_Icon_Converter {
             get {
-                return ResourceManager.GetString("IconConverterWindow_ShareX_Icon_Converter", resourceCulture);
+                return ResourceManager.GetString("IconConverterWindow_SonaShare_Icon_Converter", resourceCulture);
             }
         }
         
@@ -2143,9 +2143,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Image Combiner.
         /// </summary>
-        public static string ImageCombinerWindow_ShareX_Image_Combiner {
+        public static string ImageCombinerWindow_SonaShare_Image_Combiner {
             get {
-                return ResourceManager.GetString("ImageCombinerWindow_ShareX_Image_Combiner", resourceCulture);
+                return ResourceManager.GetString("ImageCombinerWindow_SonaShare_Image_Combiner", resourceCulture);
             }
         }
         
@@ -2458,9 +2458,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Image Comparer.
         /// </summary>
-        public static string ImageComparerWindow_ShareX_Image_Comparer {
+        public static string ImageComparerWindow_SonaShare_Image_Comparer {
             get {
-                return ResourceManager.GetString("ImageComparerWindow_ShareX_Image_Comparer", resourceCulture);
+                return ResourceManager.GetString("ImageComparerWindow_SonaShare_Image_Comparer", resourceCulture);
             }
         }
         
@@ -2899,9 +2899,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Image Splitter.
         /// </summary>
-        public static string ImageSplitterWindow_ShareX_Image_Splitter {
+        public static string ImageSplitterWindow_SonaShare_Image_Splitter {
             get {
-                return ResourceManager.GetString("ImageSplitterWindow_ShareX_Image_Splitter", resourceCulture);
+                return ResourceManager.GetString("ImageSplitterWindow_SonaShare_Image_Splitter", resourceCulture);
             }
         }
         
@@ -3079,9 +3079,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Image Thumbnailer.
         /// </summary>
-        public static string ImageThumbnailerWindow_ShareX_Image_Thumbnailer {
+        public static string ImageThumbnailerWindow_SonaShare_Image_Thumbnailer {
             get {
-                return ResourceManager.GetString("ImageThumbnailerWindow_ShareX_Image_Thumbnailer", resourceCulture);
+                return ResourceManager.GetString("ImageThumbnailerWindow_SonaShare_Image_Thumbnailer", resourceCulture);
             }
         }
         
@@ -3403,9 +3403,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Inspect Window.
         /// </summary>
-        public static string InspectWindowWindow_ShareX_Inspect_Window {
+        public static string InspectWindowWindow_SonaShare_Inspect_Window {
             get {
-                return ResourceManager.GetString("InspectWindowWindow_ShareX_Inspect_Window", resourceCulture);
+                return ResourceManager.GetString("InspectWindowWindow_SonaShare_Inspect_Window", resourceCulture);
             }
         }
         
@@ -3962,9 +3962,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Monitor Test.
         /// </summary>
-        public static string MonitorTestWindow_ShareX_Monitor_Test {
+        public static string MonitorTestWindow_SonaShare_Monitor_Test {
             get {
-                return ResourceManager.GetString("MonitorTestWindow_ShareX_Monitor_Test", resourceCulture);
+                return ResourceManager.GetString("MonitorTestWindow_SonaShare_Monitor_Test", resourceCulture);
             }
         }
         
@@ -4178,9 +4178,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Optical character recognition.
         /// </summary>
-        public static string OCRWindow_ShareX_Optical_character_recognition {
+        public static string OCRWindow_SonaShare_Optical_character_recognition {
             get {
-                return ResourceManager.GetString("OCRWindow_ShareX_Optical_character_recognition", resourceCulture);
+                return ResourceManager.GetString("OCRWindow_SonaShare_Optical_character_recognition", resourceCulture);
             }
         }
         
@@ -4485,9 +4485,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Pin to Screen options.
         /// </summary>
-        public static string PinToScreenOptionsWindow_ShareX_Pin_to_Screen_options {
+        public static string PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options {
             get {
-                return ResourceManager.GetString("PinToScreenOptionsWindow_ShareX_Pin_to_Screen_options", resourceCulture);
+                return ResourceManager.GetString("PinToScreenOptionsWindow_SonaShare_Pin_to_Screen_options", resourceCulture);
             }
         }
         
@@ -4594,9 +4594,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Pin to Screen.
         /// </summary>
-        public static string PinToScreenStartupWindow_ShareX_Pin_to_Screen {
+        public static string PinToScreenStartupWindow_SonaShare_Pin_to_Screen {
             get {
-                return ResourceManager.GetString("PinToScreenStartupWindow_ShareX_Pin_to_Screen", resourceCulture);
+                return ResourceManager.GetString("PinToScreenStartupWindow_SonaShare_Pin_to_Screen", resourceCulture);
             }
         }
         
@@ -4855,9 +4855,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - QR Code.
         /// </summary>
-        public static string QRCodeWindow_ShareX_QR_Code {
+        public static string QRCodeWindow_SonaShare_QR_Code {
             get {
-                return ResourceManager.GetString("QRCodeWindow_ShareX_QR_Code", resourceCulture);
+                return ResourceManager.GetString("QRCodeWindow_SonaShare_QR_Code", resourceCulture);
             }
         }
         
@@ -4927,9 +4927,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Measure.
         /// </summary>
-        public static string RulerWindow_ShareX_Ruler {
+        public static string RulerWindow_SonaShare_Ruler {
             get {
-                return ResourceManager.GetString("RulerWindow_ShareX_Ruler", resourceCulture);
+                return ResourceManager.GetString("RulerWindow_SonaShare_Ruler", resourceCulture);
             }
         }
         
@@ -5179,9 +5179,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Video Converter.
         /// </summary>
-        public static string VideoConverterWindow_ShareX_Video_Converter {
+        public static string VideoConverterWindow_SonaShare_Video_Converter {
             get {
-                return ResourceManager.GetString("VideoConverterWindow_ShareX_Video_Converter", resourceCulture);
+                return ResourceManager.GetString("VideoConverterWindow_SonaShare_Video_Converter", resourceCulture);
             }
         }
         
@@ -5485,9 +5485,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Video Thumbnailer.
         /// </summary>
-        public static string VideoThumbnailerWindow_ShareX_Video_Thumbnailer {
+        public static string VideoThumbnailerWindow_SonaShare_Video_Thumbnailer {
             get {
-                return ResourceManager.GetString("VideoThumbnailerWindow_ShareX_Video_Thumbnailer", resourceCulture);
+                return ResourceManager.GetString("VideoThumbnailerWindow_SonaShare_Video_Thumbnailer", resourceCulture);
             }
         }
         
@@ -5827,9 +5827,9 @@ namespace SonaShare.Tools.Localization {
         /// <summary>
         ///   Looks up a localized string similar to ShareX - Network Monitor.
         /// </summary>
-        public static string NetworkMonitorWindow_ShareX_Network_Monitor {
+        public static string NetworkMonitorWindow_SonaShare_Network_Monitor {
             get {
-                return ResourceManager.GetString("NetworkMonitorWindow_ShareX_Network_Monitor", resourceCulture);
+                return ResourceManager.GetString("NetworkMonitorWindow_SonaShare_Network_Monitor", resourceCulture);
             }
         }
 

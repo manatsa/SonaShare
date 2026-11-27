@@ -62,7 +62,7 @@ namespace SonaShare
         public bool SilentRun = false;
         public bool TrayIconProgressEnabled = true;
         public bool TaskbarProgressEnabled = true;
-        public bool UseWhiteShareXIcon = false;
+        public bool UseWhiteSonaShareIcon = false;
         public bool RememberMainFormPosition = false;
         public Point MainFormPosition = Point.Empty;
         public bool RememberMainFormSize = false;

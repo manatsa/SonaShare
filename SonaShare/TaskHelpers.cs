@@ -419,7 +419,7 @@ namespace SonaShare
                 case HotkeyType.ToggleTrayMenu:
                     ToggleTrayMenu();
                     break;
-                case HotkeyType.ExitShareX:
+                case HotkeyType.ExitSonaShare:
                     ApplicationLifecycle.ForceClose();
                     break;
             }
@@ -2570,7 +2570,7 @@ namespace SonaShare
                 HotkeyType.OpenImageHistory => AppIcons.ImageHistory,
                 HotkeyType.ToggleActionsToolbar => AppIcons.Toolbar,
                 HotkeyType.ToggleTrayMenu => AppIcons.Menu,
-                HotkeyType.ExitShareX => AppIcons.Exit,
+                HotkeyType.ExitSonaShare => AppIcons.Exit,
                 _ => AppIcons.Circle
             };
         }
@@ -2833,7 +2833,7 @@ namespace SonaShare
             }
             else if (updateChecker.Status == UpdateStatus.UpToDate)
             {
-                MessageBox.Show(Strings.ShareXIsUpToDate, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show(Strings.SonaShareIsUpToDate, "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
             }
         }
 

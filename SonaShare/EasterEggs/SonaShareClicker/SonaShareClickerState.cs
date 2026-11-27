@@ -29,7 +29,7 @@ using System.Collections.Generic;
 
 namespace SonaShare;
 
-public sealed class ShareXClickerState
+public sealed class SonaShareClickerState
 {
     public double Logos;
     public double LifetimeLogos;

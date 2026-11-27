@@ -3,7 +3,7 @@
         xmlns:localization="using:SonaShare.Tools.Localization"
         xmlns:controls="using:SonaShare.Tools.Controls"
         x:Class="SonaShare.Tools.RulerWindow"
-        Title="{x:Static localization:Strings.RulerWindow_ShareX_Ruler}"
+        Title="{x:Static localization:Strings.RulerWindow_SonaShare_Ruler}"
         CanResize="False"
         ShowInTaskbar="False"
         WindowDecorations="None"

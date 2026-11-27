@@ -110,7 +110,7 @@ internal sealed class MainMenuBuilder
             Parent(Strings.MainMenuBuilder_RecentItems, AppIcons.RecentItems, BuildRecentItemsMenu,
                 ApplicationState.Settings.RecentTasksSave && ApplicationState.Settings.RecentTasksShowInTrayMenu && TaskManager.RecentManager.Tasks.Count > 0),
             Item(Strings.MainMenuBuilder_ActionsToolbar, AppIcons.Toolbar, () => TaskHelpers.ToggleActionsToolbar()),
-            Item(Strings.MainMenuBuilder_ShowShareX, AppIcons.Window, MainWindowIntegration.Activate),
+            Item(Strings.MainMenuBuilder_ShowSonaShare, AppIcons.Window, MainWindowIntegration.Activate),
             Item(Strings.MainMenuBuilder_Exit, AppIcons.Exit, ApplicationLifecycle.ForceClose)
         };
 

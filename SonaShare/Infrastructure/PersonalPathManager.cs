@@ -166,7 +166,7 @@ internal static class PersonalPathManager
 
             if (FileHelpers.IsAccessBlocked(exception))
             {
-                message.AppendLine(Strings.YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX);
+                message.AppendLine(Strings.YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare);
                 message.AppendLine();
             }
 

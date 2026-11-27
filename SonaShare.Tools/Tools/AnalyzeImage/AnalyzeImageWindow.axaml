@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="1000" d:DesignHeight="650"
         x:Class="SonaShare.Tools.AnalyzeImageWindow"
         x:DataType="vm:AnalyzeImageViewModel"
-        Title="{x:Static localization:Strings.AnalyzeImageWindow_ShareX_Analyze_image}"
+        Title="{x:Static localization:Strings.AnalyzeImageWindow_SonaShare_Analyze_image}"
         Width="1000"
         Height="650"
         MinWidth="820"

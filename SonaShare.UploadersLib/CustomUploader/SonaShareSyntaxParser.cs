@@ -28,7 +28,7 @@ using System.Text;
 
 namespace SonaShare.UploadersLib
 {
-    public abstract class ShareXSyntaxParser
+    public abstract class SonaShareSyntaxParser
     {
         public virtual char SyntaxStart { get; } = '{';
         public virtual char SyntaxEnd { get; } = '}';

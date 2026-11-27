@@ -78,7 +78,7 @@ namespace SonaShare.HelpersLib
                     {
                         Timeout = infiniteTimeout ? System.Threading.Timeout.InfiniteTimeSpan : TimeSpan.FromSeconds(100)
                     };
-                    client.DefaultRequestHeaders.UserAgent.ParseAdd(ShareXResources.UserAgent);
+                    client.DefaultRequestHeaders.UserAgent.ParseAdd(SonaShareResources.UserAgent);
                     client.DefaultRequestHeaders.CacheControl = new CacheControlHeaderValue()
                     {
                         NoCache = true

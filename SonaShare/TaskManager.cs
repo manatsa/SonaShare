@@ -284,7 +284,7 @@ namespace SonaShare
                                         ActionButtons = NotificationActionButton.CloneButtons(info.TaskSettings.GeneralSettings.ToastWindowButtons),
                                         FilePath = info.FilePath,
                                         Image = task.Image,
-                                        Title = "ShareX - " + Strings.TaskManager_task_UploadCompleted_ShareX___Task_completed,
+                                        Title = "ShareX - " + Strings.TaskManager_task_UploadCompleted_SonaShare___Task_completed,
                                         Text = result,
                                         URL = info.Result.ToString()
                                     };
@@ -379,12 +379,12 @@ namespace SonaShare
                         DebugHelper.WriteException(e);
                         progress = -1;
                         if (lastIconStatus == progress) return;
-                        icon = ShareXResources.IconBytes;
+                        icon = SonaShareResources.IconBytes;
                     }
                 }
                 else
                 {
-                    icon = ShareXResources.IconBytes;
+                    icon = SonaShareResources.IconBytes;
                 }
 
                 MainWindowIntegration.SetTrayIcon(icon);

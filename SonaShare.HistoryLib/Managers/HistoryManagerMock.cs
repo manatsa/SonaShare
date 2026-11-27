@@ -52,7 +52,7 @@ namespace SonaShare.HistoryLib
 
         private HistoryItem CreateMockHistoryItem()
         {
-            string fileName = $"ShareX_{Helpers.GetRandomAlphanumeric(10)}.png";
+            string fileName = $"SonaShare_{Helpers.GetRandomAlphanumeric(10)}.png";
 
             HistoryItem historyItem = new HistoryItem()
             {

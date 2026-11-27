@@ -324,10 +324,10 @@
   <data name="HistoryWindows_Settings" xml:space="preserve">
     <value>Configurações</value>
   </data>
-  <data name="HistoryWindows_ShareX_History" xml:space="preserve">
+  <data name="HistoryWindows_SonaShare_History" xml:space="preserve">
     <value>ShareX - Histórico</value>
   </data>
-  <data name="HistoryWindows_ShareX_Image_History" xml:space="preserve">
+  <data name="HistoryWindows_SonaShare_Image_History" xml:space="preserve">
     <value>ShareX - Histórico de imagens</value>
   </data>
   <data name="HistoryWindows_Shortened_URL" xml:space="preserve">

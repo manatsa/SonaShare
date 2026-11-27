@@ -10,7 +10,7 @@
         mc:Ignorable="d" d:DesignWidth="1080" d:DesignHeight="720"
         x:Class="SonaShare.Tools.BackgroundRemoverWindow"
         x:DataType="vm:BackgroundRemoverViewModel"
-        Title="{x:Static localization:Strings.BackgroundRemoverWindow_ShareX_Background_Remover}"
+        Title="{x:Static localization:Strings.BackgroundRemoverWindow_SonaShare_Background_Remover}"
         Width="1080"
         Height="720"
         MinWidth="760"

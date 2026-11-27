@@ -10,7 +10,7 @@
         d:DesignWidth="1100"
         d:DesignHeight="720"
         x:Class="SonaShare.HistoryLib.ImageHistoryWindow"
-        Title="{x:Static localization:Strings.HistoryWindows_ShareX_Image_History}"
+        Title="{x:Static localization:Strings.HistoryWindows_SonaShare_Image_History}"
         Width="1100"
         Height="720"
         MinWidth="720"

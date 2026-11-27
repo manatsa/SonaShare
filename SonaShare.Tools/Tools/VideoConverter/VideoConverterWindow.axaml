@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="575"
         x:Class="SonaShare.Tools.VideoConverterWindow"
         x:DataType="vm:VideoConverterViewModel"
-        Title="{x:Static localization:Strings.VideoConverterWindow_ShareX_Video_Converter}"
+        Title="{x:Static localization:Strings.VideoConverterWindow_SonaShare_Video_Converter}"
         Width="850"
         Height="550"
         MinWidth="700"

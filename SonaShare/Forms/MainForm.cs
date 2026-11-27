@@ -49,7 +49,7 @@ internal sealed class MainForm
         _hotkeyHost.Closed += OnHostClosed;
 
         ApplyIconSetting();
-        TrayIconService = new DesktopTrayIconService(_hotkeyHost, ShareXResources.IconBytes, ApplicationInfo.TitleShort, ApplicationState.Settings.ShowTray);
+        TrayIconService = new DesktopTrayIconService(_hotkeyHost, SonaShareResources.IconBytes, ApplicationInfo.TitleShort, ApplicationState.Settings.ShowTray);
     }
 
     internal void Initialize() => _hotkeyHost.Initialize();
@@ -62,13 +62,13 @@ internal sealed class MainForm
     internal void UpdateTrayIcon()
     {
         ApplyIconSetting();
-        TrayIconService.SetIcon(ShareXResources.IconBytes);
+        TrayIconService.SetIcon(SonaShareResources.IconBytes);
     }
 
     private static void ApplyIconSetting()
     {
-        ShareXResources.UseWhiteIcon = ApplicationState.Settings.UseWhiteShareXIcon;
-        using MemoryStream stream = new(ShareXResources.IconBytes, writable: false);
+        SonaShareResources.UseWhiteIcon = ApplicationState.Settings.UseWhiteSonaShareIcon;
+        using MemoryStream stream = new(SonaShareResources.IconBytes, writable: false);
         Avalonia.Application.Current!.Resources["SonaShare.WindowIcon"] = new Avalonia.Controls.WindowIcon(stream);
     }
 

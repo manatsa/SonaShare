@@ -2571,7 +2571,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
 
             if (ApplicationState.Settings.FirstTimeMinimizeToTray)
             {
-                TaskHelpers.ShowNotificationTip(Strings.ShareXIsMinimizedToTheSystemTray, "ShareX", 8000);
+                TaskHelpers.ShowNotificationTip(Strings.SonaShareIsMinimizedToTheSystemTray, "ShareX", 8000);
                 ApplicationState.Settings.FirstTimeMinimizeToTray = false;
             }
 
@@ -2674,7 +2674,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
 
     private void UpdateTitleBarIcon()
     {
-        using DrawingBitmap bitmap = SkiaImageHelpers.ByteArrayToBitmap(ShareXResources.IconBytes);
+        using DrawingBitmap bitmap = SkiaImageHelpers.ByteArrayToBitmap(SonaShareResources.IconBytes);
         using MemoryStream stream = new();
         bitmap.Save(stream, SkiaSharp.SKEncodedImageFormat.Png);
         stream.Position = 0;

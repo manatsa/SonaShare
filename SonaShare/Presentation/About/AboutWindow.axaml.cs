@@ -41,7 +41,7 @@ namespace SonaShare;
 public partial class AboutWindow : Window
 {
     private readonly AvaloniaBitmap _logoBitmap;
-    private readonly ShareXClickerControl _clicker;
+    private readonly SonaShareClickerControl _clicker;
     private UpdateChecker? _updateChecker;
     private bool _updateChecked;
 
@@ -50,12 +50,12 @@ public partial class AboutWindow : Window
         InitializeComponent();
         RequestedThemeVariant = ThemeManager.GetCurrentTheme();
 
-        using DrawingBitmap logo = ShareXResources.Logo;
+        using DrawingBitmap logo = SonaShareResources.Logo;
         using Stream logoStream = logo.GetStream();
         logoStream.Position = 0;
         _logoBitmap = new AvaloniaBitmap(logoStream);
         LogoImage.Source = _logoBitmap;
-        _clicker = new ShareXClickerControl(new ShareXClickerState(),
+        _clicker = new SonaShareClickerControl(new SonaShareClickerState(),
             LogoImage, ClickerOverlay, ClickerParticleOverlay, SectionsViewer, ClickerHost, AboutPanel.Background,
             [BrandText, ProductNameText, AboutDetailsPanel, CopyrightText]);
 

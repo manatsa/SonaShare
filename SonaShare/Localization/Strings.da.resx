@@ -277,7 +277,7 @@
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>Uploaden er færdig</value>
   </data>
-  <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings" xml:space="preserve">
+  <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
     <value>Vil du gendanne ShareX-indstillingerne?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
@@ -292,7 +292,7 @@
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
     <value>Kør ShareX når Windows starter</value>
   </data>
-  <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_" xml:space="preserve">
+  <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
     <value>ShareX skal åbnes igen fra Steam for at indstillingerne skal træde i kraft.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
@@ -394,7 +394,7 @@
   <data name="ApplicationSettingsWindow_ChooseScreenshotsFolderPath" xml:space="preserve">
     <value>Vælg sti til skærmbilledmappe</value>
   </data>
-  <data name="ApplicationSettingsWindow_ChooseShareXPersonalFolderPath" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
     <value>Vælg sti til personlig ShareX-mappe</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
@@ -493,7 +493,7 @@
   <data name="ApplicationSettingsWindow_ExportAndImport" xml:space="preserve">
     <value>Eksportér og importér</value>
   </data>
-  <data name="ApplicationSettingsWindow_ExportShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
     <value>Eksportér ShareX-sikkerhedskopi</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
@@ -550,7 +550,7 @@
   <data name="ApplicationSettingsWindow_Import" xml:space="preserve">
     <value>Importér...</value>
   </data>
-  <data name="ApplicationSettingsWindow_ImportShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
     <value>Importér ShareX-sikkerhedskopi</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
@@ -562,10 +562,10 @@
   <data name="ApplicationSettingsWindow_InstallDevBuild" xml:space="preserve">
     <value>Installér udviklingsversion...</value>
   </data>
-  <data name="ApplicationSettingsWindow_InstallShareXChromeExtension" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
     <value>Installér ShareX-udvidelsen for Chrome...</value>
   </data>
-  <data name="ApplicationSettingsWindow_InstallShareXFirefoxAddon" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
     <value>Installér ShareX-udvidelsen for Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
@@ -661,7 +661,7 @@
   <data name="ApplicationSettingsWindow_RestartNow" xml:space="preserve">
     <value>Genstart nu</value>
   </data>
-  <data name="ApplicationSettingsWindow_RestartShareXToApplyThisChange" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
     <value>Genstart ShareX for at anvende ændringen.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
@@ -694,10 +694,10 @@
   <data name="ApplicationSettingsWindow_SettingsReset" xml:space="preserve">
     <value>Indstillingerne blev nulstillet.</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
     <value>ShareX-sikkerhedskopi</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShareXPersonalFolder" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
     <value>Personlig ShareX-mappe</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
@@ -706,10 +706,10 @@
   <data name="ApplicationSettingsWindow_ShowColumns" xml:space="preserve">
     <value>Vis kolonner</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowEditWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>Vis knappen ”Rediger i ShareX-billedredigering” i Stifinders hurtigmenu</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowEditWithShareXPhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>Vis knappen ”Rediger i ShareX-fotoredigering” i Stifinders hurtigmenu</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
@@ -736,7 +736,7 @@
   <data name="ApplicationSettingsWindow_ShowRecentTasksInTrayMenu" xml:space="preserve">
     <value>Vis seneste opgaver i meddelelsesområdets menu</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowShareXInSendToMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
     <value>Vis ShareX på menuen ”Send til”</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
@@ -745,7 +745,7 @@
   <data name="ApplicationSettingsWindow_ShowTrayIcon" xml:space="preserve">
     <value>Vis ikon i meddelelsesområdet</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>Vis knappen ”Upload med ShareX” i Stifinders hurtigmenu</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
@@ -859,13 +859,13 @@
   <data name="ApplicationSettingsWindow_UseMachineSpecificUploadersConfig" xml:space="preserve">
     <value>Brug en computerspecifik uploaderkonfiguration</value>
   </data>
-  <data name="ApplicationSettingsWindow_UseWhiteShareXIcon" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
     <value>Brug hvid ShareX-ikon</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>Brugernavn:</value>
   </data>
-  <data name="ApplicationSettingsWindow_WhileShareXIsOpenShowInAppInSteam" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
     <value>Vis ”I appen” i Steam mens ShareX er åbent</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
@@ -1505,13 +1505,13 @@ Vælg en anden genvejstast, eller afslut det program, der forårsager konflikten
   <data name="ImageData_Write_Error_Message" xml:space="preserve">
     <value>Det var ikke muligt at skrive billedet til stien:</value>
   </data>
-  <data name="IntegrationHelpers_EditWithShareX" xml:space="preserve">
+  <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
     <value>Rediger i ShareX-billedredigering</value>
   </data>
-  <data name="IntegrationHelpers_EditWithShareXPhotoEditor" xml:space="preserve">
+  <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
     <value>Rediger i ShareX-fotoredigering</value>
   </data>
-  <data name="IntegrationHelpers_UploadWithShareX" xml:space="preserve">
+  <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
     <value>Upload med ShareX</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
@@ -1631,7 +1631,7 @@ Vælg en anden genvejstast, eller afslut det program, der forårsager konflikten
   <data name="MainMenuBuilder_FinishEditingTools" xml:space="preserve">
     <value>Færdig</value>
   </data>
-  <data name="MainMenuBuilder_FollowShareX" xml:space="preserve">
+  <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
     <value>Følg ShareX...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
@@ -1781,7 +1781,7 @@ Vælg en anden genvejstast, eller afslut det program, der forårsager konflikten
   <data name="MainMenuBuilder_ShowDebugLog" xml:space="preserve">
     <value>Vis fejlfindingslog...</value>
   </data>
-  <data name="MainMenuBuilder_ShowShareX" xml:space="preserve">
+  <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
     <value>Vis ShareX</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
@@ -2018,7 +2018,7 @@ Vælg en anden genvejstast, eller afslut det program, der forårsager konflikten
   <data name="MainWindow_ShareSelectedUrl" xml:space="preserve">
     <value>Del valgt URL</value>
   </data>
-  <data name="MainWindow_ShareXHotkeys" xml:space="preserve">
+  <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
     <value>ShareX-genvejstaster</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
@@ -2270,15 +2270,15 @@ Kør ShareX som administrator for at ændre stien til den personlige mappe.</val
     <value>Fejl ved import af sikkerhedskopien:
 {0}</value>
   </data>
-  <data name="ShareXCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
+  <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
     <value>ShareX kan ikke lukkes, mens en skærmoptagelse er i gang.
 
 Vil du afbryde den aktive skærmoptagelse?</value>
   </data>
-  <data name="ShareXIsMinimizedToTheSystemTray" xml:space="preserve">
+  <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
     <value>ShareX er minimeret til meddelelsesområdet.</value>
   </data>
-  <data name="ShareXIsUpToDate" xml:space="preserve">
+  <data name="SonaShareIsUpToDate" xml:space="preserve">
     <value>ShareX er opdateret!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
@@ -2375,7 +2375,7 @@ Vil du afbryde den aktive skærmoptagelse?</value>
   <data name="TaskManager_task_UploadCompleted_Error" xml:space="preserve">
     <value>Fejl</value>
   </data>
-  <data name="TaskManager_task_UploadCompleted_ShareX___Task_completed" xml:space="preserve">
+  <data name="TaskManager_task_UploadCompleted_SonaShare___Task_completed" xml:space="preserve">
     <value>Opgaven blev fuldført</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_File_uploader___0_" xml:space="preserve">
@@ -3095,10 +3095,10 @@ Vil du afbryde den aktive skærmoptagelse?</value>
   <data name="TaskSettingsWindow_ShadowOffset" xml:space="preserve">
     <value>Skyggeforskydning:</value>
   </data>
-  <data name="TaskSettingsWindow_ShareXTaskSettings" xml:space="preserve">
+  <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
     <value>ShareX – Opgaveindstillinger</value>
   </data>
-  <data name="TaskSettingsWindow_ShareXTaskSettingsFor0" xml:space="preserve">
+  <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
     <value>ShareX – Opgaveindstillinger for {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
@@ -3413,7 +3413,7 @@ Du kan deaktivere dem senere fra menuen ”Opgaver efter optagelse”.</value>
   <data name="WouldYouLikeToRetryClipboardUpload" xml:space="preserve">
     <value>Vil du forsøge upload fra udklipsholder igen?</value>
   </data>
-  <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX" xml:space="preserve">
+  <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
     <value>Dit antivirusprogram eller funktionen Kontrolleret mappeadgang i Windows kan blokere ShareX.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">

@@ -10,7 +10,7 @@
         mc:Ignorable="d" d:DesignWidth="1080" d:DesignHeight="760"
         x:Class="SonaShare.Tools.NetworkMonitorWindow"
         x:DataType="vm:NetworkMonitorViewModel"
-        Title="{x:Static localization:Strings.NetworkMonitorWindow_ShareX_Network_Monitor}"
+        Title="{x:Static localization:Strings.NetworkMonitorWindow_SonaShare_Network_Monitor}"
         Width="1080"
         Height="760"
         MinWidth="840"

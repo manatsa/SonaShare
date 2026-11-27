@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="590"
         x:Class="SonaShare.Tools.ImageThumbnailerWindow"
         x:DataType="vm:ImageThumbnailerViewModel"
-        Title="{x:Static localization:Strings.ImageThumbnailerWindow_ShareX_Image_Thumbnailer}"
+        Title="{x:Static localization:Strings.ImageThumbnailerWindow_SonaShare_Image_Thumbnailer}"
         Width="900"
         Height="590"
         MinWidth="760"

@@ -30,7 +30,7 @@ using System.Linq;
 
 namespace SonaShare.UploadersLib
 {
-    public class ShareXCustomUploaderSyntaxParser : ShareXSyntaxParser
+    public class SonaShareCustomUploaderSyntaxParser : SonaShareSyntaxParser
     {
         private static IEnumerable<CustomUploaderFunction> Functions = Helpers.GetInstances<CustomUploaderFunction>();
 
@@ -43,11 +43,11 @@ namespace SonaShare.UploadersLib
 
         public bool AllowNameParserFileRead { get; set; } = true;
 
-        public ShareXCustomUploaderSyntaxParser()
+        public SonaShareCustomUploaderSyntaxParser()
         {
         }
 
-        public ShareXCustomUploaderSyntaxParser(CustomUploaderInput input)
+        public SonaShareCustomUploaderSyntaxParser(CustomUploaderInput input)
         {
             FileName = input.FileName;
             Input = input.Input;

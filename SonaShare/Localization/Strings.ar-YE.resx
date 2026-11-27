@@ -277,7 +277,7 @@
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>اكتمل الرفع</value>
   </data>
-  <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings" xml:space="preserve">
+  <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
     <value>هل تريد استعادة الإعدادات الافتراضية؟</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
@@ -292,7 +292,7 @@
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
     <value>تشغيل ShareX عند بدء نظام Windows</value>
   </data>
-  <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_" xml:space="preserve">
+  <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
     <value>لكي تظهر التغببرات يجب إعادة فتح ShareX من خلال Steam.</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
@@ -394,7 +394,7 @@
   <data name="ApplicationSettingsWindow_ChooseScreenshotsFolderPath" xml:space="preserve">
     <value>اختر مسار مجلد لقطات الشاشة</value>
   </data>
-  <data name="ApplicationSettingsWindow_ChooseShareXPersonalFolderPath" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
     <value>اختر مسار مجلد ShareX الشخصي</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
@@ -493,7 +493,7 @@
   <data name="ApplicationSettingsWindow_ExportAndImport" xml:space="preserve">
     <value>التصدير والاستيراد</value>
   </data>
-  <data name="ApplicationSettingsWindow_ExportShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
     <value>تصدير نسخة ShareX الاحتياطية</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
@@ -550,7 +550,7 @@
   <data name="ApplicationSettingsWindow_Import" xml:space="preserve">
     <value>استيراد...</value>
   </data>
-  <data name="ApplicationSettingsWindow_ImportShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
     <value>استيراد نسخة ShareX الاحتياطية</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
@@ -562,10 +562,10 @@
   <data name="ApplicationSettingsWindow_InstallDevBuild" xml:space="preserve">
     <value>تثبيت إصدار التطوير...</value>
   </data>
-  <data name="ApplicationSettingsWindow_InstallShareXChromeExtension" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
     <value>تثبيت إضافة Chrome...</value>
   </data>
-  <data name="ApplicationSettingsWindow_InstallShareXFirefoxAddon" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
     <value>تثبيت إضافة Firefox...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
@@ -661,7 +661,7 @@
   <data name="ApplicationSettingsWindow_RestartNow" xml:space="preserve">
     <value>إعادة التشغيل الآن</value>
   </data>
-  <data name="ApplicationSettingsWindow_RestartShareXToApplyThisChange" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
     <value>أعد تشغيل ShareX لتطبيق هذا التغيير.</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
@@ -694,10 +694,10 @@
   <data name="ApplicationSettingsWindow_SettingsReset" xml:space="preserve">
     <value>تمت إعادة تعيين الإعدادات.</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
     <value>نسخة ShareX الاحتياطية</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShareXPersonalFolder" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
     <value>مجلد ShareX الشخصي</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
@@ -706,10 +706,10 @@
   <data name="ApplicationSettingsWindow_ShowColumns" xml:space="preserve">
     <value>عرض الأعمدة</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowEditWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>عرض الخيار "تعديل في محرر الصور الخاص بـ ShareX" على قائمة خيارات الملفات</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowEditWithShareXPhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>عرض الخيار "تعديل في محرر الصور في ShareX" على قائمة خيارات الملفات</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
@@ -736,7 +736,7 @@
   <data name="ApplicationSettingsWindow_ShowRecentTasksInTrayMenu" xml:space="preserve">
     <value>عرض المهام الأخيرة على قائمة أيقونة الإشعارات</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowShareXInSendToMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
     <value>عرض ShareX في قائمة "إرسال إلى"</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
@@ -745,7 +745,7 @@
   <data name="ApplicationSettingsWindow_ShowTrayIcon" xml:space="preserve">
     <value>عرض أيقونة الإشعارات</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>عرض الخيار "رفع باستخدام ShareX" على قائمة خيارات الملفات</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
@@ -859,13 +859,13 @@
   <data name="ApplicationSettingsWindow_UseMachineSpecificUploadersConfig" xml:space="preserve">
     <value>استخدام إعدادات خدمات الرفع الخاصة بالجهاز</value>
   </data>
-  <data name="ApplicationSettingsWindow_UseWhiteShareXIcon" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
     <value>استخدام أيقونة بيضاء للتطبيق</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>اسم المستخدم:</value>
   </data>
-  <data name="ApplicationSettingsWindow_WhileShareXIsOpenShowInAppInSteam" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
     <value>عندما يكون ShareX قيد التشغيل، قم بعرضه من خلال "In-App" في Steam</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
@@ -1505,13 +1505,13 @@
   <data name="ImageData_Write_Error_Message" xml:space="preserve">
     <value>فشل إنشاء الصورة إلى:</value>
   </data>
-  <data name="IntegrationHelpers_EditWithShareX" xml:space="preserve">
+  <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
     <value>تعديل في محرر الصور الخاص بـ ShareX</value>
   </data>
-  <data name="IntegrationHelpers_EditWithShareXPhotoEditor" xml:space="preserve">
+  <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
     <value>تعديل في محرر الصور في ShareX</value>
   </data>
-  <data name="IntegrationHelpers_UploadWithShareX" xml:space="preserve">
+  <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
     <value>رفع باستخدام ShareX</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
@@ -1631,7 +1631,7 @@
   <data name="MainMenuBuilder_FinishEditingTools" xml:space="preserve">
     <value>تـم</value>
   </data>
-  <data name="MainMenuBuilder_FollowShareX" xml:space="preserve">
+  <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
     <value>متابعة ShareX...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
@@ -1781,7 +1781,7 @@
   <data name="MainMenuBuilder_ShowDebugLog" xml:space="preserve">
     <value>إظهار سجل تصحيح الأخطاء...</value>
   </data>
-  <data name="MainMenuBuilder_ShowShareX" xml:space="preserve">
+  <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
     <value>إظهار ShareX</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
@@ -2018,7 +2018,7 @@
   <data name="MainWindow_ShareSelectedUrl" xml:space="preserve">
     <value>مشاركة عنوان URL المحدد</value>
   </data>
-  <data name="MainWindow_ShareXHotkeys" xml:space="preserve">
+  <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
     <value>اختصارات ShareX</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
@@ -2270,15 +2270,15 @@
     <value>خطأ أثناء استيراد النسخة الاحتياطية:
 {0}</value>
   </data>
-  <data name="ShareXCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
+  <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
     <value>لا يمكن إغلاق البرنامج أثناء تسجيل الشاشة.
 
 هل تريد إلغاء تسجيل الشاشة الحاليّ؟</value>
   </data>
-  <data name="ShareXIsMinimizedToTheSystemTray" xml:space="preserve">
+  <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
     <value>تم تصغير  ShareX إلى منطقة الإشعارات.</value>
   </data>
-  <data name="ShareXIsUpToDate" xml:space="preserve">
+  <data name="SonaShareIsUpToDate" xml:space="preserve">
     <value>تطبيق  ShareX محدث بالفعل!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
@@ -2375,7 +2375,7 @@
   <data name="TaskManager_task_UploadCompleted_Error" xml:space="preserve">
     <value>خطأ</value>
   </data>
-  <data name="TaskManager_task_UploadCompleted_ShareX___Task_completed" xml:space="preserve">
+  <data name="TaskManager_task_UploadCompleted_SonaShare___Task_completed" xml:space="preserve">
     <value>انتهت المهمة</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_File_uploader___0_" xml:space="preserve">
@@ -3095,10 +3095,10 @@
   <data name="TaskSettingsWindow_ShadowOffset" xml:space="preserve">
     <value>إزاحة الظل:</value>
   </data>
-  <data name="TaskSettingsWindow_ShareXTaskSettings" xml:space="preserve">
+  <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
     <value>ShareX - إعدادات المهام</value>
   </data>
-  <data name="TaskSettingsWindow_ShareXTaskSettingsFor0" xml:space="preserve">
+  <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
     <value>ShareX - إعدادات المهمة لـ {0}</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
@@ -3413,7 +3413,7 @@
   <data name="WouldYouLikeToRetryClipboardUpload" xml:space="preserve">
     <value>هل تريد إعادة محاولة رفع الحافظة؟</value>
   </data>
-  <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX" xml:space="preserve">
+  <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
     <value>كلًا من مكافح الفيروسات أو خيار التحكم بالمجلدات في نظام التشغيل قد يؤديان لتعطيل التطبيق.</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">

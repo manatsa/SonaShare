@@ -28,7 +28,7 @@ using SkiaSharp;
 
 namespace SonaShare.HelpersLib
 {
-    public static class ShareXResources
+    public static class SonaShareResources
     {
         public static string Name { get; set; } = "ShareX";
 
@@ -44,9 +44,9 @@ namespace SonaShare.HelpersLib
 
         public static bool UseWhiteIcon { get; set; }
 
-        public static byte[] IconBytes => UseWhiteIcon ? Resources.ShareX_Icon_White : Resources.ShareX_Icon;
+        public static byte[] IconBytes => UseWhiteIcon ? Resources.SonaShare_Icon_White : Resources.SonaShare_Icon;
 
-        private static SKBitmap logo = SkiaImageHelpers.ByteArrayToBitmap(Resources.ShareX_Logo);
+        private static SKBitmap logo = SkiaImageHelpers.ByteArrayToBitmap(Resources.SonaShare_Logo);
 
         public static SKBitmap Logo
         {
@@ -64,7 +64,7 @@ namespace SonaShare.HelpersLib
             }
         }
 
-        public static ShareXTheme Theme { get; set; } = ShareXTheme.GetDarkTheme();
+        public static SonaShareTheme Theme { get; set; } = SonaShareTheme.GetDarkTheme();
 
     }
 }

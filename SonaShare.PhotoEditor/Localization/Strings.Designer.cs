@@ -3190,9 +3190,9 @@ namespace SonaShare.PhotoEditor.Localization {
                 return ResourceManager.GetString("EditorCommands_SendToBack", resourceCulture);
             }
         }
-        public static string EditorCommands_SendToShareX {
+        public static string EditorCommands_SendToSonaShare {
             get {
-                return ResourceManager.GetString("EditorCommands_SendToShareX", resourceCulture);
+                return ResourceManager.GetString("EditorCommands_SendToSonaShare", resourceCulture);
             }
         }
         public static string EditorCommands_SetFontSize {
@@ -3220,9 +3220,9 @@ namespace SonaShare.PhotoEditor.Localization {
                 return ResourceManager.GetString("EditorCommands_ShapeNumber", resourceCulture);
             }
         }
-        public static string EditorCommands_ShareWithShareX {
+        public static string EditorCommands_ShareWithSonaShare {
             get {
-                return ResourceManager.GetString("EditorCommands_ShareWithShareX", resourceCulture);
+                return ResourceManager.GetString("EditorCommands_ShareWithSonaShare", resourceCulture);
             }
         }
         public static string EditorCommands_Show {
@@ -3420,9 +3420,9 @@ namespace SonaShare.PhotoEditor.Localization {
                 return ResourceManager.GetString("EditorCommands_UnlinkLayers", resourceCulture);
             }
         }
-        public static string EditorCommands_UploadWithShareX {
+        public static string EditorCommands_UploadWithSonaShare {
             get {
-                return ResourceManager.GetString("EditorCommands_UploadWithShareX", resourceCulture);
+                return ResourceManager.GetString("EditorCommands_UploadWithSonaShare", resourceCulture);
             }
         }
         public static string EditorCommands_Vertical {

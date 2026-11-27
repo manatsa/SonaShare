@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="940" d:DesignHeight="650"
         x:Class="SonaShare.Tools.InspectWindowWindow"
         x:DataType="vm:InspectWindowViewModel"
-        Title="{x:Static localization:Strings.InspectWindowWindow_ShareX_Inspect_Window}"
+        Title="{x:Static localization:Strings.InspectWindowWindow_SonaShare_Inspect_Window}"
         Width="940"
         Height="650"
         MinWidth="800"

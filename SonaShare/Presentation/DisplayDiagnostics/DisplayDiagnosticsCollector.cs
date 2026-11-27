@@ -303,20 +303,20 @@ internal static class DisplayDiagnosticsCollector
         Rectangle nativeUnion = Combine(monitors.Select(x => x.Native.Bounds));
         IReadOnlyList<Screen> screens = owner.Screens.All;
         Rectangle avaloniaUnion = Combine(screens.Select(x => new Rectangle(x.Bounds.X, x.Bounds.Y, x.Bounds.Width, x.Bounds.Height)));
-        Rectangle shareXBounds = CaptureHelpers.GetScreenBounds();
+        Rectangle sonaShareBounds = CaptureHelpers.GetScreenBounds();
 
         Line(report, "GDI virtual screen", Format(gdi));
         Line(report, "Monitor bounds combined", Format(nativeUnion));
         Line(report, "Avalonia screens combined", Format(avaloniaUnion));
-        Line(report, "ShareX capture bounds", Format(shareXBounds));
+        Line(report, "ShareX capture bounds", Format(sonaShareBounds));
         Line(report, "Monitor count", $"GDI {DisplayDiagnosticsNative.GetSystemMetric(DisplayDiagnosticsNative.SM_CMONITORS)}, " +
             $"enumerated {monitors.Count}, Avalonia {screens.Count}");
         Line(report, "Same display format", YesNo(DisplayDiagnosticsNative.GetSystemMetric(DisplayDiagnosticsNative.SM_SAMEDISPLAYFORMAT) != 0));
 
-        if (gdi != nativeUnion || avaloniaUnion != nativeUnion || shareXBounds != nativeUnion)
+        if (gdi != nativeUnion || avaloniaUnion != nativeUnion || sonaShareBounds != nativeUnion)
         {
             findings.Add($"The desktop bounds disagree: GDI {Format(gdi)}, monitors {Format(nativeUnion)}, " +
-                $"Avalonia {Format(avaloniaUnion)}, ShareX {Format(shareXBounds)}.");
+                $"Avalonia {Format(avaloniaUnion)}, ShareX {Format(sonaShareBounds)}.");
         }
 
         if (screens.Count != monitors.Count)

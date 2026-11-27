@@ -377,7 +377,7 @@ public partial class HistoryWindow : Window
 
             _filteredHistoryItems = items;
             HistoryList.ItemsSource = items;
-            Title = $"{Strings.HistoryWindows_ShareX_History} ({string.Format(Strings.HistoryWindow_ItemsFormat, items.Length)})";
+            Title = $"{Strings.HistoryWindows_SonaShare_History} ({string.Format(Strings.HistoryWindow_ItemsFormat, items.Length)})";
             LoadingState.IsVisible = false;
             EmptyState.IsVisible = items.Length == 0;
             EmptyStateText.Text = source.Count == 0

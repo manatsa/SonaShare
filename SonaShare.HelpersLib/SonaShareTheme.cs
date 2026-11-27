@@ -29,7 +29,7 @@ using System.Drawing;
 
 namespace SonaShare.HelpersLib
 {
-    public class ShareXTheme
+    public class SonaShareTheme
     {
         public string Name { get; set; }
 
@@ -135,11 +135,11 @@ namespace SonaShare.HelpersLib
         [Browsable(false)]
         public bool IsDarkTheme => ColorHelpers.IsDarkColor(BackgroundColor);
 
-        private ShareXTheme()
+        private SonaShareTheme()
         {
         }
 
-        public static ShareXTheme GetDarkTheme() => new ShareXTheme()
+        public static SonaShareTheme GetDarkTheme() => new SonaShareTheme()
         {
             Name = "Dark",
             BackgroundColor = Color.FromArgb(39, 39, 39),
@@ -158,7 +158,7 @@ namespace SonaShare.HelpersLib
             SeparatorDarkColor = Color.FromArgb(31, 31, 31)
         };
 
-        public static ShareXTheme GetLightTheme() => new ShareXTheme()
+        public static SonaShareTheme GetLightTheme() => new SonaShareTheme()
         {
             Name = "Light",
             BackgroundColor = Color.FromArgb(242, 242, 242),
@@ -177,7 +177,7 @@ namespace SonaShare.HelpersLib
             SeparatorDarkColor = Color.FromArgb(189, 189, 189)
         };
 
-        public static ShareXTheme GetNightTheme() => new ShareXTheme()
+        public static SonaShareTheme GetNightTheme() => new SonaShareTheme()
         {
             Name = "Night",
             BackgroundColor = Color.FromArgb(42, 47, 56),
@@ -197,7 +197,7 @@ namespace SonaShare.HelpersLib
         };
 
         // https://www.nordtheme.com
-        public static ShareXTheme GetNordDarkTheme() => new ShareXTheme()
+        public static SonaShareTheme GetNordDarkTheme() => new SonaShareTheme()
         {
             Name = "Nord Dark",
             BackgroundColor = Color.FromArgb(46, 52, 64),
@@ -217,7 +217,7 @@ namespace SonaShare.HelpersLib
         };
 
         // https://www.nordtheme.com
-        public static ShareXTheme GetNordLightTheme() => new ShareXTheme()
+        public static SonaShareTheme GetNordLightTheme() => new SonaShareTheme()
         {
             Name = "Nord Light",
             BackgroundColor = Color.FromArgb(229, 233, 240),
@@ -237,7 +237,7 @@ namespace SonaShare.HelpersLib
         };
 
         // https://draculatheme.com
-        public static ShareXTheme GetDraculaTheme() => new ShareXTheme()
+        public static SonaShareTheme GetDraculaTheme() => new SonaShareTheme()
         {
             Name = "Dracula",
             BackgroundColor = Color.FromArgb(40, 42, 54),
@@ -256,9 +256,9 @@ namespace SonaShare.HelpersLib
             SeparatorDarkColor = Color.FromArgb(33, 35, 43)
         };
 
-        public static List<ShareXTheme> GetDefaultThemes()
+        public static List<SonaShareTheme> GetDefaultThemes()
         {
-            return new List<ShareXTheme>() { GetDarkTheme(), GetLightTheme(), GetNightTheme(), GetNordDarkTheme(), GetNordLightTheme(), GetDraculaTheme() };
+            return new List<SonaShareTheme>() { GetDarkTheme(), GetLightTheme(), GetNightTheme(), GetNordDarkTheme(), GetNordLightTheme(), GetDraculaTheme() };
         }
 
         public override string ToString()

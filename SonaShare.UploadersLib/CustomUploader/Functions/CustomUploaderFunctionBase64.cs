@@ -34,7 +34,7 @@ namespace SonaShare.UploadersLib
 
         public override int MinParameterCount { get; } = 1;
 
-        public override string Call(ShareXCustomUploaderSyntaxParser parser, string[] parameters)
+        public override string Call(SonaShareCustomUploaderSyntaxParser parser, string[] parameters)
         {
             string text = parameters[0];
 

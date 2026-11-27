@@ -448,7 +448,7 @@ public sealed partial class PixelEditorWindow
     {
         try
         {
-            using SKBitmap bitmap = SonaShare.HelpersLib.SkiaImageHelpers.ByteArrayToBitmap(SonaShare.HelpersLib.ShareXResources.IconBytes);
+            using SKBitmap bitmap = SonaShare.HelpersLib.SkiaImageHelpers.ByteArrayToBitmap(SonaShare.HelpersLib.SonaShareResources.IconBytes);
             using SKData data = bitmap.Encode(SKEncodedImageFormat.Png, 100);
             using Stream stream = data.AsStream();
             return new Bitmap(stream);

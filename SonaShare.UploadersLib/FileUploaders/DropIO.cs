@@ -56,7 +56,7 @@ namespace SonaShare.UploadersLib.FileUploaders
 
         protected override async Task<UploadResult> UploadCoreAsync(Stream stream, string fileName, CancellationToken cancellationToken)
         {
-            DropName = "ShareX_" + Helpers.GetRandomAlphanumeric(10);
+            DropName = "SonaShare_" + Helpers.GetRandomAlphanumeric(10);
             DropDescription = "";
             Drop drop = await CreateDropAsync(DropName, DropDescription, false, false, false, cancellationToken).ConfigureAwait(false);
 

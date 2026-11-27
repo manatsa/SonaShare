@@ -277,7 +277,7 @@
   <data name="AfterUploadWindow_UploadComplete" xml:space="preserve">
     <value>अपलोड पूरा हुआ</value>
   </data>
-  <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings" xml:space="preserve">
+  <data name="ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings" xml:space="preserve">
     <value>क्या आप ShareX सेटिंग रीसेट करना चाहते हैं?</value>
   </data>
   <data name="ApplicationSettingsForm_cbStartWithWindows_DisabledByPolicy_Text" xml:space="preserve">
@@ -292,7 +292,7 @@
   <data name="ApplicationSettingsForm_cbStartWithWindows_Text" xml:space="preserve">
     <value>Windows आरंभ होने पर ShareX चलाएँ</value>
   </data>
-  <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_" xml:space="preserve">
+  <data name="ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_" xml:space="preserve">
     <value>सेटिंग प्रभावी करने के लिए ShareX को Steam से फिर खोलना होगा।</value>
   </data>
   <data name="ApplicationSettingsWindow_AccentColor" xml:space="preserve">
@@ -394,7 +394,7 @@
   <data name="ApplicationSettingsWindow_ChooseScreenshotsFolderPath" xml:space="preserve">
     <value>स्क्रीनशॉट फ़ोल्डर पथ चुनें</value>
   </data>
-  <data name="ApplicationSettingsWindow_ChooseShareXPersonalFolderPath" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ChooseSonaSharePersonalFolderPath" xml:space="preserve">
     <value>ShareX व्यक्तिगत फ़ोल्डर पथ चुनें</value>
   </data>
   <data name="ApplicationSettingsWindow_ChromeExtension" xml:space="preserve">
@@ -493,7 +493,7 @@
   <data name="ApplicationSettingsWindow_ExportAndImport" xml:space="preserve">
     <value>निर्यात और आयात</value>
   </data>
-  <data name="ApplicationSettingsWindow_ExportShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ExportSonaShareBackup" xml:space="preserve">
     <value>ShareX बैकअप निर्यात करें</value>
   </data>
   <data name="ApplicationSettingsWindow_ExportingBackup" xml:space="preserve">
@@ -550,7 +550,7 @@
   <data name="ApplicationSettingsWindow_Import" xml:space="preserve">
     <value>आयात करें...</value>
   </data>
-  <data name="ApplicationSettingsWindow_ImportShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ImportSonaShareBackup" xml:space="preserve">
     <value>ShareX बैकअप आयात करें</value>
   </data>
   <data name="ApplicationSettingsWindow_ImportingBackup" xml:space="preserve">
@@ -562,10 +562,10 @@
   <data name="ApplicationSettingsWindow_InstallDevBuild" xml:space="preserve">
     <value>डेवलपमेंट बिल्ड स्थापित करें...</value>
   </data>
-  <data name="ApplicationSettingsWindow_InstallShareXChromeExtension" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_InstallSonaShareChromeExtension" xml:space="preserve">
     <value>ShareX Chrome एक्सटेंशन स्थापित करें...</value>
   </data>
-  <data name="ApplicationSettingsWindow_InstallShareXFirefoxAddon" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_InstallSonaShareFirefoxAddon" xml:space="preserve">
     <value>ShareX Firefox ऐड-ऑन स्थापित करें...</value>
   </data>
   <data name="ApplicationSettingsWindow_Integration" xml:space="preserve">
@@ -661,7 +661,7 @@
   <data name="ApplicationSettingsWindow_RestartNow" xml:space="preserve">
     <value>अभी पुनः आरंभ करें</value>
   </data>
-  <data name="ApplicationSettingsWindow_RestartShareXToApplyThisChange" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_RestartSonaShareToApplyThisChange" xml:space="preserve">
     <value>यह परिवर्तन लागू करने के लिए ShareX पुनः आरंभ करें।</value>
   </data>
   <data name="ApplicationSettingsWindow_RightClickToInsertAVariable" xml:space="preserve">
@@ -694,10 +694,10 @@
   <data name="ApplicationSettingsWindow_SettingsReset" xml:space="preserve">
     <value>सेटिंग रीसेट की गईं।</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShareXBackup" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_SonaShareBackup" xml:space="preserve">
     <value>ShareX बैकअप</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShareXPersonalFolder" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_SonaSharePersonalFolder" xml:space="preserve">
     <value>ShareX व्यक्तिगत फ़ोल्डर</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowClipboardContentViewer" xml:space="preserve">
@@ -706,10 +706,10 @@
   <data name="ApplicationSettingsWindow_ShowColumns" xml:space="preserve">
     <value>कॉलम दिखाएँ</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowEditWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowEditWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>Windows Explorer संदर्भ मेनू में "ShareX छवि संपादक में संपादित करें" बटन दिखाएँ</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowEditWithShareXPhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowEditWithSonaSharePhotoEditorButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>Windows Explorer संदर्भ मेनू में "ShareX फ़ोटो संपादक में संपादित करें" बटन दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowFileDeleteConfirmation" xml:space="preserve">
@@ -736,7 +736,7 @@
   <data name="ApplicationSettingsWindow_ShowRecentTasksInTrayMenu" xml:space="preserve">
     <value>ट्रे मेनू में हाल के कार्य दिखाएँ</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowShareXInSendToMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowSonaShareInSendToMenu" xml:space="preserve">
     <value>"यहाँ भेजें" मेनू में ShareX दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_ShowTitle" xml:space="preserve">
@@ -745,7 +745,7 @@
   <data name="ApplicationSettingsWindow_ShowTrayIcon" xml:space="preserve">
     <value>ट्रे आइकन दिखाएँ</value>
   </data>
-  <data name="ApplicationSettingsWindow_ShowUploadWithShareXButtonInWindowsExplorerContextMenu" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_ShowUploadWithSonaShareButtonInWindowsExplorerContextMenu" xml:space="preserve">
     <value>Windows Explorer संदर्भ मेनू में "ShareX से अपलोड करें" बटन दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_SimultaneousUploadLimitLabel" xml:space="preserve">
@@ -859,13 +859,13 @@
   <data name="ApplicationSettingsWindow_UseMachineSpecificUploadersConfig" xml:space="preserve">
     <value>मशीन-विशिष्ट अपलोडर कॉन्फ़िगरेशन उपयोग करें</value>
   </data>
-  <data name="ApplicationSettingsWindow_UseWhiteShareXIcon" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_UseWhiteSonaShareIcon" xml:space="preserve">
     <value>सफ़ेद ShareX आइकन उपयोग करें</value>
   </data>
   <data name="ApplicationSettingsWindow_UsernameLabel" xml:space="preserve">
     <value>उपयोगकर्ता नाम:</value>
   </data>
-  <data name="ApplicationSettingsWindow_WhileShareXIsOpenShowInAppInSteam" xml:space="preserve">
+  <data name="ApplicationSettingsWindow_WhileSonaShareIsOpenShowInAppInSteam" xml:space="preserve">
     <value>ShareX खुला होने पर Steam में "In-App" दिखाएँ</value>
   </data>
   <data name="ApplicationSettingsWindow_WindowTitle" xml:space="preserve">
@@ -1505,13 +1505,13 @@
   <data name="ImageData_Write_Error_Message" xml:space="preserve">
     <value>इस पथ पर छवि नहीं लिखी जा सकी:</value>
   </data>
-  <data name="IntegrationHelpers_EditWithShareX" xml:space="preserve">
+  <data name="IntegrationHelpers_EditWithSonaShare" xml:space="preserve">
     <value>ShareX छवि संपादक में संपादित करें</value>
   </data>
-  <data name="IntegrationHelpers_EditWithShareXPhotoEditor" xml:space="preserve">
+  <data name="IntegrationHelpers_EditWithSonaSharePhotoEditor" xml:space="preserve">
     <value>ShareX फ़ोटो संपादक में संपादित करें</value>
   </data>
-  <data name="IntegrationHelpers_UploadWithShareX" xml:space="preserve">
+  <data name="IntegrationHelpers_UploadWithSonaShare" xml:space="preserve">
     <value>ShareX से अपलोड करें</value>
   </data>
   <data name="LargeFileUploadWarningWindow_Cancel" xml:space="preserve">
@@ -1631,7 +1631,7 @@
   <data name="MainMenuBuilder_FinishEditingTools" xml:space="preserve">
     <value>पूर्ण</value>
   </data>
-  <data name="MainMenuBuilder_FollowShareX" xml:space="preserve">
+  <data name="MainMenuBuilder_FollowSonaShare" xml:space="preserve">
     <value>ShareX को फ़ॉलो करें...</value>
   </data>
   <data name="MainMenuBuilder_Fullscreen" xml:space="preserve">
@@ -1781,7 +1781,7 @@
   <data name="MainMenuBuilder_ShowDebugLog" xml:space="preserve">
     <value>डीबग लॉग दिखाएँ...</value>
   </data>
-  <data name="MainMenuBuilder_ShowShareX" xml:space="preserve">
+  <data name="MainMenuBuilder_ShowSonaShare" xml:space="preserve">
     <value>ShareX दिखाएँ</value>
   </data>
   <data name="MainMenuBuilder_Stats" xml:space="preserve">
@@ -2018,7 +2018,7 @@
   <data name="MainWindow_ShareSelectedUrl" xml:space="preserve">
     <value>चुना गया URL साझा करें</value>
   </data>
-  <data name="MainWindow_ShareXHotkeys" xml:space="preserve">
+  <data name="MainWindow_SonaShareHotkeys" xml:space="preserve">
     <value>ShareX हॉटकी</value>
   </data>
   <data name="MainWindow_ShortenSelectedUrl" xml:space="preserve">
@@ -2270,15 +2270,15 @@
     <value>बैकअप आयात करते समय त्रुटि:
 {0}</value>
   </data>
-  <data name="ShareXCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
+  <data name="SonaShareCannotBeClosedWhileScreenRecordingIsActive" xml:space="preserve">
     <value>स्क्रीन रिकॉर्डिंग सक्रिय होने पर ShareX बंद नहीं किया जा सकता।
 
 क्या आप सक्रिय स्क्रीन रिकॉर्डिंग निरस्त करना चाहते हैं?</value>
   </data>
-  <data name="ShareXIsMinimizedToTheSystemTray" xml:space="preserve">
+  <data name="SonaShareIsMinimizedToTheSystemTray" xml:space="preserve">
     <value>ShareX सिस्टम ट्रे में छोटा किया गया है।</value>
   </data>
-  <data name="ShareXIsUpToDate" xml:space="preserve">
+  <data name="SonaShareIsUpToDate" xml:space="preserve">
     <value>ShareX अद्यतन है!</value>
   </data>
   <data name="ShortenURLWindow_Cancel" xml:space="preserve">
@@ -2375,7 +2375,7 @@
   <data name="TaskManager_task_UploadCompleted_Error" xml:space="preserve">
     <value>त्रुटि</value>
   </data>
-  <data name="TaskManager_task_UploadCompleted_ShareX___Task_completed" xml:space="preserve">
+  <data name="TaskManager_task_UploadCompleted_SonaShare___Task_completed" xml:space="preserve">
     <value>कार्य पूरा हुआ</value>
   </data>
   <data name="TaskSettingsForm_UpdateUploaderMenuNames_File_uploader___0_" xml:space="preserve">
@@ -3095,10 +3095,10 @@
   <data name="TaskSettingsWindow_ShadowOffset" xml:space="preserve">
     <value>छाया ऑफ़सेट:</value>
   </data>
-  <data name="TaskSettingsWindow_ShareXTaskSettings" xml:space="preserve">
+  <data name="TaskSettingsWindow_SonaShareTaskSettings" xml:space="preserve">
     <value>ShareX - कार्य सेटिंग</value>
   </data>
-  <data name="TaskSettingsWindow_ShareXTaskSettingsFor0" xml:space="preserve">
+  <data name="TaskSettingsWindow_SonaShareTaskSettingsFor0" xml:space="preserve">
     <value>ShareX - {0} के लिए कार्य सेटिंग</value>
   </data>
   <data name="TaskSettingsWindow_ShowCenterCrosshair" xml:space="preserve">
@@ -3413,7 +3413,7 @@
   <data name="WouldYouLikeToRetryClipboardUpload" xml:space="preserve">
     <value>क्या आप क्लिपबोर्ड अपलोड फिर आज़माना चाहते हैं?</value>
   </data>
-  <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX" xml:space="preserve">
+  <data name="YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare" xml:space="preserve">
     <value>आपका एंटीवायरस सॉफ़्टवेयर या Windows की नियंत्रित फ़ोल्डर पहुँच सुविधा ShareX को रोक सकती है।</value>
   </data>
   <data name="YourSystemAdminDisabledTheUploadFeature" xml:space="preserve">

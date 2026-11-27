@@ -669,7 +669,7 @@ Czy mimo to chcesz go uruchomić?</value>
   <data name="HotkeyType_DragDropUpload" xml:space="preserve">
     <value>Przeciągnij i upuść przesyłanie</value>
   </data>
-  <data name="HotkeyType_ExitShareX" xml:space="preserve">
+  <data name="HotkeyType_ExitSonaShare" xml:space="preserve">
     <value>Zamknij ShareX</value>
   </data>
   <data name="HotkeyType_FileUpload" xml:space="preserve">

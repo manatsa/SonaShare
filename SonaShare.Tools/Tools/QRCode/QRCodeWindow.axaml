@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="940" d:DesignHeight="610"
         x:Class="SonaShare.Tools.QRCodeWindow"
         x:DataType="vm:QRCodeViewModel"
-        Title="{x:Static localization:Strings.QRCodeWindow_ShareX_QR_Code}"
+        Title="{x:Static localization:Strings.QRCodeWindow_SonaShare_QR_Code}"
         Width="940"
         Height="610"
         MinWidth="760"

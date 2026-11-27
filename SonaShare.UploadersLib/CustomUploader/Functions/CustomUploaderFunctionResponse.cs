@@ -30,7 +30,7 @@ namespace SonaShare.UploadersLib
     {
         public override string Name { get; } = "response";
 
-        public override string Call(ShareXCustomUploaderSyntaxParser parser, string[] parameters)
+        public override string Call(SonaShareCustomUploaderSyntaxParser parser, string[] parameters)
         {
             return parser.ResponseInfo.ResponseText;
         }

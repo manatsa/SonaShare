@@ -739,8 +739,8 @@ namespace SonaShare.HelpersLib.Localization {
         public static string HotkeyType_DragDropUpload {
             get { return ResourceManager.GetString("HotkeyType_DragDropUpload", resourceCulture); }
         }
-        public static string HotkeyType_ExitShareX {
-            get { return ResourceManager.GetString("HotkeyType_ExitShareX", resourceCulture); }
+        public static string HotkeyType_ExitSonaShare {
+            get { return ResourceManager.GetString("HotkeyType_ExitSonaShare", resourceCulture); }
         }
         public static string HotkeyType_FileUpload {
             get { return ResourceManager.GetString("HotkeyType_FileUpload", resourceCulture); }

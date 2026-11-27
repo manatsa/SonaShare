@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="680" d:DesignHeight="390"
         x:Class="SonaShare.Tools.ImageSplitterWindow"
         x:DataType="vm:ImageSplitterViewModel"
-        Title="{x:Static localization:Strings.ImageSplitterWindow_ShareX_Image_Splitter}"
+        Title="{x:Static localization:Strings.ImageSplitterWindow_SonaShare_Image_Splitter}"
         Width="680"
         MinWidth="580"
         SizeToContent="Height"

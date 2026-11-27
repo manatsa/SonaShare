@@ -32,14 +32,14 @@ namespace SonaShare;
 
 internal static class ApplicationCommandLine
 {
-    private static ShareXCLIManager? _initial;
+    private static SonaShareCLIManager? _initial;
 
-    private static ShareXCLIManager Initial => _initial ??
+    private static SonaShareCLIManager Initial => _initial ??
         throw new InvalidOperationException("Command-line processing has not been initialized.");
 
     internal static void Initialize(string[] args)
     {
-        _initial = new ShareXCLIManager(args);
+        _initial = new SonaShareCLIManager(args);
         _initial.ParseCommands();
         StartupOptions.AutoClose = _initial.IsCommandExist("AutoClose");
     }
@@ -86,7 +86,7 @@ internal static class ApplicationCommandLine
             MainWindowIntegration.Activate();
         }
 
-        ShareXCLIManager commandLine = new(args);
+        SonaShareCLIManager commandLine = new(args);
         commandLine.ParseCommands();
         await commandLine.UseCommandLineArgs();
     }

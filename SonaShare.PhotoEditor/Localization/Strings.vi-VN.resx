@@ -1908,7 +1908,7 @@
   <data name="EditorCommands_SendToBack" xml:space="preserve">
     <value>Đưa xuống dưới cùng</value>
   </data>
-  <data name="EditorCommands_SendToShareX" xml:space="preserve">
+  <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
     <value>Gửi tới ShareX (tác vụ sau khi chụp)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
@@ -1926,7 +1926,7 @@
   <data name="EditorCommands_ShapeNumber" xml:space="preserve">
     <value>Hình {0}</value>
   </data>
-  <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
+  <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
     <value>Chia sẻ bằng ShareX</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
@@ -2046,7 +2046,7 @@
   <data name="EditorCommands_UnlinkLayers" xml:space="preserve">
     <value>Hủy liên kết các lớp</value>
   </data>
-  <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
+  <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
     <value>Tải lên với ShareX</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">

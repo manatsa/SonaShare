@@ -331,7 +331,7 @@ namespace SonaShare.Setup
 
             Directory.CreateDirectory(SteamOutputDir);
 
-            FileHelpers.CopyFiles(Path.Combine(SteamLauncherDir, "ShareX_Launcher.exe"), SteamOutputDir);
+            FileHelpers.CopyFiles(Path.Combine(SteamLauncherDir, "SonaShare_Launcher.exe"), SteamOutputDir);
             FileHelpers.CopyFiles(Path.Combine(SteamLauncherDir, "steam_appid.txt"), SteamOutputDir);
             FileHelpers.CopyFiles(Path.Combine(SteamLauncherDir, "installscript.vdf"), SteamOutputDir);
             FileHelpers.CopyFiles(SteamLauncherDir, SteamOutputDir, "*.dll");

@@ -163,7 +163,7 @@ internal static class ApplicationLifecycle
 
         if (ScreenRecordManager.IsRecording)
         {
-            if (MessageBox.Show(Strings.ShareXCannotBeClosedWhileScreenRecordingIsActive, ApplicationInfo.Name,
+            if (MessageBox.Show(Strings.SonaShareCannotBeClosedWhileScreenRecordingIsActive, ApplicationInfo.Name,
                 MessageBoxButtons.YesNo, MessageBoxIcon.Warning) == DialogResult.Yes)
             {
                 ScreenRecordManager.AbortRecording();

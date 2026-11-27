@@ -165,7 +165,7 @@ namespace SonaShare
 
             if (FileHelpers.IsAccessBlocked(e))
             {
-                message = Strings.YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingShareX;
+                message = Strings.YourAntiVirusSoftwareOrTheControlledFolderAccessFeatureInWindowsCouldBeBlockingSonaShare;
             }
             else
             {

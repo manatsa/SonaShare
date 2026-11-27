@@ -1908,7 +1908,7 @@
   <data name="EditorCommands_SendToBack" xml:space="preserve">
     <value>移至最後</value>
   </data>
-  <data name="EditorCommands_SendToShareX" xml:space="preserve">
+  <data name="EditorCommands_SendToSonaShare" xml:space="preserve">
     <value>傳送至 ShareX (擷取後工作)</value>
   </data>
   <data name="EditorCommands_SetFontSize" xml:space="preserve">
@@ -1926,7 +1926,7 @@
   <data name="EditorCommands_ShapeNumber" xml:space="preserve">
     <value>形狀 {0}</value>
   </data>
-  <data name="EditorCommands_ShareWithShareX" xml:space="preserve">
+  <data name="EditorCommands_ShareWithSonaShare" xml:space="preserve">
     <value>透過 ShareX 分享</value>
   </data>
   <data name="EditorCommands_Show" xml:space="preserve">
@@ -2046,7 +2046,7 @@
   <data name="EditorCommands_UnlinkLayers" xml:space="preserve">
     <value>取消連結圖層</value>
   </data>
-  <data name="EditorCommands_UploadWithShareX" xml:space="preserve">
+  <data name="EditorCommands_UploadWithSonaShare" xml:space="preserve">
     <value>使用 ShareX 上傳</value>
   </data>
   <data name="EditorCommands_Vertical" xml:space="preserve">

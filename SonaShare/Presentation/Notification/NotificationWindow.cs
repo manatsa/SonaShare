@@ -79,7 +79,7 @@ public partial class NotificationWindow : Window
         InitializeComponent();
         // The card, caption and action bar are dark whatever the app theme, so the theme dependent accent brushes
         // (the card border) must resolve for a dark background.
-        RequestedThemeVariant = ThemeManager.ShareXDark;
+        RequestedThemeVariant = ThemeManager.SonaShareDark;
 
         _durationTimer = new DispatcherTimer();
         _durationTimer.Tick += OnDurationElapsed;

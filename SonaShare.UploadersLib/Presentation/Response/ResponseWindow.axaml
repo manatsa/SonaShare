@@ -4,7 +4,7 @@
         xmlns:controls="using:SonaShare.AvaloniaUI.Controls"
         xmlns:localization="using:SonaShare.UploadersLib.Localization"
         x:Class="SonaShare.UploadersLib.ResponseWindow"
-        Title="{x:Static localization:Strings.ResponseWindow_ShareX_Response}"
+        Title="{x:Static localization:Strings.ResponseWindow_SonaShare_Response}"
         Width="820"
         Height="600"
         MinWidth="620"

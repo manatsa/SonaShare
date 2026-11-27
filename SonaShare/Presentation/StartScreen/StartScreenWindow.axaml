@@ -43,7 +43,7 @@
     </Window.Resources>
 
     <Window.Styles>
-        <!-- Mini window colors match ShareXLight and ShareXDark, so each preview looks the same in either theme. -->
+        <!-- Mini window colors match SonaShareLight and SonaShareDark, so each preview looks the same in either theme. -->
         <Style Selector="ContentControl.mini">
             <Setter Property="Template" Value="{StaticResource MiniWindowTemplate}"/>
         </Style>

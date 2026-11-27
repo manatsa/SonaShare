@@ -43,21 +43,21 @@ namespace SonaShare
         private static readonly string ShellExtMenuFilesCmd = $@"{ShellExtMenuFiles}\command";
         private static readonly string ShellExtMenuDirectory = $@"Software\Classes\Directory\shell\{ShellExtMenuName}";
         private static readonly string ShellExtMenuDirectoryCmd = $@"{ShellExtMenuDirectory}\command";
-        private static readonly string ShellExtDesc = Strings.IntegrationHelpers_UploadWithShareX;
+        private static readonly string ShellExtDesc = Strings.IntegrationHelpers_UploadWithSonaShare;
         private static readonly string ShellExtIcon = $"{ApplicationPath},0";
         private static readonly string ShellExtPath = $"{ApplicationPath} \"%1\"";
 
-        private static readonly string ShellExtEditName = "ShareXImageEditor";
+        private static readonly string ShellExtEditName = "SonaShareImageEditor";
         private static readonly string ShellExtEditImage = $@"Software\Classes\SystemFileAssociations\image\shell\{ShellExtEditName}";
         private static readonly string ShellExtEditImageCmd = $@"{ShellExtEditImage}\command";
-        private static readonly string ShellExtEditDesc = Strings.IntegrationHelpers_EditWithShareX;
+        private static readonly string ShellExtEditDesc = Strings.IntegrationHelpers_EditWithSonaShare;
         private static readonly string ShellExtEditIcon = $"{ApplicationPath},0";
         private static readonly string ShellExtEditPath = $"{ApplicationPath} -ImageEditor \"%1\"";
 
-        private static readonly string ShellExtPhotoEditorName = "ShareXPhotoEditor";
+        private static readonly string ShellExtPhotoEditorName = "SonaSharePhotoEditor";
         private static readonly string ShellExtPhotoEditorImage = $@"Software\Classes\SystemFileAssociations\image\shell\{ShellExtPhotoEditorName}";
         private static readonly string ShellExtPhotoEditorImageCmd = $@"{ShellExtPhotoEditorImage}\command";
-        private static readonly string ShellExtPhotoEditorDesc = Strings.IntegrationHelpers_EditWithShareXPhotoEditor;
+        private static readonly string ShellExtPhotoEditorDesc = Strings.IntegrationHelpers_EditWithSonaSharePhotoEditor;
         private static readonly string ShellExtPhotoEditorIcon = $"{ApplicationPath},0";
         private static readonly string ShellExtPhotoEditorPath = $"{ApplicationPath} -PhotoEditor \"%1\"";
 
@@ -79,7 +79,7 @@ namespace SonaShare
         private static readonly string ShellImageEffectCommandPath = $@"{ShellImageEffectAssociatePath}\shell\open\command";
         private static readonly string ShellImageEffectCommandValue = $"{ApplicationPath} -ImageEffect \"%1\"";
 
-        private static readonly string ChromeNativeMessagingHosts = @"SOFTWARE\Google\Chrome\NativeMessagingHosts\com.getsharex.sharex";
+        private static readonly string ChromeNativeMessagingHosts = @"SOFTWARE\Google\Chrome\NativeMessagingHosts\com.sonashare.sonashare";
         private static readonly string FirefoxNativeMessagingHosts = @"SOFTWARE\Mozilla\NativeMessagingHosts\ShareX";
         private static readonly string ChromeHostManifestFilePath = FileHelpers.GetAbsolutePath("host-manifest-chrome.json");
         private static readonly string FirefoxHostManifestFilePath = FileHelpers.GetAbsolutePath("host-manifest-firefox.json");
@@ -452,7 +452,7 @@ namespace SonaShare
                 return;
             }
 
-            MessageBox.Show(Strings.ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_ShareX_needs_to_be_reopened_from_Steam_,
+            MessageBox.Show(Strings.ApplicationSettingsForm_cbSteamShowInApp_CheckedChanged_For_settings_to_take_effect_SonaShare_needs_to_be_reopened_from_Steam_,
                 "ShareX", MessageBoxButtons.OK, MessageBoxIcon.Information);
         }
 

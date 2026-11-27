@@ -76,9 +76,9 @@ internal static class ApplicationSettingsRuntime
         // The same list, so the image editor's recent colors match the color picker window, as in ShareX 21.
         EditorRecentColors.Colors = settings.RecentColors;
         HelpersOptions.DevMode = settings.DevMode;
-        HelpersOptions.ShareXSpecialFolders = new Dictionary<string, string>
+        HelpersOptions.SonaShareSpecialFolders = new Dictionary<string, string>
         {
-            ["ShareXImageEffects"] = AppPaths.ImageEffectsFolder
+            ["SonaShareImageEffects"] = AppPaths.ImageEffectsFolder
         };
 
         TaskManager.RecentManager.MaxCount = settings.RecentTasksMaxCount;

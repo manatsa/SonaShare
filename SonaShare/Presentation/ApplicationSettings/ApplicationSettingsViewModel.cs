@@ -59,8 +59,8 @@ public sealed class ApplicationSettingsViewModel : INotifyPropertyChanged, IDisp
     private bool _startWithWindowsEnabled;
     private string _startWithWindowsText = string.Empty;
     private bool _shellContextMenu;
-    private bool _editWithShareX;
-    private bool _editWithShareXPhotoEditor;
+    private bool _editWithSonaShare;
+    private bool _editWithSonaSharePhotoEditor;
     private bool _sendToMenu;
     private bool _chromeExtensionSupport;
     private bool _firefoxAddonSupport;
@@ -228,12 +228,12 @@ public sealed class ApplicationSettingsViewModel : INotifyPropertyChanged, IDisp
 
     public bool TaskbarProgressSupported => TaskbarManager.IsPlatformSupported;
 
-    public bool UseWhiteShareXIcon
+    public bool UseWhiteSonaShareIcon
     {
-        get => Settings.UseWhiteShareXIcon;
+        get => Settings.UseWhiteSonaShareIcon;
         set
         {
-            if (SetSetting(Settings.UseWhiteShareXIcon, value, x => Settings.UseWhiteShareXIcon = x))
+            if (SetSetting(Settings.UseWhiteSonaShareIcon, value, x => Settings.UseWhiteSonaShareIcon = x))
             {
                 InvokeOnMainThread(ApplicationSettingsRuntime.UpdateTrayIcon);
             }
@@ -488,24 +488,24 @@ public sealed class ApplicationSettingsViewModel : INotifyPropertyChanged, IDisp
         }
     }
 
-    public bool EditWithShareX
+    public bool EditWithSonaShare
     {
-        get => _editWithShareX;
+        get => _editWithSonaShare;
         set
         {
-            if (SetField(ref _editWithShareX, value))
+            if (SetField(ref _editWithSonaShare, value))
             {
                 InvokeOnMainThread(() => IntegrationHelpers.CreateEditShellContextMenuButton(value));
             }
         }
     }
 
-    public bool EditWithShareXPhotoEditor
+    public bool EditWithSonaSharePhotoEditor
     {
-        get => _editWithShareXPhotoEditor;
+        get => _editWithSonaSharePhotoEditor;
         set
         {
-            if (SetField(ref _editWithShareXPhotoEditor, value))
+            if (SetField(ref _editWithSonaSharePhotoEditor, value))
             {
                 InvokeOnMainThread(() => IntegrationHelpers.CreatePhotoEditorShellContextMenuButton(value));
             }
@@ -956,7 +956,7 @@ public sealed class ApplicationSettingsViewModel : INotifyPropertyChanged, IDisp
     public async Task ResetAsync()
     {
         bool confirmed = InvokeOnMainThread(() => MessageBox.Show(
-            Strings.ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetShareXSettings,
+            Strings.ApplicationSettingsForm_btnResetSettings_Click_WouldYouLikeToResetSonaShareSettings,
             "ShareX - " + Strings.Confirmation,
             MessageBoxButtons.YesNo,
             MessageBoxIcon.Exclamation) == MessageBoxResult.Yes);
@@ -1046,8 +1046,8 @@ public sealed class ApplicationSettingsViewModel : INotifyPropertyChanged, IDisp
     {
 #if !MicrosoftStore
         _shellContextMenu = IntegrationHelpers.CheckShellContextMenuButton();
-        _editWithShareX = IntegrationHelpers.CheckEditShellContextMenuButton();
-        _editWithShareXPhotoEditor = IntegrationHelpers.CheckPhotoEditorShellContextMenuButton();
+        _editWithSonaShare = IntegrationHelpers.CheckEditShellContextMenuButton();
+        _editWithSonaSharePhotoEditor = IntegrationHelpers.CheckPhotoEditorShellContextMenuButton();
         _sendToMenu = IntegrationHelpers.CheckSendToMenuButton();
         _chromeExtensionSupport = IntegrationHelpers.CheckChromeExtensionSupport();
         _firefoxAddonSupport = IntegrationHelpers.CheckFirefoxAddonSupport();

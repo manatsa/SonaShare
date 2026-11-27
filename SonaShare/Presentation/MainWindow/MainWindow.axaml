@@ -650,7 +650,7 @@
                         <Grid RowDefinitions="Auto,Auto,*" RowSpacing="8">
                             <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="9">
                                 <controls:IconPresenter Icon="{x:Static icons:AppIcons.Keyboard}" FontSize="22" Foreground="{DynamicResource SonaShare.Brush.Accent.Icon}"/>
-                                <TextBlock Text="{x:Static res:Strings.MainWindow_ShareXHotkeys}" FontSize="19" FontWeight="SemiBold" Foreground="{DynamicResource SonaShare.Brush.Text}"/>
+                                <TextBlock Text="{x:Static res:Strings.MainWindow_SonaShareHotkeys}" FontSize="19" FontWeight="SemiBold" Foreground="{DynamicResource SonaShare.Brush.Text}"/>
                             </StackPanel>
                             <TextBlock Grid.Row="1"
                                        Text="{x:Static res:Strings.MainWindow_HotkeyHint}"

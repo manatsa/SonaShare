@@ -5,7 +5,7 @@
         xmlns:localization="using:SonaShare.UploadersLib.Localization"
         x:Class="SonaShare.UploadersLib.TextUploadWindow"
         x:CompileBindings="False"
-        Title="{x:Static localization:Strings.TextUploadWindow_ShareX_Text_upload}"
+        Title="{x:Static localization:Strings.TextUploadWindow_SonaShare_Text_upload}"
         Width="680"
         Height="560"
         MinWidth="480"

@@ -460,7 +460,7 @@ public sealed partial class ImageEffectsViewModel : ObservableObject, IDisposabl
 
     private static void SanitizeImportedPreset(ImageEffectPreset preset)
     {
-        if (!HelpersOptions.ShareXSpecialFolders.TryGetValue("ShareXImageEffects", out string? folder)) return;
+        if (!HelpersOptions.SonaShareSpecialFolders.TryGetValue("SonaShareImageEffects", out string? folder)) return;
         foreach (ImageEffect effect in preset.Effects)
         {
             switch (effect)

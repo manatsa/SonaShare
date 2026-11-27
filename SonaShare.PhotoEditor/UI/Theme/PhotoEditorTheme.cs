@@ -66,7 +66,7 @@ public static class PhotoEditorTheme
 
     private static Color GetDarkPaletteColor(Func<AccentPalette, Color> select)
     {
-        AccentPalette? palette = ThemeManager.GetAccentPalette(ThemeManager.ShareXDark);
+        AccentPalette? palette = ThemeManager.GetAccentPalette(ThemeManager.SonaShareDark);
         return palette != null ? select(palette) : AccentBrush.Color;
     }
 

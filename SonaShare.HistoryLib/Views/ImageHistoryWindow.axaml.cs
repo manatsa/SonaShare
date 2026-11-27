@@ -369,7 +369,7 @@ public partial class ImageHistoryWindow : Window
     private void UpdateCountAndEmptyState()
     {
         int filtered = _filteredHistoryItems.Length;
-        Title = $"{Strings.HistoryWindows_ShareX_Image_History} ({string.Format(Strings.ImageHistoryWindow_ItemsFormat, filtered)})";
+        Title = $"{Strings.HistoryWindows_SonaShare_Image_History} ({string.Format(Strings.ImageHistoryWindow_ItemsFormat, filtered)})";
         LoadingState.IsVisible = false;
         EmptyState.IsVisible = filtered == 0;
         EmptyStateText.Text = _allHistoryItems.Count == 0

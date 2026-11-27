@@ -137,7 +137,7 @@ namespace SonaShare.UploadersLib
                 throw new Exception(Localization.Strings.CustomUploaderItem_Request_URL_must_be_configured);
             }
 
-            ShareXCustomUploaderSyntaxParser parser = new ShareXCustomUploaderSyntaxParser(input);
+            SonaShareCustomUploaderSyntaxParser parser = new SonaShareCustomUploaderSyntaxParser(input);
             parser.URLEncode = true;
             string url = parser.Parse(RequestURL);
 
@@ -153,7 +153,7 @@ namespace SonaShare.UploadersLib
 
             if (Parameters != null)
             {
-                ShareXCustomUploaderSyntaxParser parser = new ShareXCustomUploaderSyntaxParser(input);
+                SonaShareCustomUploaderSyntaxParser parser = new SonaShareCustomUploaderSyntaxParser(input);
                 parser.UseNameParser = true;
                 parser.AllowNameParserFileRead = false;
 
@@ -235,7 +235,7 @@ namespace SonaShare.UploadersLib
 
             if (Arguments != null)
             {
-                ShareXCustomUploaderSyntaxParser parser = new ShareXCustomUploaderSyntaxParser(input);
+                SonaShareCustomUploaderSyntaxParser parser = new SonaShareCustomUploaderSyntaxParser(input);
                 parser.UseNameParser = true;
                 parser.AllowNameParserFileRead = false;
 
@@ -254,7 +254,7 @@ namespace SonaShare.UploadersLib
             {
                 NameValueCollection collection = new NameValueCollection();
 
-                ShareXCustomUploaderSyntaxParser parser = new ShareXCustomUploaderSyntaxParser(input);
+                SonaShareCustomUploaderSyntaxParser parser = new SonaShareCustomUploaderSyntaxParser(input);
                 parser.UseNameParser = true;
                 parser.AllowNameParserFileRead = false;
 
@@ -280,7 +280,7 @@ namespace SonaShare.UploadersLib
                     responseInfo.ResponseText = "";
                 }
 
-                ShareXCustomUploaderSyntaxParser parser = new ShareXCustomUploaderSyntaxParser()
+                SonaShareCustomUploaderSyntaxParser parser = new SonaShareCustomUploaderSyntaxParser()
                 {
                     FileName = input.FileName,
                     ResponseInfo = responseInfo,

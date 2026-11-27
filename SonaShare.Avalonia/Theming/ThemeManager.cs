@@ -38,9 +38,9 @@ namespace SonaShare.AvaloniaUI.Theming
 {
     public static class ThemeManager
     {
-        public static readonly ThemeVariant ShareXDark = new ThemeVariant("ShareXDark", ThemeVariant.Dark);
-        public static readonly ThemeVariant ShareXLight = new ThemeVariant("ShareXLight", ThemeVariant.Light);
-        private static ThemeVariant _currentTheme = ShareXDark;
+        public static readonly ThemeVariant SonaShareDark = new ThemeVariant("SonaShareDark", ThemeVariant.Dark);
+        public static readonly ThemeVariant SonaShareLight = new ThemeVariant("SonaShareLight", ThemeVariant.Light);
+        private static ThemeVariant _currentTheme = SonaShareDark;
         private static ApplicationThemeOptions? _options;
         private static IPlatformSettings? _platformSettings;
         private static ResourceInclude? _compactResources;
@@ -299,7 +299,7 @@ namespace SonaShare.AvaloniaUI.Theming
         {
             if (colorValues != null)
             {
-                return IsLightTheme(colorValues.ThemeVariant.ToString()) ? ShareXLight : ShareXDark;
+                return IsLightTheme(colorValues.ThemeVariant.ToString()) ? SonaShareLight : SonaShareDark;
             }
 
             return MapConfiguredTheme(configuredTheme);
@@ -307,7 +307,7 @@ namespace SonaShare.AvaloniaUI.Theming
 
         private static ThemeVariant MapConfiguredTheme(string? theme)
         {
-            return IsLightTheme(theme) ? ShareXLight : ShareXDark;
+            return IsLightTheme(theme) ? SonaShareLight : SonaShareDark;
         }
 
         private static bool IsLightTheme(string? theme)
@@ -347,8 +347,8 @@ namespace SonaShare.AvaloniaUI.Theming
                 return;
             }
 
-            _darkPalette = AccentPalette.Create(accentColor, GetAccentSurfaces(application, ShareXDark));
-            _lightPalette = AccentPalette.Create(accentColor, GetAccentSurfaces(application, ShareXLight));
+            _darkPalette = AccentPalette.Create(accentColor, GetAccentSurfaces(application, SonaShareDark));
+            _lightPalette = AccentPalette.Create(accentColor, GetAccentSurfaces(application, SonaShareLight));
             AccentPalette palette = GetAccentPalette(theme)!;
             IResourceDictionary resources = application.Resources;
 
@@ -382,7 +382,7 @@ namespace SonaShare.AvaloniaUI.Theming
             bool changed = SetResources(resources, values);
 
             // Accent colored text and indicators drawn on the theme backgrounds rather than on the accent.
-            // ShareXDark and ShareXLight inherit Dark and Light, so they resolve these through the base entries.
+            // SonaShareDark and SonaShareLight inherit Dark and Light, so they resolve these through the base entries.
             changed |= SetResources(GetThemeDictionary(resources, ThemeVariant.Dark), GetSurfaceAccentResources(_darkPalette));
             changed |= SetResources(GetThemeDictionary(resources, ThemeVariant.Light), GetSurfaceAccentResources(_lightPalette));
 

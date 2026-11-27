@@ -137,7 +137,7 @@ public partial class ImageEffectsWindow : Window
         try
         {
             string json = JsonHelpers.SerializeToString(preset, serializationBinder: _serializationBinder);
-            string effectsFolder = HelpersOptions.ShareXSpecialFolders["ShareXImageEffects"];
+            string effectsFolder = HelpersOptions.SonaShareSpecialFolders["SonaShareImageEffects"];
             await new ImageEffectPackagerWindow(json, preset.Name, effectsFolder).ShowDialog(this);
         }
         catch (Exception ex)
@@ -212,7 +212,7 @@ public partial class ImageEffectsWindow : Window
             if (!path.EndsWith(".sxie", StringComparison.OrdinalIgnoreCase)) continue;
             try
             {
-                string json = ImageEffectPackager.ExtractPackage(path, HelpersOptions.ShareXSpecialFolders["ShareXImageEffects"]);
+                string json = ImageEffectPackager.ExtractPackage(path, HelpersOptions.SonaShareSpecialFolders["SonaShareImageEffects"]);
                 if (!string.IsNullOrWhiteSpace(json)) ViewModel.ImportPreset(json);
             }
             catch (Exception ex)

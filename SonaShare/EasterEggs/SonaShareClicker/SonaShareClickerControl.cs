@@ -47,12 +47,12 @@ namespace SonaShare;
 /// <summary>
 /// Small, self-contained controller for the About window's hidden clicker.
 /// </summary>
-public sealed class ShareXClickerControl : IDisposable
+public sealed class SonaShareClickerControl : IDisposable
 {
     private const int MaxParticles = 200;
     private const double MaxPassiveParticlesPerSecond = 140;
     private const double PassiveAnimationIntervalSeconds = 1;
-    private readonly ShareXClickerGame _game;
+    private readonly SonaShareClickerGame _game;
     private readonly Image _logoImage;
     private readonly Canvas _overlay;
     private readonly Canvas _particleOverlay;
@@ -86,10 +86,10 @@ public sealed class ShareXClickerControl : IDisposable
     private string _displayedBuildingIds = "";
     private string _displayedUpgradeIds = "";
 
-    public ShareXClickerControl(ShareXClickerState state, Image logoImage, Canvas overlay, Canvas particleOverlay, Control normalContent,
+    public SonaShareClickerControl(SonaShareClickerState state, Image logoImage, Canvas overlay, Canvas particleOverlay, Control normalContent,
         ContentControl storeHost, IBrush? panelBackground, IReadOnlyList<Control> aboutTextControls)
     {
-        _game = new ShareXClickerGame(state);
+        _game = new SonaShareClickerGame(state);
         _logoImage = logoImage ?? throw new ArgumentNullException(nameof(logoImage));
         _overlay = overlay ?? throw new ArgumentNullException(nameof(overlay));
         _particleOverlay = particleOverlay ?? throw new ArgumentNullException(nameof(particleOverlay));
@@ -279,7 +279,7 @@ public sealed class ShareXClickerControl : IDisposable
 
         panel.Children.Add(CreateSectionHeading("Upgrades", AppIcons.Sparkles));
 
-        foreach (ShareXClickerUpgrade upgrade in UpgradesToDisplay())
+        foreach (SonaShareClickerUpgrade upgrade in UpgradesToDisplay())
         {
             StoreRow row = CreateUpgradeRow(upgrade);
             _upgradeRows.Add(row);
@@ -287,7 +287,7 @@ public sealed class ShareXClickerControl : IDisposable
         }
 
         panel.Children.Add(CreateSectionHeading("Generators", AppIcons.Factory));
-        foreach (ShareXClickerBuilding building in BuildingsToDisplay())
+        foreach (SonaShareClickerBuilding building in BuildingsToDisplay())
         {
             StoreRow row = CreateBuildingRow(building);
             _buildingRows.Add(row);
@@ -309,16 +309,16 @@ public sealed class ShareXClickerControl : IDisposable
         UpdateBuyModeButtons();
     }
 
-    private IEnumerable<ShareXClickerBuilding> BuildingsToDisplay()
+    private IEnumerable<SonaShareClickerBuilding> BuildingsToDisplay()
     {
-        return ShareXClickerGame.Buildings.Where(_game.IsUnlocked)
-            .Concat(ShareXClickerGame.Buildings.Where(x => !_game.IsUnlocked(x)).Take(2));
+        return SonaShareClickerGame.Buildings.Where(_game.IsUnlocked)
+            .Concat(SonaShareClickerGame.Buildings.Where(x => !_game.IsUnlocked(x)).Take(2));
     }
 
-    private IEnumerable<ShareXClickerUpgrade> UpgradesToDisplay()
+    private IEnumerable<SonaShareClickerUpgrade> UpgradesToDisplay()
     {
-        return ShareXClickerGame.Upgrades.Where(_game.IsUnlocked)
-            .Concat(ShareXClickerGame.Upgrades.Where(x => !_game.IsUnlocked(x)).Take(1));
+        return SonaShareClickerGame.Upgrades.Where(_game.IsUnlocked)
+            .Concat(SonaShareClickerGame.Upgrades.Where(x => !_game.IsUnlocked(x)).Take(1));
     }
 
     private StackPanel CreateBuyModeSelector()
@@ -380,7 +380,7 @@ public sealed class ShareXClickerControl : IDisposable
         }
     }
 
-    private StoreRow CreateBuildingRow(ShareXClickerBuilding building)
+    private StoreRow CreateBuildingRow(SonaShareClickerBuilding building)
     {
         TextBlock title = new() { FontSize = 15, TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center };
         TextBlock details = new() { FontSize = 13, Opacity = 0.75, TextWrapping = TextWrapping.Wrap, TextAlignment = TextAlignment.Right, HorizontalAlignment = HorizontalAlignment.Right, VerticalAlignment = VerticalAlignment.Center };
@@ -392,7 +392,7 @@ public sealed class ShareXClickerControl : IDisposable
             if (_game.BuyBuilding(building, quantity))
             {
                 int currentOwned = _game.GetOwned(building);
-                int? reachedMilestone = ShareXClickerGame.BuildingMilestones.LastOrDefault(x => previousOwned < x && currentOwned >= x);
+                int? reachedMilestone = SonaShareClickerGame.BuildingMilestones.LastOrDefault(x => previousOwned < x && currentOwned >= x);
                 string message = reachedMilestone > 0
                     ? $"{building.Name} {_game.GetBuildingMilestoneMultiplier(building)}x boost!"
                     : $"Bought {quantity} {building.Name}";
@@ -407,7 +407,7 @@ public sealed class ShareXClickerControl : IDisposable
         return new StoreRow(building.Id, building, null, CreateRow(rowIcon, title, details, buyButton, _panelBackground), rowIcon, title, details, buyButton, priceContent, priceText);
     }
 
-    private StoreRow CreateUpgradeRow(ShareXClickerUpgrade upgrade)
+    private StoreRow CreateUpgradeRow(SonaShareClickerUpgrade upgrade)
     {
         TextBlock title = new() { FontSize = 15, TextWrapping = TextWrapping.Wrap, VerticalAlignment = VerticalAlignment.Center };
         TextBlock details = new() { FontSize = 13, Opacity = 0.75, TextWrapping = TextWrapping.Wrap, TextAlignment = TextAlignment.Right, HorizontalAlignment = HorizontalAlignment.Right, VerticalAlignment = VerticalAlignment.Center };
@@ -472,9 +472,9 @@ public sealed class ShareXClickerControl : IDisposable
 
     private void RefreshUi()
     {
-        _counter.Text = $"{ShareXClickerNumberFormatter.Format(_game.State.Logos)} logos";
-        _rateText.Text = $"+{ShareXClickerNumberFormatter.Format(_game.LogosPerSecond)}/sec  •  {ShareXClickerNumberFormatter.Format(_game.ClickValue)} per click";
-        ToolTip.SetTip(_statsPanel, $"{ShareXClickerNumberFormatter.Format(_game.State.LifetimeLogos)} lifetime logos • {_game.State.ManualClicks:N0} clicks • {_game.TotalBuildings:N0} generators");
+        _counter.Text = $"{SonaShareClickerNumberFormatter.Format(_game.State.Logos)} logos";
+        _rateText.Text = $"+{SonaShareClickerNumberFormatter.Format(_game.LogosPerSecond)}/sec  •  {SonaShareClickerNumberFormatter.Format(_game.ClickValue)} per click";
+        ToolTip.SetTip(_statsPanel, $"{SonaShareClickerNumberFormatter.Format(_game.State.LifetimeLogos)} lifetime logos • {_game.State.ManualClicks:N0} clicks • {_game.TotalBuildings:N0} generators");
         UpdateGoal();
         if (!_storeVisible)
         {
@@ -490,13 +490,13 @@ public sealed class ShareXClickerControl : IDisposable
 
         foreach (StoreRow row in _upgradeRows)
         {
-            ShareXClickerUpgrade upgrade = row.Upgrade!;
+            SonaShareClickerUpgrade upgrade = row.Upgrade!;
             bool unlocked = _game.IsUnlocked(upgrade);
             bool purchased = _game.IsPurchased(upgrade);
             row.Icon.Icon = unlocked ? upgrade.Icon : AppIcons.Lock;
             row.Title.Text = upgrade.Name;
-            row.Details.Text = unlocked ? upgrade.Effect : $"Unlock at {ShareXClickerNumberFormatter.Format(upgrade.UnlockAt)} logos";
-            row.Price.Text = ShareXClickerNumberFormatter.Format(upgrade.Cost);
+            row.Details.Text = unlocked ? upgrade.Effect : $"Unlock at {SonaShareClickerNumberFormatter.Format(upgrade.UnlockAt)} logos";
+            row.Price.Text = SonaShareClickerNumberFormatter.Format(upgrade.Cost);
             row.Button.Content = purchased ? "Owned" : unlocked ? row.PriceContent : "Locked";
             row.Button.IsEnabled = _game.CanBuy(upgrade);
             row.Container.Opacity = unlocked ? 1 : 0.55;
@@ -504,7 +504,7 @@ public sealed class ShareXClickerControl : IDisposable
 
         foreach (StoreRow row in _buildingRows)
         {
-            ShareXClickerBuilding building = row.Building!;
+            SonaShareClickerBuilding building = row.Building!;
             bool unlocked = _game.IsUnlocked(building);
             row.Icon.Icon = unlocked ? building.Icon : AppIcons.Lock;
             row.Title.Text = $"{building.Name} ({_game.GetOwned(building)})";
@@ -513,64 +513,64 @@ public sealed class ShareXClickerControl : IDisposable
             int displayedQuantity = Math.Max(1, quantity);
             double cost = _game.GetBuildingCost(building, displayedQuantity);
             row.Price.Text = displayedQuantity > 1
-                ? $"x{displayedQuantity}  {ShareXClickerNumberFormatter.Format(cost)}"
-                : ShareXClickerNumberFormatter.Format(cost);
+                ? $"x{displayedQuantity}  {SonaShareClickerNumberFormatter.Format(cost)}"
+                : SonaShareClickerNumberFormatter.Format(cost);
             row.Button.Content = unlocked ? row.PriceContent : "Locked";
             row.Button.IsEnabled = quantity > 0 && _game.CanBuy(building, quantity);
             row.Container.Opacity = unlocked ? 1 : 0.55;
         }
     }
 
-    private int GetBuyQuantity(ShareXClickerBuilding building) => _buyMode switch
+    private int GetBuyQuantity(SonaShareClickerBuilding building) => _buyMode switch
     {
         BuyMode.Ten => 10,
         BuyMode.Max => _game.GetMaxAffordableQuantity(building),
         _ => 1
     };
 
-    private string GetBuildingDetails(ShareXClickerBuilding building, bool unlocked)
+    private string GetBuildingDetails(SonaShareClickerBuilding building, bool unlocked)
     {
         if (!unlocked)
         {
-            return $"Unlock at {ShareXClickerNumberFormatter.Format(building.UnlockAt)} logos";
+            return $"Unlock at {SonaShareClickerNumberFormatter.Format(building.UnlockAt)} logos";
         }
 
         double each = _game.GetBuildingProductionPerSecond(building);
         int? nextMilestone = _game.GetNextBuildingMilestone(building);
         return nextMilestone.HasValue
-            ? $"+{ShareXClickerNumberFormatter.Format(each)}/sec each • 2x at {nextMilestone}"
-            : $"+{ShareXClickerNumberFormatter.Format(each)}/sec each • max boost";
+            ? $"+{SonaShareClickerNumberFormatter.Format(each)}/sec each • 2x at {nextMilestone}"
+            : $"+{SonaShareClickerNumberFormatter.Format(each)}/sec each • max boost";
     }
 
     private void UpdateGoal()
     {
         double lifetime = _game.State.LifetimeLogos;
-        if (lifetime < ShareXClickerGame.StoreUnlockAt)
+        if (lifetime < SonaShareClickerGame.StoreUnlockAt)
         {
-            UpdateGoalProgress("Store", ShareXClickerGame.StoreUnlockAt, 0);
+            UpdateGoalProgress("Store", SonaShareClickerGame.StoreUnlockAt, 0);
             return;
         }
 
-        (string name, double target)? nextGoal = ShareXClickerGame.Buildings
+        (string name, double target)? nextGoal = SonaShareClickerGame.Buildings
             .Where(x => !_game.IsUnlocked(x))
             .Select(x => (x.Name, x.UnlockAt))
-            .Concat(ShareXClickerGame.Upgrades.Where(x => !_game.IsUnlocked(x)).Select(x => (x.Name, x.UnlockAt)))
+            .Concat(SonaShareClickerGame.Upgrades.Where(x => !_game.IsUnlocked(x)).Select(x => (x.Name, x.UnlockAt)))
             .OrderBy(x => x.UnlockAt)
             .FirstOrDefault();
 
         if (nextGoal.HasValue && nextGoal.Value.target > 0)
         {
-            double previousTarget = ShareXClickerGame.Buildings.Where(_game.IsUnlocked).Select(x => x.UnlockAt)
-                .Concat(ShareXClickerGame.Upgrades.Where(_game.IsUnlocked).Select(x => x.UnlockAt))
-                .DefaultIfEmpty(ShareXClickerGame.StoreUnlockAt)
+            double previousTarget = SonaShareClickerGame.Buildings.Where(_game.IsUnlocked).Select(x => x.UnlockAt)
+                .Concat(SonaShareClickerGame.Upgrades.Where(_game.IsUnlocked).Select(x => x.UnlockAt))
+                .DefaultIfEmpty(SonaShareClickerGame.StoreUnlockAt)
                 .Max();
             UpdateGoalProgress(nextGoal.Value.name, nextGoal.Value.target, previousTarget);
             return;
         }
 
-        if (lifetime < ShareXClickerGame.EmpireGoalAt)
+        if (lifetime < SonaShareClickerGame.EmpireGoalAt)
         {
-            UpdateGoalProgress("Complete the empire", ShareXClickerGame.EmpireGoalAt, 1_000_000);
+            UpdateGoalProgress("Complete the empire", SonaShareClickerGame.EmpireGoalAt, 1_000_000);
             return;
         }
 
@@ -588,13 +588,13 @@ public sealed class ShareXClickerControl : IDisposable
     private void UpdateGoalProgress(string name, double target, double previousTarget)
     {
         double remaining = Math.Max(0, target - _game.State.LifetimeLogos);
-        _goalText.Text = $"Next: {name} • {ShareXClickerNumberFormatter.Format(remaining)} to go";
+        _goalText.Text = $"Next: {name} • {SonaShareClickerNumberFormatter.Format(remaining)} to go";
         _goalProgress.Value = Math.Clamp((_game.State.LifetimeLogos - previousTarget) / Math.Max(1, target - previousTarget), 0, 1);
     }
 
     private void AddFloatingText(Point position, double amount)
     {
-        AddFloatingText(_overlay, position, "+" + ShareXClickerNumberFormatter.Format(amount), 24);
+        AddFloatingText(_overlay, position, "+" + SonaShareClickerNumberFormatter.Format(amount), 24);
     }
 
     private void AddFloatingText(Canvas canvas, Point position, string content, double fontSize, double lifetime = 0.65)
@@ -801,11 +801,11 @@ public sealed class ShareXClickerControl : IDisposable
         public double Age { get; set; }
     }
 
-    private sealed class StoreRow(string id, ShareXClickerBuilding? building, ShareXClickerUpgrade? upgrade, Border container, IconPresenter icon, TextBlock title, TextBlock details, Button button, StackPanel priceContent, TextBlock price)
+    private sealed class StoreRow(string id, SonaShareClickerBuilding? building, SonaShareClickerUpgrade? upgrade, Border container, IconPresenter icon, TextBlock title, TextBlock details, Button button, StackPanel priceContent, TextBlock price)
     {
         public string Id { get; } = id;
-        public ShareXClickerBuilding? Building { get; } = building;
-        public ShareXClickerUpgrade? Upgrade { get; } = upgrade;
+        public SonaShareClickerBuilding? Building { get; } = building;
+        public SonaShareClickerUpgrade? Upgrade { get; } = upgrade;
         public Border Container { get; } = container;
         public IconPresenter Icon { get; } = icon;
         public TextBlock Title { get; } = title;

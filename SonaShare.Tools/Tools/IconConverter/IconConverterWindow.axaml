@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="860" d:DesignHeight="570"
         x:Class="SonaShare.Tools.IconConverterWindow"
         x:DataType="vm:IconConverterViewModel"
-        Title="{x:Static localization:Strings.IconConverterWindow_ShareX_Icon_Converter}"
+        Title="{x:Static localization:Strings.IconConverterWindow_SonaShare_Icon_Converter}"
         Width="860"
         Height="570"
         MinWidth="720"

@@ -1,7 +1,7 @@
 ﻿{
-  "name": "com.getsharex.sharex",
+  "name": "com.sonashare.sonashare",
   "description": "ShareX",
-  "path": "ShareX_NativeMessagingHost.exe",
+  "path": "SonaShare_NativeMessagingHost.exe",
   "type": "stdio",
   "allowed_origins": [
     "chrome-extension://nlkoigbdolhchiicbonbihbphgamnaoc/"

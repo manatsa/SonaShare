@@ -9,7 +9,7 @@
         mc:Ignorable="d" d:DesignWidth="580" d:DesignHeight="360"
         x:Class="SonaShare.Tools.BorderlessWindowWindow"
         x:DataType="vm:BorderlessWindowViewModel"
-        Title="{x:Static localization:Strings.BorderlessWindowWindow_ShareX_Borderless_Window}"
+        Title="{x:Static localization:Strings.BorderlessWindowWindow_SonaShare_Borderless_Window}"
         Width="580"
         MinWidth="520"
         SizeToContent="Height"

@@ -37,17 +37,17 @@ internal static class ApplicationInfo
     internal const string MutexName = "72CDA689-5D78-4B77-AC34-9C3A40FA6469";
     internal static readonly string PipeName = $"{Environment.MachineName}-{Environment.UserName}-{Name}";
 
-    internal const ShareXBuild Build =
+    internal const SonaShareBuild Build =
 #if RELEASE
-        ShareXBuild.Release;
+        SonaShareBuild.Release;
 #elif STEAM
-        ShareXBuild.Steam;
+        SonaShareBuild.Steam;
 #elif MicrosoftStore
-        ShareXBuild.MicrosoftStore;
+        SonaShareBuild.MicrosoftStore;
 #elif DEBUG
-        ShareXBuild.Debug;
+        SonaShareBuild.Debug;
 #else
-        ShareXBuild.Unknown;
+        SonaShareBuild.Unknown;
 #endif
 
     internal const bool Dev = false;

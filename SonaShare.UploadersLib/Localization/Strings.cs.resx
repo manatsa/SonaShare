@@ -205,7 +205,7 @@
   <data name="CustomUploader_Unsupported_request_format" xml:space="preserve">
     <value>Nepodporovaný formát požadavku: {0}</value>
   </data>
-  <data name="DestinationSettingsWindow_ShareX_Destination_settings" xml:space="preserve">
+  <data name="DestinationSettingsWindow_SonaShare_Destination_settings" xml:space="preserve">
     <value>ShareX – Nastavení cílů</value>
   </data>
   <data name="DestinationSettings_API_key" xml:space="preserve">
@@ -862,7 +862,7 @@
   <data name="EmailWindow_Send" xml:space="preserve">
     <value>Odeslat</value>
   </data>
-  <data name="EmailWindow_ShareX_Send_email" xml:space="preserve">
+  <data name="EmailWindow_SonaShare_Send_email" xml:space="preserve">
     <value>ShareX – Odeslat e-mail</value>
   </data>
   <data name="EmailWindow_Subject" xml:space="preserve">
@@ -1078,7 +1078,7 @@
   <data name="OAuthListenerWindow_Cancel" xml:space="preserve">
     <value>Zrušit</value>
   </data>
-  <data name="OAuthListenerWindow_ShareX_Authorization" xml:space="preserve">
+  <data name="OAuthListenerWindow_SonaShare_Authorization" xml:space="preserve">
     <value>ShareX – Autorizace</value>
   </data>
   <data name="OAuthListenerWindow_Waiting_for_authorization_in_your_browser_to_complete" xml:space="preserve">
@@ -1116,7 +1116,7 @@ Zpráva: {2}</value>
   <data name="OwnCloud_Host_is_empty" xml:space="preserve">
     <value>Hostitel ownCloud je prázdný.</value>
   </data>
-  <data name="ParserSelectWindow_ShareX_Select" xml:space="preserve">
+  <data name="ParserSelectWindow_SonaShare_Select" xml:space="preserve">
     <value>ShareX – Vybrat</value>
   </data>
   <data name="PastebinExpiration_D1" xml:space="preserve">
@@ -1266,7 +1266,7 @@ Zpráva: {2}</value>
   <data name="ResponseWindow_Result" xml:space="preserve">
     <value>Výsledek</value>
   </data>
-  <data name="ResponseWindow_ShareX_Response" xml:space="preserve">
+  <data name="ResponseWindow_SonaShare_Response" xml:space="preserve">
     <value>ShareX – Odpověď</value>
   </data>
   <data name="ResponseWindow_Shortened_URL" xml:space="preserve">
@@ -1369,7 +1369,7 @@ Text: {2}</value>
   <data name="TextUploadWindow_Enter_or_paste_the_text_you_want_to_upload" xml:space="preserve">
     <value>Zadejte nebo vložte text, který chcete nahrát.</value>
   </data>
-  <data name="TextUploadWindow_ShareX_Text_upload" xml:space="preserve">
+  <data name="TextUploadWindow_SonaShare_Text_upload" xml:space="preserve">
     <value>ShareX – Nahrání textu</value>
   </data>
   <data name="TextUploadWindow_Text_upload" xml:space="preserve">
@@ -1492,7 +1492,7 @@ Text: {2}</value>
   <data name="YouTubeVideoOptionsWindow_OK" xml:space="preserve">
     <value>OK</value>
   </data>
-  <data name="YouTubeVideoOptionsWindow_ShareX_YouTube_video_options" xml:space="preserve">
+  <data name="YouTubeVideoOptionsWindow_SonaShare_YouTube_video_options" xml:space="preserve">
     <value>ShareX – Možnosti videa YouTube</value>
   </data>
   <data name="YouTubeVideoOptionsWindow_Title" xml:space="preserve">

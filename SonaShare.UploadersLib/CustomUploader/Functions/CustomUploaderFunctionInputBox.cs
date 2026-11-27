@@ -36,7 +36,7 @@ namespace SonaShare.UploadersLib
 
         public override string[] Aliases { get; } = new string[] { "prompt" };
 
-        public override string Call(ShareXCustomUploaderSyntaxParser parser, string[] parameters)
+        public override string Call(SonaShareCustomUploaderSyntaxParser parser, string[] parameters)
         {
             string title = "Input";
             string defaultText = "";

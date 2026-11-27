@@ -27,7 +27,7 @@ using SonaShare.HelpersLib;
 
 namespace SonaShare
 {
-    internal class ShareXUpdateManager : GitHubUpdateManager
+    internal class SonaShareUpdateManager : GitHubUpdateManager
     {
         public UpdateChannel UpdateChannel { get; set; }
 

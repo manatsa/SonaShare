@@ -157,7 +157,7 @@ namespace SonaShare.UploadersLib
         {
             string homePath = HttpHomePath.Replace("%host", Host);
 
-            ShareXCustomUploaderSyntaxParser parser = new ShareXCustomUploaderSyntaxParser();
+            SonaShareCustomUploaderSyntaxParser parser = new SonaShareCustomUploaderSyntaxParser();
             parser.UseNameParser = true;
             parser.NameParserType = NameParserType.URL;
             return parser.Parse(homePath);

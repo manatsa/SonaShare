@@ -10,7 +10,7 @@
     <ResourceDictionary.ThemeDictionaries>
 
         <!-- ShareX Dark theme -->
-        <ResourceDictionary x:Key="{x:Static helpers:ThemeManager.ShareXDark}">
+        <ResourceDictionary x:Key="{x:Static helpers:ThemeManager.SonaShareDark}">
             <Color x:Key="SonaShare.Color.Accent.Start">#09AAFF</Color>
             <Color x:Key="SonaShare.Color.Accent.End">#0899E6</Color>
             <Color x:Key="SonaShare.Color.Accent.Foreground">#111111</Color>
@@ -120,7 +120,7 @@
         </ResourceDictionary>
 
         <!-- ShareX Light -->
-        <ResourceDictionary x:Key="{x:Static helpers:ThemeManager.ShareXLight}">
+        <ResourceDictionary x:Key="{x:Static helpers:ThemeManager.SonaShareLight}">
             <Color x:Key="SonaShare.Color.Accent.Start">#09AAFF</Color>
             <Color x:Key="SonaShare.Color.Accent.End">#0899E6</Color>
             <Color x:Key="SonaShare.Color.Accent.Foreground">#111111</Color>
